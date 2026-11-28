@@ -617,6 +617,21 @@
    "upd": "2026-11-16"
   },
   {
+   "cr": 0.059962,
+   "ctx": 1048576,
+   "id": "antdigital/Ling-3.1-flash",
+   "in": 0.299808,
+   "k": "ling-3-1-flash",
+   "maxOut": 262144,
+   "name": "Ling 3.1 Flash",
+   "out": 0.899425,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-09-29"
+  },
+  {
    "alwaysOn": true,
    "ctx": 32768,
    "id": "deepseek-r1-distill-llama-70b",
@@ -11222,13 +11237,13 @@
    "id": "qwen/qwen3-vl-8b-instruct",
    "in": 0.25,
    "k": "qwen3-vl-8b-instruct",
-   "maxOut": 235929,
+   "maxOut": 32768,
    "name": "Qwen3 VL 8B Instruct",
    "out": 0.75,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
-   "upd": "2025-10-14"
+   "upd": "2025-10-15"
   },
   {
    "ctx": 262144,
@@ -12543,7 +12558,7 @@
    "upd": "2026-04-07"
   },
   {
-   "cr": 0.14,
+   "cr": 0.006,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -12551,11 +12566,11 @@
     "xhigh"
    ],
    "id": "z-ai/glm-5.2",
-   "in": 0.62,
+   "in": 0.007,
    "k": "glm-5-2",
    "maxOut": 131072,
    "name": "GLM-5.2",
-   "out": 2.42,
+   "out": 6.8,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16427,6 +16442,19 @@
    "upd": "2026-06-23"
   },
   {
+   "ctx": 4000,
+   "id": "doubao-seed-translation-250915",
+   "in": 0.17989,
+   "k": "doubao-seed-translation-250915",
+   "maxOut": 3000,
+   "name": "Seed Translation",
+   "out": 0.53966,
+   "p": "volcengine",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2025-09-15"
+  },
+  {
    "cr": 0.29687,
    "ctx": 1000000,
    "efforts": [
@@ -17607,5 +17635,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-11-28T15:43:41.265Z"
+ "updatedAt": "2026-11-28T18:43:39.833Z"
 }
