@@ -2516,6 +2516,19 @@
    "upd": "2026-08-10"
   },
   {
+   "ctx": 16384,
+   "id": "microsoft/phi-4",
+   "in": 0.07,
+   "k": "phi-4",
+   "maxOut": 16384,
+   "name": "Phi-4",
+   "out": 0.14,
+   "p": "deepinfra",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2024-12-12"
+  },
+  {
    "alwaysOn": true,
    "cr": 0.056,
    "ctx": 524288,
@@ -2750,6 +2763,33 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-08-05"
+  },
+  {
+   "ctx": 32768,
+   "id": "Qwen/Qwen2.5-72B-Instruct",
+   "in": 0.36,
+   "k": "qwen2-5-72b-instruct",
+   "maxOut": 8192,
+   "name": "Qwen2.5 72B Instruct",
+   "out": 0.4,
+   "p": "deepinfra",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2024-09-19"
+  },
+  {
+   "alwaysOn": true,
+   "ctx": 40960,
+   "id": "Qwen/Qwen3-14B",
+   "in": 0.12,
+   "k": "qwen3-14b",
+   "maxOut": 32768,
+   "name": "Qwen3 14B",
+   "out": 0.24,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2025-04-28"
   },
   {
    "ctx": 262144,
@@ -9323,19 +9363,6 @@
    "upd": "2026-10-15"
   },
   {
-   "ctx": 131072,
-   "id": "moonshotai/kimi-k2",
-   "in": 0.57,
-   "k": "kimi-k2",
-   "maxOut": 98304,
-   "name": "Kimi K2 0711",
-   "out": 2.3,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2025-07-11"
-  },
-  {
    "ctx": 262144,
    "id": "moonshotai/kimi-k2-0905",
    "in": 0.6,
@@ -9647,10 +9674,10 @@
    "upd": "2026-06-02"
   },
   {
-   "cr": 0.04,
+   "cr": 0.01,
    "ctx": 1048576,
    "id": "nvidia/nemotron-3.5-lightning",
-   "in": 0.07,
+   "in": 0.05,
    "k": "nemotron-3-5-lightning",
    "maxOut": 262144,
    "name": "Nemotron 3.5 Lightning 30B A3B",
@@ -17670,5 +17697,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-11-29T03:43:23.325Z"
+ "updatedAt": "2026-11-29T06:45:46.551Z"
 }
