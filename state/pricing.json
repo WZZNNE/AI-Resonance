@@ -5240,6 +5240,41 @@
    "upd": "2026-10-19"
   },
   {
+   "ctx": 262144,
+   "efforts": [
+    "none",
+    "high"
+   ],
+   "id": "mistralai/mistral-large-4-1t-a52b",
+   "in": 0,
+   "k": "mistral-large-4-1t-a52b",
+   "maxOut": 262144,
+   "name": "Mistral Large 4",
+   "out": 0,
+   "p": "nvidia",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-05"
+  },
+  {
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "moonshotai/kimi-k3.1-pro",
+   "in": 0,
+   "k": "kimi-k3-1-pro",
+   "maxOut": 65536,
+   "name": "Kimi K3.1 Pro",
+   "out": 0,
+   "p": "nvidia",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-23"
+  },
+  {
    "id": "nvidia/active-speaker-detection",
    "in": 0,
    "k": "active-speaker-detection",
@@ -9378,7 +9413,7 @@
    "upd": "2026-07-16"
   },
   {
-   "cr": 0.2,
+   "cr": 0.18,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9387,11 +9422,11 @@
     "max"
    ],
    "id": "moonshotai/kimi-k3.1-pro",
-   "in": 0.2403,
+   "in": 0.253,
    "k": "kimi-k3-1-pro",
    "maxOut": 1048576,
    "name": "Kimi K3.1 Pro",
-   "out": 8.4023,
+   "out": 8.8,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9570,9 +9605,9 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
    "in": 0.5,
    "k": "nemotron-3-ultra-550b-a55b",
-   "maxOut": 16384,
+   "maxOut": 128000,
    "name": "Nemotron 3 Ultra 550B A55B",
-   "out": 2.2,
+   "out": 2.15,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9612,10 +9647,10 @@
    "upd": "2026-06-02"
   },
   {
-   "cr": 0.01,
+   "cr": 0.04,
    "ctx": 1048576,
    "id": "nvidia/nemotron-3.5-lightning",
-   "in": 0.05,
+   "in": 0.07,
    "k": "nemotron-3-5-lightning",
    "maxOut": 262144,
    "name": "Nemotron 3.5 Lightning 30B A3B",
@@ -10749,7 +10784,7 @@
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.03,
+   "cr": 0.0375,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -10757,11 +10792,11 @@
     "high"
    ],
    "id": "openai/gpt-oss-20b",
-   "in": 0.03,
+   "in": 0.075,
    "k": "gpt-oss-20b",
-   "maxOut": 131072,
+   "maxOut": 65536,
    "name": "GPT OSS 20B",
-   "out": 0.13,
+   "out": 0.3,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17635,5 +17670,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-11-28T21:43:55.440Z"
+ "updatedAt": "2026-11-29T00:53:46.475Z"
 }
