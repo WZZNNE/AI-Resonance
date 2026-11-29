@@ -102,11 +102,6 @@
   "summary": "TLDR; Inkling 2 Mini is a new looped transformer model. It’s a multimodal Mixture-of-Experts with ~26B physical total and 3B active parameters per token. It uses a neat trick to increase capacity: some layers are visited in a loop that repeats three times, which makes it work like it had more parameters. It supports a 1M-token context size, accepts images and text inputs. Thinking Machines Lab ships the model in a mixed-precision format, with NVFP4 and MXFP8 expert weights. A DSpark drafter is also included for additional speed-up at a small memory cost. Inkling 2 Mini is much, much smaller th",
   "url": "https://huggingface.co/blog/inkling2mini"
  },
- "https://huggingface.co/drmhse/nano-edge-tts": {
-  "at": "2026-11-15T21:43:33.416Z",
-  "summary": "A 1.75M-parameter decoder for Kokoro-82M that runs no neural network at audio rate. Kokoro's text side (pronunciation, timing, pitch and all voices) is unchanged. Its 53.3M-parameter waveform decoder is replaced by two small networks that run 80 and 160 times a second and set per-frequency gains on a pulse train and on white noise. Two inverse STFTs turn the result into audio. Paper: No Network at Audio Rate: A 1.75M-Parameter Harmonic-plus-Noise Decoder for Kokoro-82M (method, results, listening tests and negative results). ¹ 240 validation sentences, PyTorch, Apple M4. ² Six validation sente",
-  "url": "https://huggingface.co/drmhse/nano-edge-tts"
- },
  "https://huggingface.co/n4ze3m/tiny-voca": {
   "at": "2026-11-18T15:44:04.319Z",
   "summary": "tiny-voca is a small English text-to-speech model with two voices, F2 (female) and M2 (male). The complete model, including the waveform generator, has 4.5M parameters and was trained from scratch on about 18 hours of synthetic speech. It runs about 70x faster than real time on four CPU threads. Text of any length works. The command reads it one sentence at a time and joins the audio. A text that ends without a mark gets a full stop. A sentence with nothing to read, such as one in another script, is skipped. The saved audio never peaks above 0.99. The graph takes phoneme ids and stress values ",
@@ -214,10 +209,6 @@
   "at": "2026-11-19T07:43:03.764Z",
   "url": "https://x.com/GoogleAI/status/2123117803775426737"
  },
- "https://t.co/KUSVPKdpBE": {
-  "at": "2026-11-15T21:43:33.416Z",
-  "url": "https://x.com/choang333/status/2121335484236386574"
- },
  "https://t.co/KXrB2BCwi4": {
   "at": "2026-11-25T00:52:59.785Z"
  },
@@ -228,10 +219,6 @@
  "https://t.co/LVdeqvvOU1": {
   "at": "2026-11-17T03:43:18.656Z",
   "url": "https://x.com/ammaar/status/2120605420066595029"
- },
- "https://t.co/Q0Y8QN94KN": {
-  "at": "2026-11-15T21:43:33.416Z",
-  "url": "https://x.com/muellerberndt/status/2121904277094592911"
  },
  "https://t.co/WIXn8l6AR1": {
   "at": "2026-11-19T07:43:03.764Z",
@@ -264,10 +251,6 @@
  "https://t.co/ceoc9awIqV": {
   "at": "2026-11-29T00:53:46.475Z",
   "url": "https://x.com/Kimi_Moonshot/status/2126154696947871760"
- },
- "https://t.co/fJraL9BpRb": {
-  "at": "2026-11-15T21:43:33.416Z",
-  "url": "https://x.com/_ellisbrown/status/2121335477244428419"
  },
  "https://t.co/igHvzweKdb": {
   "at": "2026-11-19T21:43:52.244Z",
