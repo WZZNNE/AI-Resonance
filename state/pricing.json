@@ -123,6 +123,21 @@
    "upd": "2026-10-23"
   },
   {
+   "alwaysOn": true,
+   "cr": 0.3,
+   "ctx": 1048576,
+   "id": "kimi/kimi-k3",
+   "in": 3,
+   "k": "kimi-k3",
+   "maxOut": 1048576,
+   "name": "Kimi K3",
+   "out": 15,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-07-16"
+  },
+  {
    "cr": 0.08,
    "ctx": 262144,
    "cw": 0.08,
@@ -228,6 +243,20 @@
    "upd": "2025-07-28"
   },
   {
+   "cr": 0.01,
+   "ctx": 32768,
+   "id": "qwen-flash-character",
+   "in": 0.05,
+   "k": "qwen-flash-character",
+   "maxOut": 32768,
+   "name": "Qwen Flash Character",
+   "out": 0.4,
+   "p": "alibaba",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-01-13"
+  },
+  {
    "cr": 0.32,
    "ctx": 32768,
    "id": "qwen-max",
@@ -240,6 +269,32 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-01-25"
+  },
+  {
+   "ctx": 16384,
+   "id": "qwen-mt-flash",
+   "in": 0.16,
+   "k": "qwen-mt-flash",
+   "maxOut": 8192,
+   "name": "Qwen-MT Flash",
+   "out": 0.49,
+   "p": "alibaba",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2025-11-11"
+  },
+  {
+   "ctx": 16384,
+   "id": "qwen-mt-lite",
+   "in": 0.12,
+   "k": "qwen-mt-lite",
+   "maxOut": 8192,
+   "name": "Qwen-MT Lite",
+   "out": 0.36,
+   "p": "alibaba",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2025-11-19"
   },
   {
    "ctx": 16384,
@@ -269,6 +324,20 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2025-09-11"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 131072,
+   "id": "qwen-plus-character",
+   "in": 0.5,
+   "k": "qwen-plus-character",
+   "maxOut": 32768,
+   "name": "Qwen Plus Character",
+   "out": 1.4,
+   "p": "alibaba",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-01-30"
   },
   {
    "cr": 0.1,
@@ -617,47 +686,57 @@
    "upd": "2026-11-16"
   },
   {
-   "cr": 0.059962,
+   "cr": 0.26,
+   "ctx": 1000000,
+   "efforts": [
+    "high",
+    "max"
+   ],
+   "id": "ZHIPU/GLM-5.2",
+   "in": 1.4,
+   "k": "glm-5-2",
+   "maxOut": 131072,
+   "name": "GLM-5.2",
+   "out": 4.4,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-06-13"
+  },
+  {
+   "cr": 0.26,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "ZHIPU/GLM-5.3",
+   "in": 1.4,
+   "k": "glm-5-3",
+   "maxOut": 131072,
+   "name": "GLM-5.3",
+   "out": 4.4,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-14"
+  },
+  {
+   "cr": 0.015006,
    "ctx": 1048576,
    "id": "antdigital/Ling-3.1-flash",
-   "in": 0.299808,
+   "in": 0.075031,
    "k": "ling-3-1-flash",
    "maxOut": 262144,
    "name": "Ling 3.1 Flash",
-   "out": 0.899425,
+   "out": 0.225093,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-09-29"
-  },
-  {
-   "alwaysOn": true,
-   "ctx": 32768,
-   "id": "deepseek-r1-distill-llama-70b",
-   "in": 0.287,
-   "k": "deepseek-r1-distill-llama-70b",
-   "maxOut": 16384,
-   "name": "DeepSeek R1 Distill Llama 70B",
-   "out": 0.861,
-   "p": "alibaba-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-01-01"
-  },
-  {
-   "alwaysOn": true,
-   "ctx": 32768,
-   "id": "deepseek-r1-distill-qwen-1-5b",
-   "in": 0,
-   "k": "deepseek-r1-distill-qwen-1-5b",
-   "maxOut": 16384,
-   "name": "DeepSeek R1 Distill Qwen 1.5B",
-   "out": 0,
-   "p": "alibaba-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-01-01"
   },
   {
    "ctx": 131072,
@@ -1387,15 +1466,15 @@
    "budget": {
     "max": 262144
    },
-   "cr": 0.0552,
+   "cr": 0.04416,
    "ctx": 1000000,
-   "cw": 0.345,
+   "cw": 0.276,
    "id": "qwen3.7-plus",
-   "in": 0.276,
+   "in": 0.2208,
    "k": "qwen3-7-plus",
    "maxOut": 131072,
    "name": "Qwen3.7 Plus",
-   "out": 1.101,
+   "out": 0.8808,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
@@ -2320,7 +2399,7 @@
    "upd": "2026-07-31"
   },
   {
-   "cr": 0.014,
+   "cr": 0.00686,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -2329,11 +2408,11 @@
     "max"
    ],
    "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-   "in": 0.44,
+   "in": 0.2156,
    "k": "deepseek-v4-flash-vision-exp",
    "maxOut": 384000,
    "name": "DeepSeek V4 Flash Vision Exp",
-   "out": 1.32,
+   "out": 0.6468,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -2380,7 +2459,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.006,
+   "cr": 0.0042,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -2390,18 +2469,18 @@
     "max"
    ],
    "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "in": 0.2,
+   "in": 0.14,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.6,
+   "out": 0.42,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-09-10"
   },
   {
-   "cr": 0.006,
+   "cr": 0.00294,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -2410,11 +2489,11 @@
     "max"
    ],
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "in": 0.2,
+   "in": 0.098,
    "k": "deepseek-v4-1-flash-1017",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017",
-   "out": 0.6,
+   "out": 0.294,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -2736,7 +2815,7 @@
    "upd": "2026-07-16"
   },
   {
-   "cr": 0.2,
+   "cr": 0.19,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -2744,11 +2823,11 @@
     "max"
    ],
    "id": "moonshotai/Kimi-K3.1-Pro",
-   "in": 2,
+   "in": 1.9,
    "k": "kimi-k3-1-pro",
    "maxOut": 943718,
    "name": "Kimi K3.1 Pro",
-   "out": 10,
+   "out": 9.5,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3105,7 +3184,7 @@
    "upd": "2026-05-21"
   },
   {
-   "cr": 0.05,
+   "cr": 0.0375,
    "ctx": 262144,
    "efforts": [
     "low",
@@ -3113,11 +3192,11 @@
     "xhigh"
    ],
    "id": "Qwen/Qwen3.8-27B",
-   "in": 0.2,
+   "in": 0.15,
    "k": "qwen3-8-27b",
    "maxOut": 32768,
    "name": "Qwen3.8 27B",
-   "out": 2.5,
+   "out": 1.875,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3257,7 +3336,7 @@
    "upd": "2026-11-20"
   },
   {
-   "cr": 0.03,
+   "cr": 0.0285,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -3268,11 +3347,11 @@
     "max"
    ],
    "id": "thinkingmachines/Inkling-2-Small",
-   "in": 0.3,
+   "in": 0.285,
    "k": "inkling-2-small",
    "maxOut": 131072,
    "name": "Inkling 2 Small",
-   "out": 1,
+   "out": 0.95,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3309,14 +3388,14 @@
    "upd": "2026-09-22"
   },
   {
-   "cr": 0.0036,
+   "cr": 0.00324,
    "ctx": 1048576,
    "id": "XiaomiMiMo/MiMo-V2.6-Pro",
-   "in": 0.43,
+   "in": 0.387,
    "k": "mimo-v2-6-pro",
    "maxOut": 131072,
    "name": "MiMo-V2.6-Pro",
-   "out": 0.87,
+   "out": 0.783,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3354,19 +3433,19 @@
    "upd": "2025-12-22"
   },
   {
-   "cr": 0.14,
+   "cr": 0.105,
    "ctx": 1048576,
-   "cw": 0.9375,
+   "cw": 0.703125,
    "efforts": [
     "high",
     "max"
    ],
    "id": "zai-org/GLM-5.2",
-   "in": 0.75,
+   "in": 0.5625,
    "k": "glm-5-2",
    "maxOut": 32768,
    "name": "GLM-5.2",
-   "out": 2.4,
+   "out": 1.8,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3374,7 +3453,7 @@
    "upd": "2026-06-13"
   },
   {
-   "cr": 0.2,
+   "cr": 0.125,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -3382,18 +3461,18 @@
     "max"
    ],
    "id": "zai-org/GLM-5.3",
-   "in": 0.9,
+   "in": 0.5625,
    "k": "glm-5-3",
    "maxOut": 131072,
    "name": "GLM-5.3",
-   "out": 4,
+   "out": 2.5,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.03,
+   "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -3401,11 +3480,11 @@
     "max"
    ],
    "id": "zai-org/GLM-5.3-Flash",
-   "in": 0.15,
+   "in": 0.09,
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
-   "out": 0.5,
+   "out": 0.3,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -4878,34 +4957,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-19"
-  },
-  {
-   "cr": 0.03,
-   "ctx": 256000,
-   "id": "codestral-2508",
-   "in": 0.3,
-   "k": "codestral-2508",
-   "maxOut": 8192,
-   "name": "Codestral 25.08",
-   "out": 0.9,
-   "p": "mistral",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2025-07-30"
-  },
-  {
-   "cr": 0.03,
-   "ctx": 256000,
-   "id": "codestral-latest",
-   "in": 0.3,
-   "k": "codestral-latest",
-   "maxOut": 4096,
-   "name": "Codestral (latest)",
-   "out": 0.9,
-   "p": "mistral",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2025-01-04"
   },
   {
    "cr": 0.007,
@@ -7634,12 +7685,12 @@
    "in": 0.1,
    "k": "ui-tars-1-5-7b",
    "maxOut": 2048,
-   "name": "UI-TARS 7B ",
+   "name": "UI-TARS 1.5 7B",
    "out": 0.2,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
-   "upd": "2025-07-22"
+   "upd": "2025-04-16"
   },
   {
    "ctx": 128000,
@@ -7970,7 +8021,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-10-17"
+   "upd": "2026-10-16"
   },
   {
    "cr": 0.3,
@@ -12279,7 +12330,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2025-07-08"
+   "upd": "2025-07-02"
   },
   {
    "cr": 0.2,
@@ -13144,6 +13195,17 @@
    "k": "gemini-4-hydrogen",
    "name": "google/gemini-4-hydrogen",
    "out": 7.5,
+   "p": "perplexity",
+   "reasoning": false,
+   "src": "litellm"
+  },
+  {
+   "cr": 0.15,
+   "id": "google/gemini-4-neon",
+   "in": 3,
+   "k": "gemini-4-neon",
+   "name": "google/gemini-4-neon",
+   "out": 15,
    "p": "perplexity",
    "reasoning": false,
    "src": "litellm"
@@ -15409,6 +15471,27 @@
    "upd": "2026-05-29"
   },
   {
+   "cr": 0.10504,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "step-5",
+   "in": 1.05043,
+   "k": "step-5",
+   "maxOut": 65536,
+   "name": "Step 5",
+   "out": 3.00124,
+   "p": "stepfun",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
+  },
+  {
    "cr": 0.10461,
    "ctx": 1000000,
    "efforts": [
@@ -15615,25 +15698,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-08-26"
-  },
-  {
-   "cr": 0.033,
-   "ctx": 256000,
-   "efforts": [
-    "none",
-    "low",
-    "high"
-   ],
-   "id": "hy3",
-   "in": 0.132,
-   "k": "hy3",
-   "maxOut": 128000,
-   "name": "Hy3",
-   "out": 0.528,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-07-06"
   },
   {
    "cr": 0.042,
@@ -16093,20 +16157,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-10-15"
-  },
-  {
-   "ctx": 262144,
-   "id": "Prism-ML/Ternary-Bonsai-27B",
-   "in": 0,
-   "k": "ternary-bonsai-27b",
-   "maxOut": 65536,
-   "name": "Ternary Bonsai 27B",
-   "out": 0,
-   "p": "togetherai",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-07-04"
   },
   {
    "ctx": 262144,
@@ -17786,5 +17836,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-11-30T15:43:34.883Z"
+ "updatedAt": "2026-11-30T18:43:32.649Z"
 }
