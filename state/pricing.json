@@ -12,7 +12,7 @@
    "id": "deepseek-v4-flash-0731",
    "in": 0.44,
    "k": "deepseek-v4-flash-0731",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4 Flash 0731",
    "out": 1.32,
    "p": "alibaba",
@@ -474,6 +474,32 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-02-23"
+  },
+  {
+   "ctx": 262144,
+   "id": "qwen3.5-omni-flash",
+   "in": 0.4,
+   "k": "qwen3-5-omni-flash",
+   "maxOut": 65536,
+   "name": "Qwen3.5 Omni Flash",
+   "out": 2.2,
+   "p": "alibaba",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-03-30"
+  },
+  {
+   "ctx": 262144,
+   "id": "qwen3.5-omni-plus",
+   "in": 1.4,
+   "k": "qwen3-5-omni-plus",
+   "maxOut": 65536,
+   "name": "Qwen3.5 Omni Plus",
+   "out": 8.3,
+   "p": "alibaba",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-03-30"
   },
   {
    "budget": {},
@@ -4530,7 +4556,7 @@
    "upd": "2026-09-02"
   },
   {
-   "cr": 0.1,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -4538,18 +4564,18 @@
     "high"
    ],
    "id": "gemini-4-argon",
-   "in": 2,
+   "in": 4,
    "k": "gemini-4-argon",
    "maxOut": 32768,
    "name": "Gemini 4 Argon",
-   "out": 10,
+   "out": 20,
    "p": "google",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-13"
   },
   {
-   "cr": 0.1,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -4557,11 +4583,11 @@
     "high"
    ],
    "id": "gemini-4-carbon",
-   "in": 2,
+   "in": 4,
    "k": "gemini-4-carbon",
    "maxOut": 32768,
    "name": "Gemini 4 Carbon",
-   "out": 10,
+   "out": 20,
    "p": "google",
    "reasoning": true,
    "src": "models.dev",
@@ -6294,9 +6320,9 @@
    "upd": "2026-04-23"
   },
   {
-   "cr": 0.4,
+   "cr": 0.5,
    "ctx": 1050000,
-   "cw": 5,
+   "cw": 6.25,
    "efforts": [
     "none",
     "low",
@@ -6306,11 +6332,11 @@
     "max"
    ],
    "id": "gpt-5.6",
-   "in": 4,
+   "in": 5,
    "k": "gpt-5-6",
    "maxOut": 128000,
    "name": "GPT-5.6",
-   "out": 20,
+   "out": 30,
    "p": "openai",
    "reasoning": true,
    "src": "models.dev",
@@ -6340,9 +6366,9 @@
    "upd": "2026-07-09"
   },
   {
-   "cr": 0.4,
+   "cr": 0.5,
    "ctx": 1050000,
-   "cw": 5,
+   "cw": 6.25,
    "efforts": [
     "none",
     "low",
@@ -6352,11 +6378,11 @@
     "max"
    ],
    "id": "gpt-5.6-sol",
-   "in": 4,
+   "in": 5,
    "k": "gpt-5-6-sol",
    "maxOut": 128000,
    "name": "GPT-5.6 Sol",
-   "out": 20,
+   "out": 30,
    "p": "openai",
    "reasoning": true,
    "src": "models.dev",
@@ -6751,7 +6777,7 @@
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
-   "out": 5,
+   "out": 4.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -6778,20 +6804,20 @@
    "upd": "2026-08-01"
   },
   {
-   "cr": 0.1,
+   "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.1875,
+   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
     "high"
    ],
    "id": "~google/gemini-carbon-latest",
-   "in": 2,
+   "in": 4,
    "k": "gemini-carbon-latest",
    "maxOut": 943718,
    "name": "Gemini Carbon Latest",
-   "out": 10,
+   "out": 20,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -6861,20 +6887,20 @@
    "upd": "2026-11-30"
   },
   {
-   "cr": 0.1,
+   "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.1875,
+   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
     "high"
    ],
    "id": "~google/gemini-pro-latest",
-   "in": 2,
+   "in": 4,
    "k": "gemini-pro-latest",
    "maxOut": 943718,
    "name": "Gemini Pro Latest",
-   "out": 10,
+   "out": 20,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7185,6 +7211,27 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-02-04"
+  },
+  {
+   "cr": 0.03,
+   "ctx": 1048568,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "amazon/ergo-1.0",
+   "in": 1,
+   "k": "ergo-1-0",
+   "maxOut": 131072,
+   "name": "Ergo 1.0",
+   "out": 3,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-01"
   },
   {
    "ctx": 1000000,
@@ -7940,11 +7987,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.87725,
+   "in": 0.84683,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5082,
+   "out": 1.5369,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8375,40 +8422,40 @@
    "upd": "2026-09-02"
   },
   {
-   "cr": 0.1,
+   "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.1875,
+   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
     "high"
    ],
    "id": "google/gemini-4-argon",
-   "in": 2,
+   "in": 4,
    "k": "gemini-4-argon",
    "maxOut": 65536,
    "name": "Gemini 4 Argon",
-   "out": 10,
+   "out": 20,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-13"
   },
   {
-   "cr": 0.1,
+   "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.1875,
+   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
     "high"
    ],
    "id": "google/gemini-4-carbon",
-   "in": 2,
+   "in": 4,
    "k": "gemini-4-carbon",
    "maxOut": 65536,
    "name": "Gemini 4 Carbon",
-   "out": 10,
+   "out": 20,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10284,9 +10331,9 @@
    "upd": "2026-07-09"
   },
   {
-   "cr": 0.4,
+   "cr": 0.5,
    "ctx": 1050000,
-   "cw": 5,
+   "cw": 6.25,
    "efforts": [
     "none",
     "low",
@@ -10296,20 +10343,20 @@
     "max"
    ],
    "id": "openai/gpt-5.6-sol",
-   "in": 4,
+   "in": 5,
    "k": "gpt-5-6-sol",
    "maxOut": 128000,
    "name": "GPT-5.6 Sol",
-   "out": 20,
+   "out": 30,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-07-09"
   },
   {
-   "cr": 0.4,
+   "cr": 0.5,
    "ctx": 1050000,
-   "cw": 5,
+   "cw": 6.25,
    "efforts": [
     "none",
     "low",
@@ -10319,11 +10366,11 @@
     "max"
    ],
    "id": "openai/gpt-5.6-sol-pro",
-   "in": 4,
+   "in": 5,
    "k": "gpt-5-6-sol-pro",
    "maxOut": 128000,
    "name": "GPT-5.6 Sol Pro",
-   "out": 20,
+   "out": 30,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11783,6 +11830,19 @@
    "upd": "2026-10-13"
   },
   {
+   "ctx": 1000000,
+   "id": "scaledown/toolcall:free",
+   "in": 0,
+   "k": "toolcall",
+   "maxOut": 900000,
+   "name": "Toolcall (free)",
+   "out": 0,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-12-01"
+  },
+  {
    "cr": 0.04,
    "ctx": 256000,
    "efforts": [
@@ -11820,7 +11880,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-30"
+   "upd": "2026-12-01"
   },
   {
    "cr": 0.1,
@@ -15108,7 +15168,7 @@
    "p": "stepfun",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-30"
+   "upd": "2026-12-01"
   },
   {
    "cr": 0.10461,
@@ -17455,5 +17515,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-01T15:47:20.290Z"
+ "updatedAt": "2026-12-01T18:50:50.078Z"
 }

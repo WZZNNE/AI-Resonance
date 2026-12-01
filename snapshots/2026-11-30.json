@@ -2468,10 +2468,10 @@
    "metrics": {
     "codeStars": 31,
     "hfComments": 6,
-    "hfUpvotes": 73,
+    "hfUpvotes": 74,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
     "arxivId": "2611.24578",
@@ -2494,7 +2494,7 @@
     "codeUrl": "https://github.com/beita6969/BaseRSI",
     "hfComments": 6,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 73,
+    "hfUpvotes": 74,
     "hfUrl": "https://huggingface.co/papers/2611.24578",
     "orgs": [
      "Chinese University of Hong Kong, Shenzhen"
@@ -2539,7 +2539,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions. As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation. It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence. Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs. Our code is available at https://github.com/tianyi-lab/EpiCompass.",
     "arxivId": "2611.25214",
@@ -2593,7 +2593,7 @@
     "hfUpvotes": 4,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-calling, such data, especially in realistic multi-turn settings, remains extremely scarce. To address this scarcity, we introduce TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M validated preference pairs, derived from Agent-Ark/Toucan-1.5M (apache-2.0) conversations. The dataset consists of multi- and single-turn interactions and includes parallel and sequential function calls. Additionally, we release TOUMAII-Gen, a synthetic data generation pipeline that consumes tool-calling SFT datasets and generates a preference dataset with naturally occurring model-generated tool-calling failure modes. To validate the effectiveness of our DPO data, we fine-tune a 3-billion-parameter model, achieving performance parity with other high-quality tool-calling preference datasets. Furthermore, we release a second small preference dataset derived from ToolACE (apache-2.0), showcasing the source-agnostic nature of our pipeline. We release the complete code and datasets: https://github.com/tum-ai/toumaii-gen and https://huggingface.co/collections/tum-ai/toumaii-generated-datasets",
     "arxivId": "2611.26722",
@@ -2647,7 +2647,7 @@
     "hfUpvotes": 6,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling. In this work, we revisit continued fraction-based channel mixing with the goal of improving its performance and simplifying integration into standard pre-training protocols for language models. We achieve this by two simple yet critical contributions: i) we propose a novel non-expanding gated continued fraction inspired architectural component to replace feedforward layers in established language model architectures that may use vanilla multilayer perceptrons or gated linear units or (vanilla/gated) experts in mixture-of-experts (MoE) type architectures. ii) We propose a way to re-implement divisions -- the non-linearity in these architectures -- in terms of logarithms and exponentials. By experimenting on different language modeling architectures such as GPT-2, Llama-3, Mamba-2 and (nano) Llama-MoE we find that our proposed architecture performs similarly or significantly better than the continued fraction architecture proposed in prior work along with having higher throughput. In addition, our re-implementation of divisions makes training of deeper CoFrGeNets stable without the need for incremental training which was proposed in prior work as a means to stabilize training, but added notable complexity to existing large language model training implementations. Code is available at http://github.com/IBM/CoFrNets",
     "arxivId": "2611.26835",
@@ -2708,7 +2708,7 @@
     "hfUpvotes": 27,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory nodes. This map guides the agent toward unvisited areas and provides executable routes to known locations. For multi-session navigation, we introduce agent-guided relocalization, whereby the agent infers an area prior from current observations and stored memory records to constrain geometric matching and localize the robot within the stored map. Together, these designs enable efficient navigation across session and successive object goals. Experiments show that our method outperforms baselines on single-object, multi-object, and demand-driven navigation benchmarks, with particularly strong gains in path efficiency. Multi-session evaluation demonstrates that the constructed memory can be reused, while deployment on a real quadruped robot further shows the system's applicability. Project Page: https://zju3dv.github.io/SuperNav-1.5/",
     "arxivId": "2611.29912",
@@ -2764,7 +2764,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides coarse structure first, while the noise level is still above 0.9. Few-step samplers cross this range in their first steps, which account for 25-52% of their distance to the 50-step reference. Because this decision is coarse, a half-resolution run from the same coarse noise can make nearly the same decision at a third of the cost. We therefore propose Decide-then-Render (DtR), a training-free sampler that decides the composition in a few low-resolution steps, rebuilds the full-resolution state with the seed's own noise and renders the details. On 4 large models, DtR runs 11-25times faster than the reference sampler. At each speed-up, it is closer to the reference and rated higher by ImageReward than every compared sampler, including few-step schedules calibrated per budget and published multi-resolution samplers. On FLUX.1-dev, it remains the most faithful sampler down to about 8times, ahead of caching accelerators. A user study on this model found DtR's samples closer to the reference in 86% of pairwise trials. DtR transfers to a held-out model and to video, and distilled models can serve as its renderers. Project link: https://duanhuiran.github.io/DtR",
     "arxivId": "2611.30728",
@@ -2823,7 +2823,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented. Our probing study shows that complementary future representations can be compressed into a few tokens while retaining most of their action-decoding performance. Motivated by this finding, we introduce LeanWAM, a latent WAM that transfers video priors from a frozen video generator to a lightweight policy via two-stage training. In the first stage, a Future Extractor compresses observed transitions into 32 predictive tokens. These tokens condition the frozen generator and are jointly shaped by action, RGB, semantic, and geometric supervision, while a compact readout of the generator's hidden states supplies complementary world tokens. The second stage distills both representations into the policy, which learns to predict them from current observations while generating actions. With 1.4B parameters and no large-scale embodied pretraining, LeanWAM outperforms strong vision-language-action (VLA) and WAM baselines on LIBERO, LIBERO-Plus, and RoboTwin~2.0. It predicts an action chunk in 25.1\\,ms on an A100 GPU, 12.3--41.5times faster than representative WAMs. These results demonstrate that compact predictive supervision can transfer video priors to robust and efficient control.",
     "arxivId": "2611.31740",
@@ -2885,7 +2885,7 @@
     "hfUpvotes": 16,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models. To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance. With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%). Behavioral analysis further shows that RL reduces repetitive-call rates by up to 4times, shortens successful executions, and improves recovery from negative feedback. Project page: https://aim-uofa.github.io/RoboHarness-RL/",
     "arxivId": "2611.32016",
@@ -2953,7 +2953,7 @@
     "hfUpvotes": 51,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.",
     "arxivId": "2611.32172",
@@ -3012,7 +3012,7 @@
     "hfUpvotes": 7,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Video world models synthesize photorealistic observations in response to user actions but struggle to remain consistent over long interactions. Coding agents and text-to-3D models instead generate explicit 3D worlds whose geometry and state persist by construction, but whose appearance falls far short of photorealism. Recent methods combine the strengths of both by rendering such worlds into coarse proxies that guide a video model. However, since these proxies only specify where things are, the renderer must invent what they look like as the world is explored, and anything it forgets is reinvented when a surface reappears. Our key insight is that a mesh identifies which surface each pixel shows, across frames and views, even as objects move, allowing it to serve as an address for what the renderer generates. We propose M2R (Mesh to Remember), a few-step causal video renderer that stores its own features on the surfaces they depict, in each object's frame, and retrieves them by rasterizing the mesh whenever those surfaces come back into view. Appearance thus travels with objects wherever they move, persists across revisits, and is shared by every agent that observes it, while memory grows with the surfaces seen instead of the number of frames. Trained only on synthetic data, M2R transfers zero-shot to real indoor scans and to worlds authored by coding agents. It outperforms state-of-the-art methods in consistency across static, dynamic, and multi-agent benchmarks, more than doubling object permanence and nearly doubling cross-agent consistency, while rendering 720p video in real time (40 FPS).",
     "arxivId": "2611.32445",
@@ -3065,7 +3065,7 @@
     "hfUpvotes": 10,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires iterative information gathering, query reformulation, and evidence-based verification rather than a single retrieval step. To address these requirements, we present Bathys 9B and 27B deep search agents built around a training framework that spans verifiable question synthesis, post-training, and online reinforcement learning (RL) under context compression. Our high-quality data construction ensures both search depth and reliability: each clue is reformulated as an indirect reference requiring independent retrieval, and retained evidence chains enable verification that the clues jointly determine a unique answer. Curated trajectories underpin a pipeline of supervised fine-tuning (SFT), Kahneman-Tversky Optimization (KTO), and Compaction-Managed Group Sequence Policy Optimization (CM-GSPO): SFT provides a stable foundation for tool use over long horizons and query reformulation; KTO uses binary feedback on trajectories to improve the selection of answers grounded in evidence; CM-GSPO optimizes execution sub-trajectories with length-normalized likelihood ratios on the recorded rollout contexts and reweights sub-trajectory advantages to correct the extra weighting introduced by independently averaging sub-trajectory losses. Bathys 9B and 27B attain 66.51% and 80.49% on BrowseComp, respectively, under an evaluation protocol with trajectory self-verification and conditional retries.",
     "arxivId": "2611.32660",
@@ -3130,7 +3130,7 @@
     "hfUpvotes": 30,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors disagreement among actions sampled by a diffusion policy. When disagreement crosses a threshold, a frozen GPT controller uses retrieved experience to continue the episode. During sleep, Conflict-Aware Experience Reweighting (CAER) compares visually matched successful trajectories and downweights conflicting action windows with more steps remaining to success. The policy imitates the reweighted successes and learns from both successes and failures through offline advantage-guided RL before collecting the next round. After final online PPO refinement, the autonomous policy succeeded in 100% evaluations on each of six LIBERO tasks and 100% trials on each of two real-robot tasks.",
     "arxivId": "2611.34043",
@@ -3188,7 +3188,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Open-vocabulary change detection (OVCD) aims to localise user-specified changes without retraining for predefined categories. Existing approaches typically rely on textual descriptions and combine separate models for region proposal, semantic recognition, and temporal comparison. This limits how target concepts can be expressed and makes detection dependent on several intermediate predictions. We introduce OVTSID3, a training-free framework that unifies region grouping, concept identification, and temporal comparison in the representation space of DINOv3. OVTSID3 supports two complementary modes of concept specification: zero-shot textual queries or one-shot visual prompting through a masked reference pair. OVTSID3 outperforms all prior training-free OVCD methods on two building and two natural-disaster benchmarks, raising the average F1 by 8.9 points. OVTSID3 also supports semantic change detection and achieves state-of-the-art on SECOND. These results demonstrate the flexibility of a unified representation for text- or example-guided change detection without task-specific model training.",
     "arxivId": "2611.34430",
@@ -3244,7 +3244,7 @@
     "hfUpvotes": 9,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under the Apache 2.0 license. The model combines Kimi Delta Attention with full attention, uses Attention Residuals, and is trained with Muon. Training comprises general pretraining on 17.5 trillion tokens, two context-extension stages, and a dedicated stage for reasoning and agentic interaction. We describe the data collection and augmentation pipelines, evaluation protocols, architectural ablations, and scaling-law experiments. We identify the limitations of held-out training loss as a proxy for downstream performance and introduce an auxiliary loss on mixture-of-experts outputs to stabilize training at the predicted learning rate. Domain-specific data selection and augmentation improve factual knowledge, mathematics, and programming skills, while agent trajectories introduced during pretraining improve performance on agentic benchmarks after supervised fine-tuning. In zero-shot reasoning evaluation, the model achieves leading results among open base models of comparable size, with 88.7% pass@8 on IMO-AnswerBench and 82.9% pass@8 on LiveCodeBench v5-v6. To evaluate Russian-language factual knowledge, we introduce and release two benchmarks with their evaluation protocols: WikiWebFacts, which tests short factual questions drawn from encyclopedic sources and search queries, and HardMultiQA, which tests more demanding factual questions inspired by user interactions. Our model scores 86.5% on WikiWebFacts and 67.9% on HardMultiQA, compared with 83.2% and 65.4% for DeepSeek-V4-Flash-Base (284B total and 13B active parameters) and 72.8% and 54.5% for Nemotron-3-Super-120B-A12B-Base (120B total and 12B active parameters), outperforming both larger models on these benchmarks.",
     "arxivId": "2611.34529",
@@ -3317,7 +3317,7 @@
     "hfUpvotes": 3,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Comparing ensembles, routers and cascades requires the output of every model on every item, and its cost. Stored collections built for routing keep no per-option probabilities. We provide a dataset on which ensemble methods, routers and cascades are simulated quickly, without new model calls. DecisionReplay holds the probability vectors of 17 commercial decision models, endpoints that return a probability for every answer option, on 35 benchmarks, with the token counts, billed cost and measured latency of every call, all released. A deterministic simulator replays any policy that selects, combines or cascades them. One well-chosen model per benchmark is hard to beat: pooling all models loses 2.7 accuracy points to it, and stacking gains 1.0 points at 3.4 times its cost. The models are wrong together: two that are both wrong choose the same wrong option in 72% of cases. The best router matches that model at 64% of its cost, and certified early exit cuts the cost of a stacked ensemble by 43% without changing an answer. DecisionReplay makes it cheap and fast to test whether a new method changes these results.",
     "arxivId": "2611.34627",
@@ -3367,7 +3367,7 @@
     "hfUpvotes": 34,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100 open-ended research problems spanning five broad scientific areas and 23 domains. To ensure high quality, every problem is drawn from active research in its field and individually reviewed by domain experts. Each problem is posed as a task of iterative improvement: an agent has up to 12 hours to improve a working starter solution, and REE scores the result on a common scale against an established expert solution evaluated under comparable conditions. By this measure, two of the four frontier agents we evaluate, Claude Opus 5.5 and GPT-6.1 Sol, outperform the expert solutions on 86% and 81% of problems, across all five scientific areas. Their runs also show how they do so: both agents surpass the expert solutions within the first two hours on average, and their best solutions mostly tailor or combine established methods of the field. REE thus provides a unified framework for evaluating autonomous scientific research, capturing both improvements over established methods and the research processes behind them.",
     "arxivId": "2611.34646",
@@ -3430,12 +3430,12 @@
    "category": "research",
    "key": "arxiv:2611.34703",
    "metrics": {
-    "codeStars": 14,
+    "codeStars": 16,
     "hfComments": 2,
-    "hfUpvotes": 40,
+    "hfUpvotes": 42,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
     "arxivId": "2611.34703",
@@ -3452,11 +3452,11 @@
      "Zhaoxiang Zhang"
     ],
     "categories": [],
-    "codeStars": 14,
+    "codeStars": 16,
     "codeUrl": "https://github.com/LiberCoders/Maco-RL",
     "hfComments": 2,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 40,
+    "hfUpvotes": 42,
     "hfUrl": "https://huggingface.co/papers/2611.34703",
     "pdfUrl": "https://arxiv.org/pdf/2611.34703"
    },
@@ -3498,7 +3498,7 @@
     "hfUpvotes": 7,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce μ-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\\% tool-free and 65.44\\% tool-augmented success, while open-weight models remain below 20\\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, μ-Bench provides a rigorous testbed for shared voice agents.",
     "arxivId": "2611.34920",
@@ -3556,7 +3556,7 @@
     "hfUpvotes": 3,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one model-based component of that rule. A gate can reject wrong answers while changing which examples enter training, so gate quality and update utility are separate measurements. We study this measurement problem by comparing six binary admission rules under a fixed proposer, learner, update recipe, one-epoch schedule, and 48-example budget on two program-generated counting tasks. Four fixed checkpoints score candidates; the three primary rules use five ranking seeds and three fitted seeds per set, while controls use the original ranking seed. Across five rankings of the three primary rules, the signed mean held-out-accuracy difference (InternVL 2B minus Self-check) was +6.6% on shape (descriptive range +2.2% to +12.3%) and +1.5% on color (range -2.1% to +8.1%). The corresponding Random minus Self-check differences were +2.3% on shape and -0.6% on color. These ranges summarize the five ranking-seed results. In an original-seed diagnostic with three fitted updates per target, replacing proposer targets with program targets yielded signed mean held-out-accuracy differences of +18.4% on shape and +8.6% on color for Self-check. The results show why answer admission, selected-target precision, and downstream update utility should be measured separately.",
     "arxivId": "2611.35051",
@@ -3612,12 +3612,12 @@
    "category": "research",
    "key": "arxiv:2611.35081",
    "metrics": {
-    "codeStars": 9,
+    "codeStars": 12,
     "hfComments": 3,
     "hfUpvotes": 111,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km.",
     "arxivId": "2611.35081",
@@ -3640,7 +3640,7 @@
      "Qian Zhang"
     ],
     "categories": [],
-    "codeStars": 9,
+    "codeStars": 12,
     "codeUrl": "https://github.com/GarlicBa/EponaX",
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -3680,7 +3680,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, with optional camera conditioning. A shared point-query representation integrates spatiotemporal attention and cross-view fusion, while metric camera positional encoding incorporates calibrated geometry without compromising physical scale. Geometry-preserving scale augmentation encourages the model to use camera baselines for metric prediction. Beyond supervised learning, SCALE4D's flexible camera conditioning enables asymmetric self-training, where stronger camera-conditioned predictions supervise RGB-only inference on unlabeled videos. Across egocentric and robotic benchmarks, SCALE4D achieves strong metric tracking and depth without ground-truth scale alignment. We further demonstrate zero-shot generalization to larger numbers of views, with performance continuing to improve beyond the maximum of three views seen during training.",
     "arxivId": "2611.35119",
@@ -3749,7 +3749,7 @@
     "hfUpvotes": 16,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student. When the teacher misidentifies an object attribute, misinterprets a spatial relation, or misreads a scene, the resulting erroneous claims can become supervision targets for the student's intermediate reasoning steps. Existing vision-based OPD methods reweight or redirect the distillation signal toward image content, leaving individual visual claims in the teacher's reasoning unverified. We propose Visual Verification for On-Policy Distillation (VV-OPD), which checks whether the image supports the visual claims made at each step of the teacher's reasoning. VV-OPD uses the verification results to construct contrastive pairs that train the student policy to favor reasoning steps grounded in visual evidence. Across eight benchmarks, VV-OPD improves over OPD by 6.86 points on mathematical reasoning and 4.37 points on general multimodal reasoning, while reducing step-level visual evidence errors by 3.34 and 2.34 points, respectively. Our findings suggest that step-level visual verification can make distillation more reliable by reducing the propagation of teacher errors while improving the student's final-answer accuracy.",
     "arxivId": "2611.35321",
@@ -3810,10 +3810,10 @@
    "metrics": {
     "codeStars": 8,
     "hfComments": 3,
-    "hfUpvotes": 7,
+    "hfUpvotes": 8,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic framework operating via Blender code. A perception-grounded codification agent first reconstructs a reusable scene program from raw video. A separate reasoning agent then works from this program alone, isolating the effect of the state, and reads it to answer questions or writes to it via edits, simulation, and rendering. Across seven read and write task families, three findings emerge. (1) Executable states help when a task reduces to explicit geometric operations on 3D structure, such as imagined-viewpoint reasoning, novel-view rendering, and rigid object placement. (2) They fall short when answers combine several noisy state estimates (e.g., object order) or depend on physical realism, such as hand interaction, fluids, and photorealism. (3) Executable states outperform raw perception inputs, and their effectiveness in reasoning depends on the accuracy of task-relevant information rather than visual fidelity. Different tasks tolerate different levels of reconstruction error. We hope our study motivates hybrid world models that combine the complementary strengths of executable code and diffusion models, where code maintains persistent scene structure and supports planning, and diffusion models handle photorealistic and non-rigid rendering.",
     "arxivId": "2611.35375",
@@ -3831,7 +3831,7 @@
     "codeUrl": "https://github.com/Yui010206/VideoCoS-code",
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 7,
+    "hfUpvotes": 8,
     "hfUrl": "https://huggingface.co/papers/2611.35375",
     "orgs": [
      "University of North Carolina at Chapel Hill"
@@ -3875,7 +3875,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or entangle instructions and their references, and training them to compose edits means rebuilding compositional data for every new task. We instead compose edits zero-shot with a frozen single-instruction editor. Our cross-attention analysis shows: (i) each instruction alone finds its target and lands its edit, (ii) a joint prompt locates every target but entangles the instructions, and (iii) separate contexts keep the edits apart but weaken them, since each region splits its attention over all contexts. Building on these, we propose TACO-Zero (Token Assignment for COmpositional video editing), which encodes each instruction separately and finds its target region from cross-attention over a few denoising steps. It then renders all edits at once, assigning each region's video tokens to attend only to its own instruction and reference. TACO-Zero plugs into cross-attention DiTs and MMDiTs without any additional training. Since existing benchmarks lack references or thin out as the number of instructions grows, we build TACO-Bench, a benchmark with 500 records balanced over two to five instructions and one to five references, and each instruction scored on its own. TACO-Zero lifts the share of landed edits from 24.51% to 37.20% on Kiwi-Edit and from 54.11% to 57.37% on JoyAI-Video-Edit.",
     "arxivId": "2611.35430",
@@ -3930,7 +3930,7 @@
     "hfUpvotes": 4,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent retrieval steps before executing it. In this paper, we propose VideoNPC, an agentic Navigation framework that includes a multimodal navigational memory with Predictive Control for long-video understanding. To organize long videos for relational navigation, the memory consists of a multimodal index that encodes visual streams and text captions into a unified space and a locator-concept-evidence graph that retrieves multifaceted and grounded relations. In parallel, we introduce model predictive retrieval control (MPRC), which asks the agent to plan candidate proposals and tool-execution actions and then selects one for execution using a verifier that evaluates the expected utility gain estimated by a dynamics model. Unlike conventional direct reason-then-act pipelines, MPRC anticipates downstream information consequences through receding-horizon planning. Experiments on EgoSchema, LVBench, VideoMME, and LongVideoBench demonstrate that VideoNPC achieves relative improvements of 5.4% over agentic baselines and 7.8% over its strongest base model, highlighting the benefits of combining multimodal navigational memory with uncertainty-aware receding-horizon planning.",
     "arxivId": "2611.35465",
@@ -3988,7 +3988,7 @@
     "hfUpvotes": 10,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode rather than by their content, or select what to keep by content but rely on additional supervision. Moreover, even when the relevant frame is kept, an unexpected event, which cannot be predicted from the observed history, is often visible in a small region for only a few frames, so the policy may not attend to it. To address both limitations, we present EM-WAM, a world action model with two complementary memories, which use the video expert's own signals without additional supervision. Specifically, the endogenous memory is driven top-down by the task goal and records how the state changes as the task progresses. It uses a state-refresh score from the gated layers of the video expert to retain informative frames in full and compress the others into a few visual summary tokens. The exogenous memory is driven bottom-up by unexpected events. It stores these events and uses them to modulate the action expert, even after they are no longer visible. To evaluate how a policy maintains and updates its memory, we introduce RMBench-Dynamic, a benchmark of eight dual-arm manipulation tasks with unexpected events. Experiments show that EM-WAM achieves state-of-the-art performance on both RMBench (81.7%) and RMBench-Dynamic (58.8%), and succeeds in 57 of 60 real-robot trials.",
     "arxivId": "2611.35690",
@@ -4057,7 +4057,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while existing methods have yet to fully exploit pretrained generative priors for this joint task. We present RawMoment, which brings together motion supervision from real videos and the visual knowledge of a pretrained text-to-image model. Our data construction separates natural motion collection from sensor simulation. Carefully screened video segments provide reliable sharp references and varied motion, while temporal integration and calibrated RAW rendering produce paired supervision under controllable acquisition conditions. This process also establishes RawMoment-Bench for evaluation on unseen source videos. To make the pretrained image prior usable for RAW restoration, we learn a sensor representation compatible with its RGB latent space and guide generation with spatial observations and physical acquisition parameters. Trained entirely on synthetic pairs, RawMoment generalizes to external real captures across cameras without camera-specific fine-tuning. Across RawMoment-Bench, RealBlur, and Magic8-Pro, it achieves superior perceptual quality, with an average relative MUSIQ improvement of 33.2% over the strongest competing method on each dataset. Code and dataset: https://github.com/script-Yang/rawmoment.",
     "arxivId": "2611.35700",
@@ -4120,7 +4120,7 @@
     "hfUpvotes": 13,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic generation. To address these challenges, we present FiatLux, an interactive video relighting system built around Lightgram---a pixel-aligned video of approximate direct-lighting responses rendered with a standardized material on a screen-space proxy. By driving both real-time shader previews and generative conditioning, lightgrams enable rapid iteration across diverse light types and 3D trajectories. Leveraging this aligned representation, we formulate relighting as in-context video generation and introduce interleaved RoPE alignment to enforce spatiotemporal consistency across input and target streams. To train under limited real-world supervision, we propose reciprocal illumination learning, which jointly optimizes a unified model on relighting, lightgram extraction, and incremental light addition and subtraction. Its three-stage curriculum first establishes illumination grounding on synthetic pairs, then introduces incremental editing before adapting to real-world videos using the model's own lightgram estimates. Extensive experiments show that our method outperforms evaluated baselines while producing realistic, temporally coherent results across diverse real-world scenes.",
     "arxivId": "2611.35735",
@@ -4176,12 +4176,12 @@
    "category": "research",
    "key": "arxiv:2611.35765",
    "metrics": {
-    "codeStars": 13,
+    "codeStars": 14,
     "hfComments": 3,
     "hfUpvotes": 21,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly evaluate different attempts at the same task. A common approach is to adapt memories or skills in the agent harness while keeping model parameters fixed. Parameter-based learning provides another promising direction, yet how to effectively train models from such single-feedback deployment experience remains under-explored. In this paper, we study this problem and introduce DEAL, an executable testbed with related task streams in general workspace assistance and AI research. Using DEAL, we find that single-rollout reinforcement learning suffers from an exploration bottleneck, where one evaluated trajectory may leave better behaviors unexplored. Based on this observation, we propose Self-Rewarded Exploration (SRE), which expands additional trajectories from isolated task snapshots and uses the live feedback as an anchor to assign self-rewards. We further provide a theoretical analysis of when the benefit of rollout expansion can outweigh self-reward errors. Experiments on Gemma4-E4B-IT and Qwen3.5-9B demonstrate the effectiveness of SRE in improving deployment-time performance, generalizing to unseen tasks, and preserving general capabilities.",
     "arxivId": "2611.35765",
@@ -4201,7 +4201,7 @@
      "Yafu Li"
     ],
     "categories": [],
-    "codeStars": 13,
+    "codeStars": 14,
     "codeUrl": "https://github.com/trxcc/SRE",
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -4242,12 +4242,12 @@
    "category": "research",
    "key": "arxiv:2611.35782",
    "metrics": {
-    "codeStars": 13,
+    "codeStars": 14,
     "hfComments": 3,
     "hfUpvotes": 10,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusion transformer directly on a per-pixel integer map representing the scene, characters, body parts, and attack effects. Our Native Numerical Conditioning method encodes this map with a 9.4-million-parameter class-pooling encoder, eliminating the need to render proxy footage or encode it with a video autoencoder. The map serves as a Numerical Canvas that game rules can edit and the model renders into video. With the backbone and training data held fixed, integer conditioning matches color-coded conditioning in image quality and layout fidelity while providing more precise control over characters and effects, even against a color encoder of equal cost. A distilled causal student streams at 22 frames per second on a single GPU, reflects game-state edits in the next generation step, and renders previously unseen procedurally generated worlds. On held-out recordings, MaLiang achieves a lower Frechet Video Distance (154 vs. 391) than the strongest off-the-shelf renderer evaluated, a 33-billion-parameter model, with no statistically significant difference in semantic accuracy. Project page: https://yeyinglab.github.io/MaLiang/, Code: https://github.com/YeyingLab/MaLiang",
     "arxivId": "2611.35782",
@@ -4258,7 +4258,7 @@
      "Yeying Jin"
     ],
     "categories": [],
-    "codeStars": 13,
+    "codeStars": 14,
     "codeUrl": "https://github.com/YeyingLab/MaLiang",
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -4304,7 +4304,7 @@
     "hfUpvotes": 13,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Everyday type-free workflows, such as organizing files and adjusting settings, require interface understanding, progress tracking, and constraint-aware decisions. Strong GUI agents often rely on explicit reasoning for these decisions, adding decoding latency at each interaction. Yet type-free GUI execution uses fixed operation types and structured parameters. GUI-JEV turns this structured interface into single-pass grounded control, predicting executable action blocks without generating explicit reasoning traces. A shared visual pointer with within-patch offset refinement grounds targets directly in screenshots, while specialized heads predict operations and finite parameters. A replay-verified data flywheel provides demonstrations validated by native task evaluation and exact replay on fresh desktops. We further introduce OSWorld-JEV, a 129-task benchmark evaluating grounded action selection and constraint-aware execution across six categories of everyday type-free workflows. With a 35B-total, 3B-active backbone, GUI-JEV leads the evaluated models on ScreenSpot-v2 and ScreenSpot-Pro at 97.72 and 79.95. On OSWorld-JEV, it reaches 48.84 at 1.65\\,s per step, exceeding Qwen-CUA by 5.44 points with a 4.30times relative speedup. Composed with an on-demand writer, the same policy reaches 62.33 on OSWorld-Verified.",
     "arxivId": "2611.35786",
@@ -4379,7 +4379,7 @@
     "hfUpvotes": 6,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Class-agnostic 3D entity understanding aims to recover open-world entity identities with basic scene geometry from multi-view images or videos. Recent state-of-the-art methods built on instance-grounded geometric foundation models rely on hyperparameter-sensitive clustering to decode objects, which makes entity mask inference unreliable and costly. They also inherit the low native resolution of geometry transformers, limiting fine-grained entity perception. We present Entity3R, an end-to-end, entity-aware 3D/4D geometric foundation model. Entity3R extracts high-resolution geometry-instance representations with a dual-branch backbone, and decodes 3D/4D-consistent entity masks through learnable global object queries that interact with frame-level instance features. This design enables accurate and efficient 3D entity segmentation without post-hoc clustering. We further introduce a training-free, chunk-wise decoding strategy that allows Entity3R to decode more entities than its query budget and to process longer input sequences. To train Entity3R, we build EntityWorld, a large-scale corpus for joint geometry and instance learning, containing 360K sequences and 84.8M frames drawn from existing geometric datasets and newly collected photorealistic game data. Entity masklets are generated at scale by an automatic annotation pipeline. Trained on EntityWorld, Entity3R achieves state-of-the-art performance on both entity segmentation and geometric reconstruction benchmarks.",
     "arxivId": "2611.35909",
@@ -4433,7 +4433,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Scientific poster generation condenses a paper into a single page, where visual evidence must remain legible and clearly support the paper's central claims. Existing approaches exhibit two mismatches: a layout mismatch, in which text arrangements or templates constrain visual evidence regardless of its scientific importance, and an execution mismatch, in which models estimate geometry that programs can compute directly. Consequently, key evidence can be compressed or incompletely extracted, while refinement focused on space utilization leaves its association with the claims it supports unchecked. We address both mismatches with VASP, a visual-first framework that combines semantic reasoning with precise execution. Vision-Centric Anchoring makes key visual evidence the basis of layout construction, with its scientific role guiding spatial allocation and the arrangement of related claims. Semantic-Geometric Decoupling assigns scientific interpretation and design decisions to LLMs, while programs compute figure boundaries and check spatial constraints derived from explicitly declared claim-evidence relations. This division supports intact evidence extraction and iterative refinement guided by the intended scientific organization. We further introduce two criterion-level benchmarks that assess visual presentation and author-informed key-information coverage. On the 100-paper Paper2Poster evaluation set, VASP achieves the highest visual-presentation score (94.3 vs. 88.1 for the strongest existing approach) and Paper2Poster VLM-judge score (3.71 vs. 3.52). It also achieves 94.3 mAP in figure extraction, compared with 84.1 for ResearchStudio's agent loop, with complete crops for all 100 sampled figures, and preserves more author-informed key information than existing fixed-canvas approaches. Code is available at https://github.com/WTHH031230/VASP.",
     "arxivId": "2611.36048",
@@ -4479,12 +4479,12 @@
    "category": "research",
    "key": "arxiv:2611.36088",
    "metrics": {
-    "codeStars": 8,
+    "codeStars": 9,
     "hfComments": 3,
     "hfUpvotes": 61,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
     "arxivId": "2611.36088",
@@ -4506,7 +4506,7 @@
      "Jiaheng Liu"
     ],
     "categories": [],
-    "codeStars": 8,
+    "codeStars": 9,
     "codeUrl": "https://github.com/NJU-LINK/LongWM-Bench",
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -4555,7 +4555,7 @@
     "hfUpvotes": 10,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in which the lower layers inherit the streaming capability of LingBot-Map, while the upper layers can switch between a streaming mode and a reconsolidation mode. The two modes share identical weights and differ only in the use of causal versus bidirectional attention. As a result, reconsolidation can be triggered at any time step, upon which the upper layers jointly re-process all selected keyframes and update the KV cache with the refined results, ensuring that subsequent streaming steps always benefit from the most up-to-date context. This capability, termed Geometric Context Reconsolidation (GCR), makes drift correction a native part of the model design, obviating the need for offline refinement. Alongside GCR, we also strengthen the base model of LingBot-Map 2.0, which outperforms existing streaming reconstruction counterparts across nine settings on seven datasets. Notably, our proposed feed-forward reconsolidation alone, without iterative optimization or an external back-end, suffices to lift LingBot-Map 2.0 above loop-closure-equipped streaming methods and offline models on most benchmarks.",
     "arxivId": "2611.36099",
@@ -4621,7 +4621,7 @@
     "hfUpvotes": 2,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using Group Relative Policy Optimization (GRPO) for the RL model. Using a biologically motivated reward function encoding functional annotations, length constraints, and repeat penalties, the RL model achieves a 71.6% quality-control pass rate across 8 prompts on 4,000 sequences, compared to 4.3% for the pretrained baseline and 11.0% for SFT. A five-model reward ablation identifies the cassette arrangement bonus, which rewards correct promoter->CDS->terminator ordering, as the critical reward component. Rejection-sampling baselines indicate that the gain is not recovered by sampling up to K=64 candidates from the base model (54.5%), while matching single-sample RL requires 16times more rejection samples from SFT. Beyond directly optimized features, RL-generated sequences converge toward real plasmid distributions in 3-mer composition and minimum free energy density, neither of which is directly optimized by the reward function. Minimum free energy density independently converges to the real-plasmid regime under both SFT and RL despite these being parallel post-training paths. On 29 curated non-Addgene held-out plasmids, RL improves per-token continuation log-likelihood over the pretrained baseline on all 29 sequences (mean Δ= +0.83 nats), though SFT achieves higher predictive log-likelihood (-7.35 vs. -8.16 nats).",
     "arxivId": "2611.36185",
@@ -4678,7 +4678,7 @@
     "hfUpvotes": 9,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention. Creating executable worlds from heterogeneous inputs requires clarifying requirements, coordinating geometry and dynamics, and obtaining diagnostic feedback. We introduce EnRealWorld, which formalizes 4D world creation as agentic engineering. It is a sequential decision process that couples specification refinement, world construction, proactive investigation, and cross-task experience accumulation. The Manager maintains a testable, implementation-independent specification, and the Engineer builds and revises candidate worlds. The Researcher independently selects observations and interventions to uncover hidden failures. Cross-verification and deliberation guide revision and delivery, while construction tools, probe cases, and decision rules support subsequent tasks. We evaluate EnRealWorld on benchmark and open-ended world creation tasks and examine how experience transfers across tasks. Across models and tasks, EnRealWorld improves task completion, input fidelity, and physical responses to interventions, while accumulated experience transfers across tasks and agents, indicating its potential for scalable 4D world creation. The project page is available at https://zihanguo1024.github.io/EnRealWorld/.",
     "arxivId": "2611.36327",
@@ -4737,7 +4737,7 @@
     "hfUpvotes": 4,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones. We find that this plateau is due to models giving up or stopping prematurely after failed exploration, resulting in rollouts with no learning signal. We propose Persistent Exploration, a reinforcement learning method which guides models to continue exploring after unsuccessful attempts, using prior context to inform subsequent exploration. We update the policy to learn from the failed and recovered attempts, and to evaluate when further exploration is needed at test time. On a suite of challenging visual search tasks, encouraging persistent exploration leads to significant gains over standard reinforcement learning and methods that allocate additional independent rollouts to hard tasks. Persistent exploration training improves accuracy on hard VisualProbe problems from 50.0% to 66.0% over standard RL, and outperforms open general reasoners and specialized visual search models of similar size. Our trained models recover more often from failure and are less likely to give confident but incorrect answers prematurely. Our results demonstrate that persistence after failure is itself a powerful learning signal.",
     "arxivId": "2611.36436",
@@ -4800,7 +4800,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and shared group and source scales across all text parameters through online distillation from Qwen3.5-9B. To improve CPU inference efficiency, we combine compact weight encoding, table-lookup computation, and parallel scheduling. Evaluations across seven full benchmarks and nine x86 and ARM CPUs show that Ternix-9B achieves a 50.16% mean score (76.9% of the BF16 teacher) with a 2.53 GB CPU execution weight file, while decoding at 32.19 tokens/s on an Intel Core Ultra 5 laptop and 51.85 tokens/s on Apple M6.",
     "arxivId": "2611.36480",
@@ -4840,12 +4840,12 @@
    "category": "research",
    "key": "arxiv:2611.36484",
    "metrics": {
-    "codeStars": 53,
+    "codeStars": 71,
     "hfComments": 1,
     "hfUpvotes": 14,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Agents that build 3D worlds need assets they can inspect, edit and reuse through code, yet dense generators such as TRELLIS.2 and Pixal3D produce hundreds of thousands to millions of triangles from one image. We present MeshAxiom, an agent-native 3D foundation stack for building programmable worlds from explicit low-polygon meshes. Its geometry backend, MeshAxiom-Base, generates vertices and triangles from a single image and a target face count. We train it on 600,000 real-world Unreal Engine (UE) assets, each with fewer than 20,000 faces. On a development set of 500 objects, MeshAxiom-Base at 2K, 4K and 8K requested faces obtains lower Chamfer, Hausdorff and edge distances and higher ULIP similarity than TRELLIS, TRELLIS.2 and Pixal3D after their official simplification to 8K faces. Requests of 2K, 4K and 8K faces yield 1,978, 4,188 and 8,837 faces on average. At a budget of 4K faces, generation takes a median of 6.7 s on one NVIDIA H200 GPU. In our export, rigging and assembly tests, the agent used 2% to 32% fewer language model tokens and took 7% to 76% less time with low-polygon inputs than with dense inputs. The agent checks geometry, makes bounded repairs to mesh files and calls external tools to refine materials. It records accepted assets for reuse in assembly and scene programs. In a pilot of skill-level recursive self-improvement (RSI) with fixed model weights, a workflow learned from episode traces used fewer tokens and took less time per successful asset than the original workflow under the same quality checks. We use the stack to build 123 assets, 19 assemblies and 12 animated scenes. The asset library, inference code and model weights are publicly available.",
     "arxivId": "2611.36484",
@@ -4866,7 +4866,7 @@
      "Zhixiang Wang"
     ],
     "categories": [],
-    "codeStars": 53,
+    "codeStars": 71,
     "codeUrl": "https://github.com/AlayaLab/MeshAxiom",
     "hfComments": 1,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -4903,10 +4903,10 @@
    "key": "arxiv:2611.36545",
    "metrics": {
     "hfComments": 3,
-    "hfUpvotes": 32,
+    "hfUpvotes": 31,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "State-of-the-art results in multimodal generation are achieved by Latent Diffusion Models (LDM), which rely on continuous representations of source media. Such representations should carry features of original data distribution, be compact enough for later computations and overall denoising predisposition (e.g. in flow matching approach). This report presents KVAE-3.0, set of tokenizers for audio/image/video domains with latent spaces possessing such properties, what is shown in series of experiments. Specifically, KVAE-Audio-Stereo is a 48 kHz VAE for general stereo audio at a 50 Hz latent rate, exceeding 70\\% win-rate on generations quality comparison against leading opensource VAEs: Stable Audio 3 and LTX-2.5. An image model KVAE-2D-3.0 matches latent size of FLUX.2-VAE, obtains higher PSNR and SSIM on reconstruction, but also provide faster FID-convergence and even outperform the latter in side-by-side evaluation. KVAE-3D-3.0 compress frames spatially by factor of 32 and temporally by 4 and outperforms MiniMax-H3 over human preference tests on generations by visual and semantic quailty. Inference code and link to model weights are publically available at https://github.com/kandinskylab/kvae",
     "arxivId": "2611.36545",
@@ -4931,7 +4931,7 @@
     "categories": [],
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 32,
+    "hfUpvotes": 31,
     "hfUrl": "https://huggingface.co/papers/2611.36545",
     "orgs": [
      "Kandinsky Lab"
@@ -4962,12 +4962,12 @@
    "category": "research",
    "key": "arxiv:2611.36564",
    "metrics": {
-    "codeStars": 15,
+    "codeStars": 27,
     "hfComments": 3,
     "hfUpvotes": 27,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro.",
     "arxivId": "2611.36564",
@@ -4982,7 +4982,7 @@
      "Ziwei Liu"
     ],
     "categories": [],
-    "codeStars": 15,
+    "codeStars": 27,
     "codeUrl": "https://github.com/WeichenFan/LEAP",
     "hfComments": 3,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -5031,7 +5031,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Large language models increasingly create visual content by writing code, and motion-graphics videos are a natural target: many are already produced as programs in HTML, SVG, Canvas, or Three.js. Code makes a video editable, yet no benchmark tests whether a model can recreate a video from pixels alone and then edit its own program on request. We introduce ReelCodeBench, a benchmark for code-based video reconstruction and editing. Given only a reference video, a model writes a program that reproduces it, and then edits that program following a natural-language instruction. ReelCodeBench contains 420 videos, ranging from few-second motion clips to three-minute explainer animations across six content types and six visual forms, each paired with an editing task, for 844 edit requirements organized into a Where/When/How taxonomy of spatial, temporal, and appearance edits. Since edited videos have no ground truth, we score each task with a rubric answered by a vision-language model from rendered frames: completion questions for each change inside its time window, keep items for content that must stay unchanged, and an overall quality rating. This separates missed edits, wrong edits, and collateral damage. Evaluating sixteen code-generating models and two diffusion video generation models, we find that reconstruction errors carry into editing, that motion and timing are the main bottleneck in both stages, and that even the best editor keeps only about 60% of what it should.",
     "arxivId": "2611.36565",
@@ -5085,10 +5085,10 @@
    "key": "arxiv:2611.36611",
    "metrics": {
     "hfComments": 1,
-    "hfUpvotes": 5,
+    "hfUpvotes": 6,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests and assistant responses across 14 harm categories in a single forward pass, reading no policy prompt and generating no text. We built ICG by pruning an in-house mixture-of-experts language model to 18 layers (28.7B total parameters, 3.2B active per token) and fine-tuning it on labeled conversations and soft targets distilled from a larger teacher model. Because ICG outputs continuous scores rather than written verdicts, teams can set a threshold to match their false-positive budget. On our Iris Safety Evaluations (ISE) benchmark, ICG achieves higher F1 than all seven open safeguard and general-purpose models we tested, reaching 88.8% on requests and 89.0% on responses while using about 2 to 14 times less compute per item. When each model may flag at most 5% of safe items, ICG catches 78.6% of harmful requests and 93.2% of harmful responses, ahead of 66.1% and 65.7% for the next best models; prompted reasoning models drop sharply under this limit because their verdict probabilities cluster near 0 or 1. Across ten public safety benchmarks filtered for agreement with our policy, ICG leads all specialized classifiers and matches much larger reasoning models at a fraction of their compute. We release ICG's weights under the Apache 2.0 license.",
     "arxivId": "2611.36611",
@@ -5105,7 +5105,7 @@
     "categories": [],
     "hfComments": 1,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 5,
+    "hfUpvotes": 6,
     "hfUrl": "https://huggingface.co/papers/2611.36611",
     "orgs": [
      "Reflection"
@@ -5147,7 +5147,7 @@
     "hfUpvotes": 31,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Across three complete development sets and three seeds, adding gold evidence does not reliably improve OPD; on HotpotQA, it reduces F1 by 2.05 under otherwise matched conditions. We explain this reversal through reachability, projection, and compatibility. The more informed teacher selects correct responses more often yet can assign incompatible credit to their answer tokens. Matching the answer sequence scored by OPD and supervised fine-tuning contracts 93.8--99.3% of their layer-wise gradient-coherence gap across four datasets. Matched interventions show that reward rescaling alone is insufficient. Answer-space projection and answer-aware selection help only when they target the active bottleneck. Overall, the supervised sequence links teacher knowledge to student learning and determines whether privilege yields useful OPD updates.",
     "arxivId": "2611.36826",
@@ -5207,7 +5207,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value. We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences. Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting. Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash. Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference. Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support. These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
     "arxivId": "2611.36888",
@@ -5263,7 +5263,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Equipping large language model agents with reusable skills improves exploration and generalization in agentic reinforcement learning. However, existing skill-learning methods typically distill trajectories into isolated skills via costly language-model generation and update the bank only by adding or removing whole skills, leaving cross-trajectory experience underutilized and local flaws hard to revise. We propose G-Skill, a graph-grounded skill evolution framework that represents accumulated experience as persistent task-specific state-transition graphs rather than standalone skills. Through Graph-Grounded Skill Construction, G-Skill exploits shared states across rollouts to derive dual-granularity Task Skills and Step Skills from graph structure without additional language-model generation. Through Skill Evolution, new rollouts expand each graph so task-level procedures and state-level action experience are continually refined in place and retrieved to guide subsequent policy learning, letting skills and the policy co-evolve. Experiments on ALFWorld and WebShop across two model families show that G-Skill outperforms existing skill-based baselines and improves diverse reinforcement learning methods, while ablations and analyses support its cross-trajectory path recombination and fine-grained local refinement. Code is available at https://github.com/XMUDeepLIT/G-Skill.",
     "arxivId": "2611.36935",
@@ -5325,7 +5325,7 @@
     "hfUpvotes": 4,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the same agent produces markedly different videos depending on how it writes the prompt, and what works for one VDM need not work for another. Therefore, we propose FantasyEvo, which learns a model-specific communication policy through iterative self-improvement: a judge agent scores generated videos against physical criteria, an evolution agent revises the policy based on which criteria failed and how the prompt conveyed them, and only revisions that improve held-out performance are kept. At test time, the frozen policy adds a single prompt-writing step per task, with one VDM call and no feedback loop. On Physics-IQ and StEvo across three VDMs, FantasyEvo outperforms raw prompting by 8.5 and 24.7 points on average, surpassing prior agent-based methods by 3.4 and 13.3 points.",
     "arxivId": "2611.37090",
@@ -5387,7 +5387,7 @@
     "hfUpvotes": 6,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "We introduce HABI-12K, a large-scale synthetic dataset for scene-level 3D learning, comprising 12,081 indoor scenes across 15 major categories and 75 minor categories. The collection covers residential, commercial, and public spaces drawn from professionally authored interiors. To consolidate these environments, we convert scenes from heterogeneous sources, including 3ds Max and Unity, into a common Blender format, enabling consistent scene processing, rendering, and geometric annotation. An agent-in-the-loop pipeline supports scene-specific repairs, camera trajectory planning, and deterministic quality checks. Along continuous camera trajectories, we render 2.16 million path-traced panoramas paired with metric ray depth, world-space shading normals, and exact camera poses. Full-sphere observations allow perspective views with different orientations and fields of view to be sampled at the same camera positions without additional rendering, supporting flexible input configurations across tasks. We further introduce HABI-BENCH, which evaluates geometry models and view synthesis models on 117 test scenes, measuring camera estimation, depth prediction, and novel view synthesis across scene groups and input-view budgets. The dataset is available in https://huggingface.co/datasets/Inception3D/HABI-12K.",
     "arxivId": "2611.37118",
@@ -5449,7 +5449,7 @@
     "hfUpvotes": 18,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Code-driven world models use coding agents and engines to control world evolution, while video models synthesize appearance. However, persistent world state alone does not ensure consistent appearance beyond a streaming renderer's recent context. We present MemoRenderer, a generative world renderer with geometry-aligned visual memory. Engine-provided normal and instance maps constrain scene structure, while world coordinate maps (WCMs) and instance-level canonical coordinate maps (CCMs) establish surface correspondences across viewpoints and object motion. Code-driven retrieval uses these correspondences to select historical patches as memory context, achieving better appearance consistency than learnable memory baselines under the same conditioning. To avoid searching an ever-growing history, a persistent, instance-based memory bank deduplicates historical observations and stores key-value entries from completed chunks. Subsequent chunks search only this bank, reducing retrieval overhead during inference. We introduce CodeMemBench to evaluate visual memory in static scenes and dynamic code-driven worlds. Experiments show improved contextual appearance consistency over recent generative renderers.",
     "arxivId": "2611.37359",
@@ -5512,12 +5512,12 @@
    "category": "research",
    "key": "arxiv:2611.37375",
    "metrics": {
-    "codeStars": 27,
+    "codeStars": 31,
     "hfComments": 4,
     "hfUpvotes": 50,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency. Extensive experiments show strong results at both scales. Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points. Further analyses confirm sub-second latency, superior calibration, order invariance, action-set scaling, and inference speedup.",
     "arxivId": "2611.37375",
@@ -5536,7 +5536,7 @@
      "Hong Cheng"
     ],
     "categories": [],
-    "codeStars": 27,
+    "codeStars": 31,
     "codeUrl": "https://github.com/LightDecision/lightdecision-1",
     "hfComments": 4,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
@@ -5589,7 +5589,7 @@
     "hfUpvotes": 17,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extended across multiple steps. To address these limitations, we introduce DMTP, a cooperative speculative decoding framework where native MTP initiates each block and DFlash generates the remaining continuation in parallel. Specifically, MTP proposes the first token and injects its hidden state into DFlash via a lightweight residual on that token's embedding to leverage extra predictive information from MTP. Conditioning parallel drafting on a concrete first token both inherits MTP's first-token accuracy and shifts the remaining block one step forward, making subsequent tokens easier to predict. Across short- and long-context benchmarks on Qwen3.6-27B, Qwen3.6-35B-A3B, and Qwen3.8-Next-120B, DMTP consistently outperforms DFlash and DFlash2 while surpassing Native MTP on nearly all workloads. It improves accepted length by up to 35.64\\% over DFlash2 on long-context workloads and boosts workload-serving throughput over DFlash by 17.10\\%--23.75\\%. Moreover, DMTP is orthogonal to existing MTP and DFlash optimizations, with further gains from checkpoint adaptation and joint fine-tuning.",
     "arxivId": "2611.37561",
@@ -5664,7 +5664,7 @@
     "hfUpvotes": 12,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Extracting editable object assets from a single image requires completing occluded regions, disentangling intrinsic properties, and removing object-induced background effects. Existing layering methods retain environment-dependent appearance, while inverse rendering typically estimates visible-surface attributes without completing occluded object regions. To address these limitations, we introduce IntrinsicPairs, a Blender-rendered dataset pairing object-present and object-absent scenes with amodal intrinsic annotations. We propose IntrinsicLayers, a shared diffusion Transformer with material query conditioning that jointly recovers foreground, background, and complete intrinsic layers, including attributes of occluded object regions. The companion IntrinsicInsert model synthesizes edited assets in target backgrounds and is frozen to provide insertion-response supervision during extraction training. It handles transparent and emissive object interactions without explicit target-scene geometry or lighting, which conventional rendering of 2.5D assets typically requires. Experiments demonstrate physically plausible amodal foreground completion, object removal, and intrinsic decomposition for material editing and cross-scene reinsertion. Project page: https://cr-1201.github.io/IntrinsicLayers/",
     "arxivId": "2611.37846",
@@ -5723,7 +5723,7 @@
     "hfUpvotes": 17,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reliable motor capabilities before introducing language and vision. We present ALV, a progressive framework that learns Action, Language, and Vision in this order. First, we construct an execution-grounded action space from tracker-verified motion. We then train a language-conditioned flow policy that generates and continually reconditions whole-body motion from instructions and proprioception, enabling interactive control as intent changes. Finally, we introduce visual conditioning and post-train the generative backbone on teleoperated demonstrations. Experiments show that ALV generates realistic motions with strong execution robustness across trackers, perturbations, and long horizons, while significantly improving online instruction switching. Furthermore, the learned motion prior enhances subsequent VLA training, achieving first-class performance among humanoid models. ALV offers a bottom-up path toward humanoid whole-body intelligence, where higher-level capabilities build upon reliable motion.",
     "arxivId": "2611.37854",
@@ -5790,10 +5790,10 @@
    "key": "arxiv:2611.37857",
    "metrics": {
     "hfComments": 2,
-    "hfUpvotes": 5,
+    "hfUpvotes": 6,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over a million labeled chunks of agentic traces sourced from automated red teaming and vendors where labels identify harmful user requests and model assistance. ICP detects 93.1% of harmful test chunks compared with 72.7% from a Kimi K3 text monitor, when calibrated to flag at most 5% of benign validation traces. For practical real-time use, we integrate ICP into vLLM and SGLang. With SGLang, we measure only a 0.6% reduction in output throughput at 64 concurrent users when the probe runs on one additional GPU.",
     "arxivId": "2611.37857",
@@ -5808,7 +5808,7 @@
     "categories": [],
     "hfComments": 2,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 5,
+    "hfUpvotes": 6,
     "hfUrl": "https://huggingface.co/papers/2611.37857",
     "orgs": [
      "Reflection"
@@ -5847,7 +5847,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Wide field-of-view panorama stitching is important for computational photography and immersive visual applications, but often faces some challenges like severe geometric disparities. The typical \"warp-and-blend\" stitching technique only works with limited parallax and fails on large-parallax scenes, due to its inherent restriction to 2D geometric transformations that cannot resolve underlying 3D structures. To break this limitation, we present AnyStitch, a generative framework that can merge multiple reference images with large parallax into a seamless panorama. Unlike previous methods, we formulate the stitching problem as a reference-based image generation process, which naturally avoids stitching artifacts. Specifically, we propose a Hierarchical Projected Rotary Positional Encoding (HPRoPE) based on a 3D feed-forward model to establish accurate geometric relationships between the inputs and the panoramic canvas while preserving fidelity. Given that the resolution of the generated image varies with the number of inputs, we design a spatial autoregressive generation strategy to generate visually coherent panoramas at flexible resolutions. Finally, to enable the supervised fine-tuning of the proposed model, we construct a paired dataset utilizing 3D Gaussian Splatting (3DGS) scenes. Experiments demonstrate that AnyStitch can seamlessly stitch a variable number of inputs (like 22 views in teaser) with large camera motion, support flexible control of target view and projection type, and handle simple dynamic scenes. Project page: https://cecret3350.github.io/AnyStitch/.",
     "arxivId": "2611.37898",
@@ -5909,7 +5909,7 @@
     "hfUpvotes": 5,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. PocketRL combines two ideas. First, we project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by a QR factorisation, which we call ActGRA, and show that such a basis retains far more of the gradient than the random projections used in prior work. Second, we propose training on 16-bit weights with half an extra byte per weight that carries the rounding error, which prevents small updates from being lost. The same 16-bit weights are used for inference, which saves further memory. Together, these methods reduce memory use for training a 7B model by 84%. This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models. PocketRL also reduces the cost of a 27B training step by more than 77% compared with similar code bases. We open-source our PocketRL code base.",
     "arxivId": "2611.37942",
@@ -5968,7 +5968,7 @@
     "hfUpvotes": 3,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi-camera video increasingly accessible, but plausible predictions alone do not ensure geometric consistency. Optimization-based methods further refine dynamic multi-camera reconstructions, yet substantial errors remain in camera estimation and scene geometry. We introduce Jojo4D, a robust framework for reconstructing dynamic scenes from as few as two synchronized, uncalibrated cameras. Starting from feed-forward estimates, Jojo4D jointly refines camera intrinsics, poses, and sparse geometry through robust bundle adjustment on tracks built from dense matches. These tracks exploit complementary constraints: synchronized views constrain static and moving surfaces alike, while stationary points connect observations across time. With the refined cameras fixed, we triangulate reliable anchors and align feed-forward point maps to them, extending reconstruction into regions without reliable matches. To assess both camera recovery and dense reconstruction, we establish a unified benchmark under a common protocol across seven real and synthetic datasets with varying camera counts and motion. Jojo4D substantially reduces camera estimation errors and delivers higher average dense-reconstruction F1 scores than feed-forward and optimization-based baselines. Project page available at https://ethz-vlg.github.io/jojo4d/.",
     "arxivId": "2611.37946",
@@ -6020,11 +6020,11 @@
    "key": "arxiv:2611.37957",
    "metrics": {
     "codeStars": 18,
-    "hfComments": 6,
-    "hfUpvotes": 2,
+    "hfComments": 7,
+    "hfUpvotes": 3,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
     "arxivId": "2611.37957",
@@ -6054,9 +6054,9 @@
     "categories": [],
     "codeStars": 18,
     "codeUrl": "https://github.com/google-deepmind/MultiVerse",
-    "hfComments": 6,
+    "hfComments": 7,
     "hfSubmittedAt": "2026-11-30T12:00:00.000Z",
-    "hfUpvotes": 2,
+    "hfUpvotes": 3,
     "hfUrl": "https://huggingface.co/papers/2611.37957",
     "orgs": [
      "GoogleDeepMind"
@@ -6096,7 +6096,7 @@
     "hfUpvotes": 16,
     "prior": 1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "paper": {
     "abstract": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in a single pass, whereas the latter creates excessively long-horizon tasks in which errors accumulate. To overcome these limitations, we present Workflow-CAD, a closed-loop agentic CAD modeling system whose action space consists of engineer-level workflows extracted from massive feature trees and assembly relations. We also introduce Workflow-CAD-Bench, a holistic Agentic CAD Modeling benchmark spanning text-to-part generation, CAD reconstruction from three-view drawings, and generation of complex, physically plausible and kinematically valid assemblies. Experiments show that Workflow-CAD outperforms existing agentic CAD modeling systems by a large margin. Especially on motion-aware assembly, Workflow-CAD improves pass@1 over CADDesigner by 22 percentage points. Beyond comparing Agentic CAD Modeling systems, Workflow-CAD-Bench also evaluates the underlying LLMs' ability to use tools and perform autonomous spatial modeling. Code and benchmark data are released at https://github.com/workflowcad/Workflow-CAD",
     "arxivId": "2611.38444",
@@ -6155,20 +6155,20 @@
    "category": "discussion",
    "key": "hn:50698797",
    "metrics": {
-    "comments": 369,
+    "comments": 371,
     "frontPage": 0,
-    "points": 1085
+    "points": 1088
    },
    "news": {
     "author": "nvmdbljstm",
-    "comments": 369,
+    "comments": 371,
     "createdAt": "2026-11-30T12:09:28.000Z",
     "domain": "reddit.com",
     "hnId": 50698797,
     "hnUrl": "https://news.ycombinator.com/item?id=50698797",
-    "points": 1085
+    "points": 1088
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T12:09:28.000Z",
    "refs": [
     "rd:1y73h5x"
@@ -6206,7 +6206,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50698827",
     "points": 13
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T12:14:26.000Z",
    "refs": [
     "url:simonwillison.net/2026/Nov/29/lennys-podcast"
@@ -6231,20 +6231,20 @@
    "category": "engineering",
    "key": "hn:50698903",
    "metrics": {
-    "comments": 451,
+    "comments": 453,
     "frontPage": 0,
-    "points": 909
+    "points": 912
    },
    "news": {
     "author": "rreyes1979",
-    "comments": 451,
+    "comments": 453,
     "createdAt": "2026-11-30T12:24:47.000Z",
     "domain": "github.com",
     "hnId": 50698903,
     "hnUrl": "https://news.ycombinator.com/item?id=50698903",
-    "points": 909
+    "points": 912
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T12:24:47.000Z",
    "refs": [
     "gh:quixiai/nvdriver"
@@ -6272,7 +6272,7 @@
    "metrics": {
     "comments": 28,
     "frontPage": 0,
-    "points": 200
+    "points": 201
    },
    "news": {
     "author": "Eamarvac",
@@ -6281,9 +6281,9 @@
     "domain": "ncase.me",
     "hnId": 50699057,
     "hnUrl": "https://news.ycombinator.com/item?id=50699057",
-    "points": 200
+    "points": 201
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T12:41:57.000Z",
    "refs": [
     "url:ncase.me/alexnot-paper/AlexNot2026.pdf"
@@ -6308,20 +6308,20 @@
    "category": "tool",
    "key": "hn:50699217",
    "metrics": {
-    "comments": 178,
+    "comments": 182,
     "frontPage": 0,
-    "points": 517
+    "points": 524
    },
    "news": {
     "author": "umjunsik132",
-    "comments": 178,
+    "comments": 182,
     "createdAt": "2026-11-30T13:00:19.000Z",
     "domain": "weights-as-code.pages.dev",
     "hnId": 50699217,
     "hnUrl": "https://news.ycombinator.com/item?id=50699217",
-    "points": 517
+    "points": 524
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T13:00:19.000Z",
    "refs": [
     "url:weights-as-code.pages.dev"
@@ -6360,7 +6360,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50699367",
     "points": 43
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T13:12:59.000Z",
    "refs": [
     "url:symphony.stavros.io"
@@ -6401,7 +6401,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50700838",
     "points": 24
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T15:13:58.000Z",
    "refs": [
     "url:reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30"
@@ -6439,7 +6439,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50701055",
     "points": 17
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T15:30:36.000Z",
    "refs": [
     "url:localbakery.co"
@@ -6468,20 +6468,20 @@
    "category": "research",
    "key": "hn:50701252",
    "metrics": {
-    "comments": 762,
+    "comments": 766,
     "frontPage": 0,
-    "points": 554
+    "points": 555
    },
    "news": {
     "author": "aklein",
-    "comments": 762,
+    "comments": 766,
     "createdAt": "2026-11-30T15:41:36.000Z",
     "domain": "twitter.com",
     "hnId": 50701252,
     "hnUrl": "https://news.ycombinator.com/item?id=50701252",
-    "points": 554
+    "points": 555
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T15:41:36.000Z",
    "refs": [
     "x:2127397764250456277"
@@ -6503,6 +6503,47 @@
   },
   {
    "board": "news",
+   "category": "discussion",
+   "key": "hn:50701614",
+   "metrics": {
+    "comments": 7,
+    "frontPage": 1,
+    "points": 23
+   },
+   "news": {
+    "author": "lalitmaganti",
+    "comments": 7,
+    "createdAt": "2026-11-30T16:07:12.000Z",
+    "domain": "perfetto.dev",
+    "hnId": 50701614,
+    "hnUrl": "https://news.ycombinator.com/item?id=50701614",
+    "points": 23
+   },
+   "observedAt": "2026-12-01T18:50:50.078Z",
+   "publishedAt": "2026-11-30T16:07:12.000Z",
+   "refs": [
+    "url:perfetto.dev/blog/hunting-android-memory-leaks"
+   ],
+   "relevance": {
+    "reasons": [
+     "kw:ai agent",
+     "weak:ai",
+     "weak:agent",
+     "weak:agents",
+     "cat:board"
+    ],
+    "score": 1
+   },
+   "sources": [
+    "hacker-news"
+   ],
+   "summary": "",
+   "tags": [],
+   "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+   "url": "https://perfetto.dev/blog/hunting-android-memory-leaks"
+  },
+  {
+   "board": "news",
    "category": "release",
    "key": "hn:50702803",
    "metrics": {
@@ -6519,7 +6560,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50702803",
     "points": 50
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T17:23:22.000Z",
    "refs": [
     "url:cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns"
@@ -6560,7 +6601,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50703208",
     "points": 50
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T17:47:14.000Z",
    "refs": [
     "url:gentable.ai"
@@ -6589,7 +6630,7 @@
    "metrics": {
     "comments": 15,
     "frontPage": 0,
-    "points": 44
+    "points": 45
    },
    "news": {
     "author": "turtleyacht",
@@ -6598,9 +6639,9 @@
     "domain": "jeremykun.com",
     "hnId": 50703263,
     "hnUrl": "https://news.ycombinator.com/item?id=50703263",
-    "points": 44
+    "points": 45
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T17:50:58.000Z",
    "refs": [
     "url:jeremykun.com/2026/11/30/belfort-fhe-llama"
@@ -6626,20 +6667,20 @@
    "category": "discussion",
    "key": "hn:50703563",
    "metrics": {
-    "comments": 197,
+    "comments": 205,
     "frontPage": 0,
-    "points": 255
+    "points": 258
    },
    "news": {
     "author": "ersinesen",
-    "comments": 197,
+    "comments": 205,
     "createdAt": "2026-11-30T18:11:45.000Z",
     "domain": "careersatdoordash.com",
     "hnId": 50703563,
     "hnUrl": "https://news.ycombinator.com/item?id=50703563",
-    "points": 255
+    "points": 258
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T18:11:45.000Z",
    "refs": [
     "url:careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy"
@@ -6677,7 +6718,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50703885",
     "points": 35
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T18:34:46.000Z",
    "refs": [
     "url:grok.com/product/build"
@@ -6715,7 +6756,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50703930",
     "points": 40
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T18:38:18.000Z",
    "refs": [
     "url:grok.com/news/cursor-is-now-grok-build"
@@ -6753,7 +6794,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50704044",
     "points": 55
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T18:46:45.000Z",
    "refs": [
     "url:theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
@@ -6778,20 +6819,20 @@
    "category": "discussion",
    "key": "hn:50704063",
    "metrics": {
-    "comments": 441,
+    "comments": 463,
     "frontPage": 0,
-    "points": 294
+    "points": 303
    },
    "news": {
     "author": "j4mie",
-    "comments": 441,
+    "comments": 463,
     "createdAt": "2026-11-30T18:49:06.000Z",
     "domain": "openai.com",
     "hnId": 50704063,
     "hnUrl": "https://news.ycombinator.com/item?id=50704063",
-    "points": 294
+    "points": 303
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T18:49:06.000Z",
    "refs": [
     "url:openai.com/index/people-must-remain-in-control-of-the-future"
@@ -6818,7 +6859,7 @@
    "metrics": {
     "comments": 16,
     "frontPage": 0,
-    "points": 46
+    "points": 47
    },
    "news": {
     "author": "minimaxir",
@@ -6827,9 +6868,9 @@
     "domain": "twitter.com",
     "hnId": 50704827,
     "hnUrl": "https://news.ycombinator.com/item?id=50704827",
-    "points": 46
+    "points": 47
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T19:30:21.000Z",
    "refs": [
     "x:2127441848339988867"
@@ -6858,7 +6899,7 @@
    "metrics": {
     "comments": 4,
     "frontPage": 0,
-    "points": 14
+    "points": 15
    },
    "news": {
     "author": "Onavo",
@@ -6867,9 +6908,9 @@
     "domain": "reddit.com",
     "hnId": 50705446,
     "hnUrl": "https://news.ycombinator.com/item?id=50705446",
-    "points": 14
+    "points": 15
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:06:20.000Z",
    "refs": [
     "rd:1y9gv9p"
@@ -6896,7 +6937,7 @@
    "metrics": {
     "comments": 2,
     "frontPage": 0,
-    "points": 12
+    "points": 13
    },
    "news": {
     "author": "unitedfirmware",
@@ -6905,9 +6946,9 @@
     "domain": "nvidianews.nvidia.com",
     "hnId": 50706594,
     "hnUrl": "https://news.ycombinator.com/item?id=50706594",
-    "points": 12
+    "points": 13
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T21:24:34.000Z",
    "refs": [
     "url:nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
@@ -6935,7 +6976,7 @@
    "metrics": {
     "comments": 6,
     "frontPage": 0,
-    "points": 32
+    "points": 33
    },
    "news": {
     "author": "tartoran",
@@ -6944,9 +6985,9 @@
     "domain": "reuters.com",
     "hnId": 50706892,
     "hnUrl": "https://news.ycombinator.com/item?id=50706892",
-    "points": 32
+    "points": 33
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T21:43:30.000Z",
    "refs": [
     "url:reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30"
@@ -6973,20 +7014,20 @@
    "category": "discussion",
    "key": "hn:50707490",
    "metrics": {
-    "comments": 90,
-    "frontPage": 1,
-    "points": 238
+    "comments": 95,
+    "frontPage": 0,
+    "points": 250
    },
    "news": {
     "author": "solyin",
-    "comments": 90,
+    "comments": 95,
     "createdAt": "2026-11-30T22:27:19.000Z",
     "domain": "bel.belfortlabs.com",
     "hnId": 50707490,
     "hnUrl": "https://news.ycombinator.com/item?id=50707490",
-    "points": 238
+    "points": 250
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T22:27:19.000Z",
    "refs": [
     "url:bel.belfortlabs.com"
@@ -7012,20 +7053,20 @@
    "category": "discussion",
    "key": "hn:50707834",
    "metrics": {
-    "comments": 392,
+    "comments": 423,
     "frontPage": 1,
-    "points": 747
+    "points": 779
    },
    "news": {
     "author": "nwcs",
-    "comments": 392,
+    "comments": 423,
     "createdAt": "2026-11-30T22:55:32.000Z",
     "domain": "cirg.org",
     "hnId": 50707834,
     "hnUrl": "https://news.ycombinator.com/item?id=50707834",
-    "points": 747
+    "points": 779
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T22:55:32.000Z",
    "refs": [
     "url:cirg.org/statements/1?dedupe=",
@@ -7053,7 +7094,7 @@
    "metrics": {
     "comments": 2,
     "frontPage": 0,
-    "points": 17
+    "points": 18
    },
    "news": {
     "author": "j2kun",
@@ -7062,9 +7103,9 @@
     "domain": "github.com",
     "hnId": 50707914,
     "hnUrl": "https://news.ycombinator.com/item?id=50707914",
-    "points": 17
+    "points": 18
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T23:02:12.000Z",
    "refs": [
     "gh:anthropics/formal-math"
@@ -7091,7 +7132,7 @@
    "metrics": {
     "comments": 1,
     "frontPage": 0,
-    "points": 21
+    "points": 22
    },
    "news": {
     "author": "auraham",
@@ -7100,9 +7141,9 @@
     "domain": "sebastianraschka.com",
     "hnId": 50708910,
     "hnUrl": "https://news.ycombinator.com/item?id=50708910",
-    "points": 21
+    "points": 22
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-12-01T00:22:06.000Z",
    "refs": [
     "url:sebastianraschka.com/teaching/pytorch-1h"
@@ -7129,20 +7170,20 @@
    "category": "discussion",
    "key": "hn:50708911",
    "metrics": {
-    "comments": 35,
+    "comments": 36,
     "frontPage": 0,
     "points": 88
    },
    "news": {
     "author": "theahura",
-    "comments": 35,
+    "comments": 36,
     "createdAt": "2026-12-01T00:22:15.000Z",
     "domain": "openai.com",
     "hnId": 50708911,
     "hnUrl": "https://news.ycombinator.com/item?id=50708911",
     "points": 88
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-12-01T00:22:15.000Z",
    "refs": [
     "url:openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks"
@@ -7169,20 +7210,20 @@
    "category": "discussion",
    "key": "hn:50710011",
    "metrics": {
-    "comments": 17,
+    "comments": 21,
     "frontPage": 0,
-    "points": 56
+    "points": 59
    },
    "news": {
     "author": "staticvar",
-    "comments": 17,
+    "comments": 21,
     "createdAt": "2026-12-01T02:30:07.000Z",
     "domain": "rjcorwin.github.io",
     "hnId": 50710011,
     "hnUrl": "https://news.ycombinator.com/item?id=50710011",
-    "points": 56
+    "points": 59
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-12-01T02:30:07.000Z",
    "refs": [
     "gh:rjcorwin/blog"
@@ -7209,20 +7250,20 @@
    "category": "release",
    "key": "hn:50710269",
    "metrics": {
-    "comments": 48,
+    "comments": 55,
     "frontPage": 1,
-    "points": 242
+    "points": 271
    },
    "news": {
     "author": "reddmachine",
-    "comments": 48,
+    "comments": 55,
     "createdAt": "2026-12-01T03:08:58.000Z",
     "domain": "blog.cloudflare.com",
     "hnId": 50710269,
     "hnUrl": "https://news.ycombinator.com/item?id=50710269",
-    "points": 242
+    "points": 271
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-12-01T03:08:58.000Z",
    "refs": [
     "url:blog.cloudflare.com/open-clairic"
@@ -7248,20 +7289,20 @@
    "category": "discussion",
    "key": "hn:50710315",
    "metrics": {
-    "comments": 11,
+    "comments": 12,
     "frontPage": 0,
-    "points": 38
+    "points": 41
    },
    "news": {
     "author": "United857",
-    "comments": 11,
+    "comments": 12,
     "createdAt": "2026-12-01T03:16:40.000Z",
     "domain": "twitter.com",
     "hnId": 50710315,
     "hnUrl": "https://news.ycombinator.com/item?id=50710315",
-    "points": 38
+    "points": 41
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-12-01T03:16:40.000Z",
    "refs": [
     "x:2127113022972088758"
@@ -7283,12 +7324,50 @@
   },
   {
    "board": "news",
+   "category": "industry",
+   "key": "hn:50711260",
+   "metrics": {
+    "comments": 4,
+    "frontPage": 0,
+    "points": 11
+   },
+   "news": {
+    "author": "spenvo",
+    "comments": 4,
+    "createdAt": "2026-12-01T05:54:37.000Z",
+    "domain": "ft.com",
+    "hnId": 50711260,
+    "hnUrl": "https://news.ycombinator.com/item?id=50711260",
+    "points": 11
+   },
+   "observedAt": "2026-12-01T18:50:50.078Z",
+   "publishedAt": "2026-12-01T05:54:37.000Z",
+   "refs": [
+    "url:ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+   ],
+   "relevance": {
+    "reasons": [
+     "kw:openai",
+     "cat:investor"
+    ],
+    "score": 0.6
+   },
+   "sources": [
+    "hacker-news"
+   ],
+   "summary": "",
+   "tags": [],
+   "title": "OpenAI investor doubts grow over valuation and cash needs",
+   "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+  },
+  {
+   "board": "news",
    "category": "discussion",
    "key": "hn:50711828",
    "metrics": {
     "comments": 1,
     "frontPage": 0,
-    "points": 21
+    "points": 25
    },
    "news": {
     "author": "thunderbong",
@@ -7297,9 +7376,9 @@
     "domain": "freepressjournal.in",
     "hnId": 50711828,
     "hnUrl": "https://news.ycombinator.com/item?id=50711828",
-    "points": 21
+    "points": 25
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-12-01T07:32:05.000Z",
    "refs": [
     "url:freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord"
@@ -7375,12 +7454,12 @@
    "key": "x:2127441848339988867",
    "metrics": {
     "authority": 0,
-    "likes": 5590,
+    "likes": 5737,
     "quotes": 0,
-    "replies": 289,
+    "replies": 303,
     "reposts": 0
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T16:37:17.000Z",
    "refs": [
     "url:openrouter.ai/google/gemini-4-neon",
@@ -7400,10 +7479,10 @@
    "social": {
     "author": "OpenRouter",
     "authorKind": "community",
-    "comments": 289,
+    "comments": 303,
     "createdAt": "2026-11-30T16:37:17.000Z",
     "handle": "OpenRouter",
-    "likes": 5590,
+    "likes": 5737,
     "linkUrl": "https://openrouter.ai/google/gemini-4-neon",
     "permalink": "https://x.com/OpenRouter/status/2127441848339988867",
     "platform": "x",
@@ -7580,7 +7659,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T17:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7621,7 +7700,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T19:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7661,7 +7740,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7733,7 +7812,7 @@
     "release": 0,
     "surface": 0.1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7769,7 +7848,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T12:00:18.000Z",
    "refs": [],
    "relevance": {
@@ -7805,7 +7884,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T08:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7843,7 +7922,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7879,7 +7958,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [
     "hn:50704063"
@@ -7919,7 +7998,7 @@
     "release": 0,
     "surface": 0.1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7955,7 +8034,7 @@
     "release": 0,
     "surface": 0.1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -7991,7 +8070,7 @@
     "release": 0,
     "surface": 0.1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -8027,7 +8106,7 @@
     "release": 0,
     "surface": 0.1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -8063,7 +8142,7 @@
     "release": 0,
     "surface": 0.1
    },
-   "observedAt": "2026-12-01T15:47:20.290Z",
+   "observedAt": "2026-12-01T18:50:50.078Z",
    "publishedAt": "2026-11-30T20:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -8083,7 +8162,7 @@
   }
  ],
  "date": "2026-11-30",
- "fetchedAt": "2026-12-01T15:47:20.290Z",
+ "fetchedAt": "2026-12-01T18:50:50.078Z",
  "runs": [
   "2026-11-30T08:43:14.684Z",
   "2026-11-30T09:43:41.324Z",
@@ -8098,79 +8177,88 @@
   "2026-12-01T08:50:02.621Z",
   "2026-12-01T09:48:46.239Z",
   "2026-12-01T12:53:58.841Z",
-  "2026-12-01T15:47:20.290Z"
+  "2026-12-01T15:47:20.290Z",
+  "2026-12-01T18:50:50.078Z"
  ],
  "schema": 2,
  "sources": [
   {
    "board": "papers",
    "count": 200,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "arxiv",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "repos",
-   "count": 305,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 303,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "github-search",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "repos",
-   "count": 108,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 109,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "github-trending",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "news",
-   "count": 215,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 220,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "hacker-news",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "papers",
-   "count": 157,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 161,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "hf-papers",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "papers",
-   "count": 37,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 29,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "journals",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "labs",
-   "count": 8,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 10,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-anthropic",
    "message": "anthropic-research: payload: no entries | anthropic-engineering: payload: no entries | claude-blog: html: no entries",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-deepseek",
    "message": "deepseek-news: sitemap: no entries",
    "state": "degraded"
   },
   {
    "board": "labs",
-   "count": 6,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "count": 9,
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-google",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-kimi",
    "message": "kimi-platform: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -8178,15 +8266,16 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-meta",
    "message": "nothing in the last 7 days",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
    "state": "degraded"
@@ -8194,30 +8283,33 @@
   {
    "board": "labs",
    "count": 2,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 10,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-openai",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-qwen",
    "message": "nothing in the last 7 days",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-xai",
    "message": "read through r.jina.ai (site blocks bots)",
    "mode": "jina",
@@ -8226,15 +8318,15 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "labs-zhipu",
-   "message": "zhipu-news: json: GET https://www.zhipuai.cn/api/articles?limit=10&sort=-createAt&depth=0 failed: fetch failed | zai-releases: mintlifyUpdates: no entries",
+   "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
   },
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
@@ -8243,7 +8335,7 @@
    "board": "social",
    "costUsd": 0,
    "count": 0,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "x",
    "message": "~$0.00 of $20 this month; 5 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
    "mode": "syndication",
@@ -8252,9 +8344,10 @@
   {
    "board": "social",
    "count": 10,
-   "fetchedAt": "2026-12-01T15:47:20.290Z",
+   "fetchedAt": "2026-12-01T18:50:50.078Z",
    "id": "x-linked",
    "mode": "syndication",
+   "settledAt": "2026-12-01T18:50:50.078Z",
    "state": "ok"
   }
  ],
