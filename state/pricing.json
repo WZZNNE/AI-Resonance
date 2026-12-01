@@ -5501,6 +5501,19 @@
    "upd": "2025-07-20"
   },
   {
+   "ctx": 262144,
+   "id": "nvidia/ising-calibration-1.5-31b",
+   "in": 0,
+   "k": "ising-calibration-1-5-31b",
+   "maxOut": 32768,
+   "name": "Ising Calibration 1.5 31B",
+   "out": 0,
+   "p": "nvidia",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-07-20"
+  },
+  {
    "ctx": 128000,
    "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
    "in": 0,
@@ -5552,6 +5565,20 @@
    "upd": "2026-06-04"
   },
   {
+   "ctx": 65536,
+   "id": "nvidia/nemotron-3.5-bolt-e4b",
+   "in": 0,
+   "k": "nemotron-3-5-bolt-e4b",
+   "maxOut": 65536,
+   "name": "Nemotron 3.5 Bolt E4B",
+   "out": 0,
+   "p": "nvidia",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-10-23"
+  },
+  {
    "ctx": 128000,
    "id": "nvidia/nemotron-3.5-content-safety",
    "in": 0,
@@ -5592,6 +5619,19 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-10-15"
+  },
+  {
+   "ctx": 8192,
+   "id": "nvidia/riva-translate-4b-instruct-v2",
+   "in": 0,
+   "k": "riva-translate-4b-instruct-v2",
+   "maxOut": 4096,
+   "name": "Riva Translate 4B Instruct v2",
+   "out": 0,
+   "p": "nvidia",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-07-27"
   },
   {
    "ctx": 128000,
@@ -12698,6 +12738,7 @@
   },
   {
    "cr": 0.2,
+   "cw": 10,
    "id": "anthropic/claude-fable-5-2",
    "in": 8,
    "k": "claude-fable-5-2",
@@ -12720,6 +12761,7 @@
   },
   {
    "cr": 0.01,
+   "cw": 0.125,
    "id": "anthropic/claude-haiku-5-5",
    "in": 0.1,
    "k": "claude-haiku-5-5",
@@ -12786,6 +12828,7 @@
   },
   {
    "cr": 0.2,
+   "cw": 5,
    "id": "anthropic/claude-opus-5-5",
    "in": 4,
    "k": "claude-opus-5-5",
@@ -12830,6 +12873,7 @@
   },
   {
    "cr": 0.1,
+   "cw": 2.5,
    "id": "anthropic/claude-sonnet-5-5",
    "in": 2,
    "k": "claude-sonnet-5-5",
@@ -13167,6 +13211,7 @@
   },
   {
    "cr": 0.02,
+   "cw": 0.25,
    "id": "openai/gpt-5.6-luna",
    "in": 0.2,
    "k": "gpt-5-6-luna",
@@ -13178,6 +13223,7 @@
   },
   {
    "cr": 0.4,
+   "cw": 5,
    "id": "openai/gpt-5.6-sol",
    "in": 4,
    "k": "gpt-5-6-sol",
@@ -13189,6 +13235,7 @@
   },
   {
    "cr": 0.2,
+   "cw": 2.5,
    "id": "openai/gpt-5.6-terra",
    "in": 2,
    "k": "gpt-5-6-terra",
@@ -13212,6 +13259,7 @@
   },
   {
    "cr": 0.01,
+   "cw": 0.125,
    "id": "openai/gpt-6-luna",
    "in": 0.1,
    "k": "gpt-6-luna",
@@ -13223,6 +13271,7 @@
   },
   {
    "cr": 0.2,
+   "cw": 2.5,
    "id": "openai/gpt-6-sol",
    "in": 2,
    "k": "gpt-6-sol",
@@ -13234,6 +13283,7 @@
   },
   {
    "cr": 0.1,
+   "cw": 2.5,
    "id": "openai/gpt-6.1-sol",
    "in": 2,
    "k": "gpt-6-1-sol",
@@ -17515,5 +17565,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-01T18:50:50.078Z"
+ "updatedAt": "2026-12-01T21:45:19.661Z"
 }
