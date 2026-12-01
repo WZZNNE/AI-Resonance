@@ -739,20 +739,6 @@
    "upd": "2026-09-29"
   },
   {
-   "ctx": 131072,
-   "id": "deepseek-v3.2",
-   "in": 0.299433,
-   "k": "deepseek-v3-2",
-   "maxOut": 65536,
-   "name": "DeepSeek V3.2",
-   "out": 0.449149,
-   "p": "alibaba-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-12-01"
-  },
-  {
    "ctx": 1000000,
    "efforts": [
     "low",
@@ -824,26 +810,26 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-02-11"
+   "upd": "2026-02-12"
   },
   {
    "budget": {
     "max": 131072
    },
    "cr": 0.165,
-   "ctx": 202752,
+   "ctx": 202745,
    "cw": 1.03125,
    "id": "glm-5.1",
    "in": 0.825,
    "k": "glm-5-1",
-   "maxOut": 128000,
+   "maxOut": 131072,
    "name": "GLM-5.1",
    "out": 3.301,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-04-14"
+   "upd": "2026-04-07"
   },
   {
    "cr": 0.275,
@@ -913,8 +899,8 @@
    "id": "kimi-k2.5",
    "in": 0.574,
    "k": "kimi-k2-5",
-   "maxOut": 32768,
-   "name": "Moonshot Kimi K2.5",
+   "maxOut": 98304,
+   "name": "Kimi K2.5",
    "out": 3.011,
    "p": "alibaba-cn",
    "reasoning": true,
@@ -933,13 +919,13 @@
    "in": 0.929,
    "k": "kimi-k2-6",
    "maxOut": 16384,
-   "name": "Moonshot Kimi K2.6",
+   "name": "Kimi K2.6",
    "out": 3.858,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-04-21"
+   "upd": "2026-04-20"
   },
   {
    "cr": 0.283,
@@ -1004,21 +990,6 @@
    "upd": "2026-10-23"
   },
   {
-   "cr": 0.1,
-   "ctx": 262144,
-   "id": "kimi/kimi-k2.5",
-   "in": 0.6,
-   "k": "kimi-k2-5",
-   "maxOut": 262144,
-   "name": "kimi/kimi-k2.5",
-   "out": 3,
-   "p": "alibaba-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-01-27"
-  },
-  {
    "alwaysOn": true,
    "cr": 0.194757,
    "ctx": 1048576,
@@ -1039,7 +1010,7 @@
    "id": "MiniMax-M2.5",
    "in": 0.3,
    "k": "minimax-m2-5",
-   "maxOut": 131072,
+   "maxOut": 32768,
    "name": "MiniMax-M2.5",
    "out": 1.2,
    "p": "alibaba-cn",
@@ -1170,7 +1141,7 @@
    "upd": "2025-01-25"
   },
   {
-   "ctx": 131072,
+   "ctx": 32768,
    "id": "qwen-max",
    "in": 0.345,
    "k": "qwen-max",
@@ -1188,11 +1159,12 @@
    "in": 0.259,
    "k": "qwen-mt-plus",
    "maxOut": 8192,
-   "name": "Qwen-MT Plus",
+   "name": "Qwen MT Plus",
    "out": 0.775,
    "p": "alibaba-cn",
    "reasoning": false,
-   "src": "models.dev"
+   "src": "models.dev",
+   "upd": "2025-07-24"
   },
   {
    "budget": {
@@ -1627,7 +1599,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2025-12-03"
+   "upd": "2025-12-01"
   },
   {
    "cr": 0.040449,
@@ -3194,7 +3166,7 @@
    "id": "Qwen/Qwen3.8-27B",
    "in": 0.15,
    "k": "qwen3-8-27b",
-   "maxOut": 32768,
+   "maxOut": 131072,
    "name": "Qwen3.8 27B",
    "out": 1.875,
    "p": "deepinfra",
@@ -3250,6 +3222,26 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-16"
+  },
+  {
+   "cr": 0.0375,
+   "ctx": 262144,
+   "efforts": [
+    "low",
+    "medium",
+    "xhigh"
+   ],
+   "id": "RadixArk/DaisyRose-27B",
+   "in": 0.15,
+   "k": "daisyrose-27b",
+   "maxOut": 262144,
+   "name": "DaisyRose-27B",
+   "out": 1.875,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-11-18"
   },
   {
    "cr": 0.042,
@@ -3323,7 +3315,7 @@
    "id": "thinkingmachines/Inkling-2-Small",
    "in": 0.285,
    "k": "inkling-2-small",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Inkling 2 Small",
    "out": 0.95,
    "p": "deepinfra",
@@ -3659,7 +3651,7 @@
    "id": "accounts/fireworks/models/inkling-2-small",
    "in": 0.3,
    "k": "inkling-2-small",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Inkling 2 Small",
    "out": 1,
    "p": "fireworks-ai",
@@ -4741,7 +4733,7 @@
    "upd": "2025-04-29"
   },
   {
-   "cr": 0.075,
+   "cr": 0.17,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -4749,18 +4741,18 @@
     "high"
    ],
    "id": "openai/gpt-oss-120b",
-   "in": 0.15,
+   "in": 0.33,
    "k": "gpt-oss-120b",
    "maxOut": 65536,
    "name": "GPT OSS 120B",
-   "out": 0.6,
+   "out": 0.71,
    "p": "groq",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.09,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -4768,18 +4760,18 @@
     "high"
    ],
    "id": "openai/gpt-oss-20b",
-   "in": 0.075,
+   "in": 0.17,
    "k": "gpt-oss-20b",
    "maxOut": 65536,
    "name": "GPT OSS 20B",
-   "out": 0.3,
+   "out": 0.36,
    "p": "groq",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.09,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -4787,11 +4779,11 @@
     "high"
    ],
    "id": "openai/gpt-oss-safeguard-20b",
-   "in": 0.075,
+   "in": 0.17,
    "k": "gpt-oss-safeguard-20b",
    "maxOut": 65536,
    "name": "Safety GPT OSS 20B",
-   "out": 0.3,
+   "out": 0.36,
    "p": "groq",
    "reasoning": true,
    "src": "models.dev",
@@ -5900,7 +5892,7 @@
    "id": "inkling-2-small",
    "in": 0.3,
    "k": "inkling-2-small",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Inkling 2 Small",
    "out": 1,
    "p": "ollama-cloud",
@@ -6772,7 +6764,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.01,
+   "cr": 0.001,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6781,11 +6773,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.036,
+   "in": 0.02,
    "k": "deepseek-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 384000,
    "name": "DeepSeek Flash Latest",
-   "out": 0.5,
+   "out": 0.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -6832,6 +6824,26 @@
    "upd": "2026-08-01"
   },
   {
+   "cr": 0.1,
+   "ctx": 1048576,
+   "cw": 0.1875,
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "id": "~google/gemini-carbon-latest",
+   "in": 2,
+   "k": "gemini-carbon-latest",
+   "maxOut": 943718,
+   "name": "Gemini Carbon Latest",
+   "out": 10,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
+  },
+  {
    "cr": 0.075,
    "ctx": 1048576,
    "cw": 0.083333,
@@ -6851,6 +6863,48 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-27"
+  },
+  {
+   "cr": 0.075,
+   "ctx": 1048576,
+   "cw": 0.083333,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "~google/gemini-hydrogen-latest",
+   "in": 1.5,
+   "k": "gemini-hydrogen-latest",
+   "maxOut": 943718,
+   "name": "Gemini Hydrogen Latest",
+   "out": 7.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
+  },
+  {
+   "cr": 0.15,
+   "ctx": 1048576,
+   "cw": 0.083333,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "~google/gemini-neon-latest",
+   "in": 3,
+   "k": "gemini-neon-latest",
+   "maxOut": 65536,
+   "name": "Gemini Neon Latest",
+   "out": 15,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
   },
   {
    "cr": 0.1,
@@ -6891,6 +6945,26 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-27"
+  },
+  {
+   "cr": 0.2,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "~moonshotai/kimi-pro-latest",
+   "in": 0.2403,
+   "k": "kimi-pro-latest",
+   "maxOut": 943718,
+   "name": "Kimi Pro Latest",
+   "out": 8.1523,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
   },
   {
    "cr": 0.4,
@@ -7916,14 +7990,14 @@
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5069,
+   "out": 1.5082,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.0999,
+   "cr": 0.097,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7932,11 +8006,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.0999,
+   "in": 0.111,
    "k": "deepseek-v4-pro-0813",
-   "maxOut": 393216,
+   "maxOut": 384000,
    "name": "DeepSeek V4 Pro 0813",
-   "out": 5,
+   "out": 4.3,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7963,7 +8037,7 @@
    "upd": "2026-09-10"
   },
   {
-   "cr": 0.003,
+   "cr": 0.001,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7972,11 +8046,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1017",
-   "in": 0.15,
+   "in": 0.02,
    "k": "deepseek-v4-1-flash-1017",
-   "maxOut": 393216,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017",
-   "out": 0.6,
+   "out": 0.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8507,27 +8581,27 @@
    "upd": "2025-03-12"
   },
   {
+   "cr": 0.04,
    "ctx": 131072,
    "id": "google/gemma-3-27b-it",
    "in": 0.08,
    "k": "gemma-3-27b-it",
-   "maxOut": 16384,
+   "maxOut": 131072,
    "name": "Gemma 3 27B IT",
-   "out": 0.16,
+   "out": 0.45,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.04,
+   "in": 0.05,
    "k": "gemma-3-4b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 4B IT",
-   "out": 0.05,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -8693,6 +8767,21 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-09-29"
+  },
+  {
+   "cr": 0.05,
+   "ctx": 262144,
+   "id": "inclusionai/ling-3.2-air",
+   "in": 0.5,
+   "k": "ling-3-2-air",
+   "maxOut": 32768,
+   "name": "Ling 3.2 Air",
+   "out": 1,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-11-25"
   },
   {
    "cr": 0.06,
@@ -9321,23 +9410,6 @@
    "upd": "2026-10-05"
   },
   {
-   "ctx": 262144,
-   "efforts": [
-    "none",
-    "high"
-   ],
-   "id": "mistralai/mistral-medium-3-5",
-   "in": 1.5,
-   "k": "mistral-medium-3-5",
-   "maxOut": 209715,
-   "name": "Mistral Medium 3.5",
-   "out": 7.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-04-28"
-  },
-  {
    "ctx": 131072,
    "id": "mistralai/mistral-nemo",
    "in": 0.029,
@@ -9463,34 +9535,6 @@
    "upd": "2025-07-15"
   },
   {
-   "ctx": 32000,
-   "id": "moondream/moondream3-preview",
-   "in": 0.3,
-   "k": "moondream3-preview",
-   "maxOut": 4096,
-   "name": "Moondream 3 Preview",
-   "out": 2.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-10-15"
-  },
-  {
-   "ctx": 32000,
-   "id": "moondream/moondream3.1-9b-a2b",
-   "in": 0.3,
-   "k": "moondream3-1-9b-a2b",
-   "maxOut": 4096,
-   "name": "Moondream 3.1",
-   "out": 2.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-10-15"
-  },
-  {
    "ctx": 262144,
    "id": "moonshotai/kimi-k2-0905",
    "in": 0.6,
@@ -9534,14 +9578,14 @@
   },
   {
    "alwaysOn": true,
-   "cr": 0.12,
+   "cr": 0.15,
    "ctx": 262144,
    "id": "moonshotai/kimi-k2.7-code",
-   "in": 0.6,
+   "in": 0.63,
    "k": "kimi-k2-7-code",
    "maxOut": 262144,
    "name": "Kimi K2.7 Code",
-   "out": 3,
+   "out": 3.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9627,62 +9671,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-11-02"
-  },
-  {
-   "cr": 0.0025,
-   "ctx": 262144,
-   "efforts": [
-    "none",
-    "medium",
-    "high"
-   ],
-   "id": "nex-agi/nex-n2.5-mini",
-   "in": 0.025,
-   "k": "nex-n2-5-mini",
-   "maxOut": 235929,
-   "name": "Nex-N2.5-Mini",
-   "out": 0.1,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-09-08"
-  },
-  {
-   "cr": 0.015,
-   "ctx": 262144,
-   "efforts": [
-    "none",
-    "medium",
-    "high"
-   ],
-   "id": "nex-agi/nex-n2.5-pro",
-   "in": 0.075,
-   "k": "nex-n2-5-pro",
-   "maxOut": 235929,
-   "name": "Nex-N2.5-Pro",
-   "out": 0.25,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-09-08"
-  },
-  {
-   "cr": 0.024,
-   "ctx": 262144,
-   "efforts": [
-    "medium",
-    "high"
-   ],
-   "id": "nex-agi/nex-n2.6",
-   "in": 0.12,
-   "k": "nex-n2-6",
-   "maxOut": 235929,
-   "name": "Nex-N2.6",
-   "out": 0.4,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-11-10"
   },
   {
    "cr": 0.2,
@@ -9822,9 +9810,9 @@
    "id": "nvidia/nemotron-3.5-super-vl",
    "in": 0.15,
    "k": "nemotron-3-5-super-vl",
-   "maxOut": 131072,
+   "maxOut": 8192,
    "name": "Nemotron 3.5 Super VL",
-   "out": 0.45,
+   "out": 0.47,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10008,112 +9996,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2024-07-18"
-  },
-  {
-   "cr": 0.125,
-   "ctx": 400000,
-   "efforts": [
-    "minimal",
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "openai/gpt-5",
-   "in": 1.25,
-   "k": "gpt-5",
-   "maxOut": 128000,
-   "name": "GPT-5",
-   "out": 10,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-08-07"
-  },
-  {
-   "alwaysOn": true,
-   "cr": 1.25,
-   "ctx": 400000,
-   "id": "openai/gpt-5-image",
-   "in": 10,
-   "k": "gpt-5-image",
-   "maxOut": 128000,
-   "name": "GPT-5 Image",
-   "out": 10,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-10-14"
-  },
-  {
-   "alwaysOn": true,
-   "cr": 0.25,
-   "ctx": 400000,
-   "id": "openai/gpt-5-image-mini",
-   "in": 2.5,
-   "k": "gpt-5-image-mini",
-   "maxOut": 128000,
-   "name": "GPT-5 Image Mini",
-   "out": 2,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-10-16"
-  },
-  {
-   "cr": 0.025,
-   "ctx": 400000,
-   "efforts": [
-    "minimal",
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "openai/gpt-5-mini",
-   "in": 0.25,
-   "k": "gpt-5-mini",
-   "maxOut": 128000,
-   "name": "GPT-5 Mini",
-   "out": 2,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-08-07"
-  },
-  {
-   "cr": 0.005,
-   "ctx": 400000,
-   "efforts": [
-    "minimal",
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "openai/gpt-5-nano",
-   "in": 0.05,
-   "k": "gpt-5-nano",
-   "maxOut": 128000,
-   "name": "GPT-5 Nano",
-   "out": 0.4,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-08-07"
-  },
-  {
-   "ctx": 400000,
-   "efforts": [
-    "high"
-   ],
-   "id": "openai/gpt-5-pro",
-   "in": 15,
-   "k": "gpt-5-pro",
-   "maxOut": 128000,
-   "name": "GPT-5 Pro",
-   "out": 120,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-10-06"
   },
   {
    "cr": 0.125,
@@ -10925,7 +10807,7 @@
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.09,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -10933,18 +10815,18 @@
     "high"
    ],
    "id": "openai/gpt-oss-20b",
-   "in": 0.075,
+   "in": 0.17,
    "k": "gpt-oss-20b",
    "maxOut": 65536,
    "name": "GPT OSS 20B",
-   "out": 0.3,
+   "out": 0.36,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.09,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -10952,44 +10834,15 @@
     "high"
    ],
    "id": "openai/gpt-oss-safeguard-20b",
-   "in": 0.075,
+   "in": 0.17,
    "k": "gpt-oss-safeguard-20b",
    "maxOut": 65536,
    "name": "GPT OSS Safeguard 20B",
-   "out": 0.3,
+   "out": 0.36,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-10-29"
-  },
-  {
-   "cr": 0.5,
-   "ctx": 200000,
-   "id": "openai/o3",
-   "in": 2,
-   "k": "o3",
-   "maxOut": 100000,
-   "name": "o3",
-   "out": 8,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-04-16"
-  },
-  {
-   "ctx": 200000,
-   "id": "openai/o3-pro",
-   "in": 20,
-   "k": "o3-pro",
-   "maxOut": 100000,
-   "name": "o3-pro",
-   "out": 80,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-06-10"
   },
   {
    "alwaysOn": true,
@@ -11661,7 +11514,7 @@
    "id": "qwen/qwen3.8-27b",
    "in": 0.06,
    "k": "qwen3-8-27b",
-   "maxOut": 32768,
+   "maxOut": 131072,
    "name": "Qwen3.8 27B",
    "out": 1.96,
    "p": "openrouter",
@@ -11799,7 +11652,7 @@
    "upd": "2026-10-21"
   },
   {
-   "cr": 0.04,
+   "cr": 0.05,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -11809,7 +11662,7 @@
     "max"
    ],
    "id": "reflection/beam-1.0-501b-a23b",
-   "in": 0.3,
+   "in": 0.25,
    "k": "beam-1-0-501b-a23b",
    "maxOut": 131072,
    "name": "Beam 1.0 501B A23B",
@@ -11963,32 +11816,6 @@
    "upd": "2026-08-03"
   },
   {
-   "ctx": 8192,
-   "id": "sao10k/l3-lunaris-8b",
-   "in": 0.04,
-   "k": "l3-lunaris-8b",
-   "maxOut": 7372,
-   "name": "Llama 3 8B Lunaris",
-   "out": 0.05,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-08-13"
-  },
-  {
-   "ctx": 131072,
-   "id": "sao10k/l3.1-euryale-70b",
-   "in": 0.85,
-   "k": "l3-1-euryale-70b",
-   "maxOut": 16384,
-   "name": "Llama 3.1 Euryale 70B v2.2",
-   "out": 0.85,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-08-28"
-  },
-  {
    "ctx": 1000000,
    "id": "scaledown/extract",
    "in": 0.04,
@@ -12039,12 +11866,33 @@
    "efforts": [
     "low",
     "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "stepfun/step-5",
+   "in": 1,
+   "k": "step-5",
+   "maxOut": 64000,
+   "name": "Step 5",
+   "out": 2.7,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 262144,
+   "efforts": [
+    "low",
+    "medium",
     "high"
    ],
    "id": "stepfun/step-5-preview",
    "in": 1,
    "k": "step-5-preview",
-   "maxOut": 64000,
+   "maxOut": 32768,
    "name": "Step 5 Preview",
    "out": 2.7,
    "p": "openrouter",
@@ -12130,14 +11978,14 @@
    "upd": "2026-11-04"
   },
   {
-   "cr": 0.0015,
+   "cr": 0.003,
    "ctx": 1048576,
    "id": "tencent/hy4-flash",
-   "in": 0.035,
+   "in": 0.07,
    "k": "hy4-flash",
    "maxOut": 65536,
    "name": "Hy4 flash",
-   "out": 0.1405,
+   "out": 0.281,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12261,7 +12109,7 @@
    "id": "thinkingmachines/inkling-2-small",
    "in": 0.15,
    "k": "inkling-2-small",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Inkling 2 Small",
    "out": 0.5,
    "p": "openrouter",
@@ -12342,29 +12190,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-24"
-  },
-  {
-   "cr": 0.005,
-   "ctx": 524288,
-   "efforts": [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max"
-   ],
-   "id": "upstage/solar-mini4",
-   "in": 0.05,
-   "k": "solar-mini4",
-   "maxOut": 131072,
-   "name": "Solar Mini 4",
-   "out": 0.2,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-09-22"
   },
   {
    "cr": 0.018,
@@ -12615,21 +12440,6 @@
    "upd": "2025-07-28"
   },
   {
-   "cr": 0.11,
-   "ctx": 65536,
-   "id": "z-ai/glm-4.5v",
-   "in": 0.6,
-   "k": "glm-4-5v",
-   "maxOut": 16384,
-   "name": "GLM-4.5V",
-   "out": 1.8,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-08-11"
-  },
-  {
    "cr": 0.1,
    "ctx": 202752,
    "id": "z-ai/glm-4.6",
@@ -12746,7 +12556,7 @@
    "k": "glm-5-2",
    "maxOut": 131072,
    "name": "GLM-5.2",
-   "out": 6.8,
+   "out": 5.8,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -15190,7 +15000,7 @@
    "id": "Qwen/Qwen3.8-27B",
    "in": 0.44980438,
    "k": "qwen3-8-27b",
-   "maxOut": 32768,
+   "maxOut": 131072,
    "name": "Qwen3.8 27B",
    "out": 1.79921752,
    "p": "siliconflow-cn",
@@ -16185,7 +15995,7 @@
    "id": "thinkingmachines/Inkling-2-Small",
    "in": 0.3,
    "k": "inkling-2-small",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Inkling 2 Small",
    "out": 1,
    "p": "togetherai",
@@ -17704,5 +17514,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-01T03:52:40.712Z"
+ "updatedAt": "2026-12-01T07:01:08.861Z"
 }
