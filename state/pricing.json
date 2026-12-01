@@ -3252,32 +3252,6 @@
    "upd": "2026-11-16"
   },
   {
-   "ctx": 8192,
-   "id": "Sao10K/L3-8B-Lunaris-v1-Turbo",
-   "in": 0.04,
-   "k": "l3-8b-lunaris-v1-turbo",
-   "maxOut": 7372,
-   "name": "Llama 3 8B Lunaris",
-   "out": 0.05,
-   "p": "deepinfra",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-08-13"
-  },
-  {
-   "ctx": 131072,
-   "id": "Sao10K/L3.1-70B-Euryale-v2.2",
-   "in": 0.85,
-   "k": "l3-1-70b-euryale-v2-2",
-   "maxOut": 16384,
-   "name": "Llama 3.1 Euryale 70B v2.2",
-   "out": 0.85,
-   "p": "deepinfra",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-08-28"
-  },
-  {
    "cr": 0.042,
    "ctx": 1048576,
    "efforts": [
@@ -14951,22 +14925,6 @@
    "upd": "2026-04-20"
   },
   {
-   "alwaysOn": true,
-   "cr": 0.19428172,
-   "ctx": 205000,
-   "cw": 0,
-   "id": "Pro/zai-org/GLM-5.1",
-   "in": 0.89668487,
-   "k": "glm-5-1",
-   "maxOut": 205000,
-   "name": "Pro/zai-org/GLM-5.1",
-   "out": 3.58673947,
-   "p": "siliconflow-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-04-07"
-  },
-  {
    "ctx": 33000,
    "id": "Qwen/Qwen2.5-72B-Instruct",
    "in": 0.61721808,
@@ -15061,19 +15019,6 @@
   },
   {
    "ctx": 262000,
-   "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-   "in": 0.10461323,
-   "k": "qwen3-coder-30b-a3b-instruct",
-   "maxOut": 262000,
-   "name": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-   "out": 0.41845294,
-   "p": "siliconflow-cn",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2025-07-31"
-  },
-  {
-   "ctx": 262000,
    "id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
    "in": 0.10461323,
    "k": "qwen3-vl-30b-a3b-instruct",
@@ -15084,23 +15029,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-10-04"
-  },
-  {
-   "budget": {
-    "max": 32768,
-    "min": 128
-   },
-   "ctx": 262000,
-   "id": "Qwen/Qwen3-VL-30B-A3B-Thinking",
-   "in": 0.10461323,
-   "k": "qwen3-vl-30b-a3b-thinking",
-   "maxOut": 262000,
-   "name": "Qwen/Qwen3-VL-30B-A3B-Thinking",
-   "out": 0.41845294,
-   "p": "siliconflow-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-11-25"
   },
   {
    "ctx": 262000,
@@ -15144,24 +15072,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-11-25"
-  },
-  {
-   "budget": {
-    "max": 32768,
-    "min": 128
-   },
-   "ctx": 262144,
-   "id": "Qwen/Qwen3.5-122B-A10B",
-   "in": 0.11955798,
-   "k": "qwen3-5-122b-a10b",
-   "maxOut": 65536,
-   "name": "Qwen/Qwen3.5-122B-A10B",
-   "out": 0.95646386,
-   "p": "siliconflow-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-02-23"
   },
   {
    "budget": {
@@ -15290,34 +15200,6 @@
    "upd": "2026-08-14"
   },
   {
-   "alwaysOn": true,
-   "ctx": 262000,
-   "id": "stepfun-ai/Step-3.5-Flash",
-   "in": 0.10461323,
-   "k": "step-3-5-flash",
-   "maxOut": 262000,
-   "name": "stepfun-ai/Step-3.5-Flash",
-   "out": 0.3138397,
-   "p": "siliconflow-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-02-13"
-  },
-  {
-   "ctx": 131000,
-   "id": "tencent/Hunyuan-A13B-Instruct",
-   "in": 0.14944748,
-   "k": "hunyuan-a13b-instruct",
-   "maxOut": 131000,
-   "name": "tencent/Hunyuan-A13B-Instruct",
-   "out": 0.59778991,
-   "p": "siliconflow-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-11-25"
-  },
-  {
    "ctx": 131000,
    "id": "zai-org/GLM-4.5-Air",
    "in": 0.14944748,
@@ -15329,20 +15211,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-07-28"
-  },
-  {
-   "ctx": 65536,
-   "id": "zai-org/GLM-4.5V",
-   "in": 0.14993479,
-   "k": "glm-4-5v",
-   "maxOut": 16384,
-   "name": "GLM-4.5V",
-   "out": 0.89960876,
-   "p": "siliconflow-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-08-11"
   },
   {
    "cr": 0.29889496,
@@ -17643,7 +17511,7 @@
   },
   "minimax-cn": {
    "api": "https://api.minimax.cn/anthropic/v1",
-   "doc": "https://platform.minimaxi.com/docs/guides/quickstart",
+   "doc": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
    "format": "anthropic",
    "hosts": [
     "api.minimax.cn"
@@ -17670,7 +17538,7 @@
   },
   "moonshotai": {
    "api": "https://api.moonshot.ai/v1",
-   "doc": "https://platform.moonshot.ai/docs/api/chat",
+   "doc": "https://platform.kimi.ai/docs/api/chat",
    "format": "openai",
    "hosts": [
     "api.moonshot.ai"
@@ -17679,7 +17547,7 @@
   },
   "moonshotai-cn": {
    "api": "https://api.moonshot.cn/v1",
-   "doc": "https://platform.moonshot.cn/docs/api/chat",
+   "doc": "https://platform.kimi.com/docs/api/chat",
    "format": "openai",
    "hosts": [
     "api.moonshot.cn"
@@ -17836,5 +17704,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-01T01:09:30.129Z"
+ "updatedAt": "2026-12-01T03:52:40.712Z"
 }
