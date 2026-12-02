@@ -5180,6 +5180,25 @@
    "upd": "2026-08-26"
   },
   {
+   "cr": 0.14,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "zai-glm-5-4",
+   "in": 1.4,
+   "k": "zai-glm-5-4",
+   "maxOut": 128000,
+   "name": "GLM-5.4",
+   "out": 4.4,
+   "p": "mistral",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-23"
+  },
+  {
    "ctx": 262144,
    "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
    "in": 0,
@@ -6811,7 +6830,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.035,
+   "cr": 0.001442,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6820,11 +6839,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-v4-flash-latest",
-   "in": 0.0456,
+   "in": 0.04532,
    "k": "deepseek-v4-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 131072,
    "name": "DeepSeek V4 Flash Latest",
-   "out": 0.27,
+   "out": 0.13596,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8014,11 +8033,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.79444,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5082,
+   "out": 1.5581,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8058,7 +8077,7 @@
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.567,
+   "out": 0.48,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9024,7 +9043,6 @@
   {
    "cr": 0.004,
    "ctx": 1048576,
-   "cw": 0.125,
    "efforts": [
     "minimal",
     "low",
@@ -11341,14 +11359,13 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.025,
    "ctx": 262144,
    "id": "qwen/qwen3.6-27b",
-   "in": 0.25,
+   "in": 0.32,
    "k": "qwen3-6-27b",
-   "maxOut": 65536,
+   "maxOut": 81920,
    "name": "Qwen3.6 27B",
-   "out": 2,
+   "out": 3.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17598,5 +17615,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-02T15:46:55.191Z"
+ "updatedAt": "2026-12-02T18:52:14.594Z"
 }
