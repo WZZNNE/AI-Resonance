@@ -6527,7 +6527,27 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.21,
+   "cr": 0.006,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "in": 0.3,
+   "k": "deepseek-flash-latest",
+   "maxOut": 943718,
+   "name": "DeepSeek Flash Latest (TEE)",
+   "out": 1.2,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-09-14"
+  },
+  {
+   "cr": 0.29,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6536,7 +6556,7 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.2131,
+   "in": 0.2948,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
@@ -6547,7 +6567,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.001442,
+   "cr": 0.035,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6556,11 +6576,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-v4-flash-latest",
-   "in": 0.04532,
+   "in": 0.0456,
    "k": "deepseek-v4-flash-latest",
-   "maxOut": 131072,
+   "maxOut": 384000,
    "name": "DeepSeek V4 Flash Latest",
-   "out": 0.13596,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -6861,7 +6881,26 @@
    "upd": "2026-08-27"
   },
   {
-   "cr": 0.1,
+   "cr": 0.012,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "~z-ai/glm-flash-latest:tee",
+   "in": 0.08,
+   "k": "glm-flash-latest",
+   "maxOut": 943718,
+   "name": "GLM Flash Latest (TEE)",
+   "out": 0.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-27"
+  },
+  {
+   "cr": 0.22,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -7684,7 +7723,7 @@
    "upd": "2025-09-29"
   },
   {
-   "cr": 0.024,
+   "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7692,18 +7731,18 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-flash",
-   "in": 0.12,
+   "in": 0.09,
    "k": "deepseek-v4-flash",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4 Flash",
-   "out": 0.17,
+   "out": 0.18,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.035,
+   "cr": 0.125,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7712,11 +7751,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-flash-0731",
-   "in": 0.0456,
+   "in": 0.13,
    "k": "deepseek-v4-flash-0731",
    "maxOut": 384000,
    "name": "DeepSeek V4 Flash 0731",
-   "out": 0.27,
+   "out": 0.23,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7743,7 +7782,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.21,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7751,18 +7790,18 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.7336,
+   "in": 0.89,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5181,
+   "out": 1.5069,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.274,
+   "cr": 0.29,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7771,11 +7810,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.275,
+   "in": 0.2948,
    "k": "deepseek-v4-pro-0813",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
-   "out": 4.3,
+   "out": 4.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7791,7 +7830,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.051,
+   "in": 0.0505,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
@@ -7816,6 +7855,26 @@
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017",
    "out": 0.2,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-17"
+  },
+  {
+   "cr": 0.006,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "in": 0.3,
+   "k": "deepseek-v4-1-flash-1017",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8519,14 +8578,14 @@
    "upd": "2026-09-10"
   },
   {
-   "cr": 0.015,
+   "cr": 0.06,
    "ctx": 1048576,
    "id": "inclusionai/ling-3.1-flash",
-   "in": 0.075,
+   "in": 0.3,
    "k": "ling-3-1-flash",
    "maxOut": 262144,
    "name": "Ling 3.1 Flash",
-   "out": 0.225,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8781,7 +8840,7 @@
    "upd": "2026-11-09"
   },
   {
-   "cr": 0.03,
+   "cr": 0.04,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -8790,11 +8849,11 @@
     "xhigh"
    ],
    "id": "meta/muse-glimmer-30b",
-   "in": 0.25,
+   "in": 0.3,
    "k": "muse-glimmer-30b",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Muse Glimmer 30B",
-   "out": 1.1,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8979,14 +9038,14 @@
    "upd": "2026-03-18"
   },
   {
-   "cr": 0.05,
+   "cr": 0.06,
    "ctx": 1048576,
    "id": "minimax/minimax-m3",
-   "in": 0.23,
+   "in": 0.3,
    "k": "minimax-m3",
-   "maxOut": 262144,
+   "maxOut": 512000,
    "name": "MiniMax-M3",
-   "out": 0.96,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8994,7 +9053,7 @@
    "upd": "2026-06-01"
   },
   {
-   "cr": 0.011,
+   "cr": 0.0075,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -9004,15 +9063,36 @@
     "max"
    ],
    "id": "minimax/minimax-m3.1-flash",
-   "in": 0.11,
+   "in": 0.075,
    "k": "minimax-m3-1-flash",
-   "maxOut": 131072,
+   "maxOut": 524288,
    "name": "MiniMax-M3.1-Flash",
-   "out": 0.44,
+   "out": 0.3,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-19"
+  },
+  {
+   "cr": 0.05,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "minimax/minimax-m4",
+   "in": 0.8,
+   "k": "minimax-m4",
+   "maxOut": 524288,
+   "name": "MiniMax-M4",
+   "out": 3.1,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-03"
   },
   {
    "cr": 0.03,
@@ -9271,13 +9351,14 @@
    "upd": "2025-07-15"
   },
   {
+   "cr": 0.15,
    "ctx": 262144,
    "id": "moonshotai/kimi-k2.5",
-   "in": 0.6,
+   "in": 0.5,
    "k": "kimi-k2-5",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Kimi K2.5",
-   "out": 3,
+   "out": 2.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9499,12 +9580,12 @@
    "upd": "2026-06-04"
   },
   {
-   "cr": 0.01,
-   "ctx": 1048576,
+   "cr": 0.03,
+   "ctx": 262144,
    "id": "nvidia/nemotron-3.5-lightning",
-   "in": 0.05,
+   "in": 0.06,
    "k": "nemotron-3-5-lightning",
-   "maxOut": 262144,
+   "maxOut": 32768,
    "name": "Nemotron 3.5 Lightning 30B A3B",
    "out": 0.16,
    "p": "openrouter",
@@ -10605,6 +10686,28 @@
    "upd": "2026-10-28"
   },
   {
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "particle-ai/particle-1:free",
+   "in": 0,
+   "k": "particle-1",
+   "maxOut": 943718,
+   "name": "Particle-1 (free)",
+   "out": 0,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-28"
+  },
+  {
    "ctx": 32768,
    "id": "perceptron/perceptron-mk1",
    "in": 0.15,
@@ -11077,13 +11180,14 @@
    "upd": "2026-04-27"
   },
   {
+   "cr": 0.025,
    "ctx": 262144,
    "id": "qwen/qwen3.6-27b",
-   "in": 0.32,
+   "in": 0.25,
    "k": "qwen3-6-27b",
-   "maxOut": 81920,
+   "maxOut": 65536,
    "name": "Qwen3.6 27B",
-   "out": 3.2,
+   "out": 2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11091,14 +11195,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.875,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11341,19 +11445,19 @@
   {
    "alwaysOn": true,
    "ctx": 262144,
-   "id": "recursive/flint-v1.0:free",
+   "id": "recursive/flint-v1.1:free",
    "in": 0,
-   "k": "flint-v1-0",
+   "k": "flint-v1-1",
    "maxOut": 235929,
-   "name": "Flint (free)",
+   "name": "Flint 1.1 (free)",
    "out": 0,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-10-21"
+   "upd": "2026-12-02"
   },
   {
-   "cr": 0.05,
+   "cr": 0.04,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -11363,7 +11467,7 @@
     "max"
    ],
    "id": "reflection/beam-1.0-501b-a23b",
-   "in": 0.25,
+   "in": 0.3,
    "k": "beam-1-0-501b-a23b",
    "maxOut": 131072,
    "name": "Beam 1.0 501B A23B",
@@ -11427,14 +11531,14 @@
    "upd": "2025-12-08"
   },
   {
-   "cr": 0.025,
-   "ctx": 1048576,
+   "cr": 0.02,
+   "ctx": 131072,
    "id": "ricursiveai/ripple-65b-preview",
-   "in": 0.1,
+   "in": 0.2,
    "k": "ripple-65b-preview",
-   "maxOut": 131072,
+   "maxOut": 117964,
    "name": "Ripple 65B Preview",
-   "out": 0.3,
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11499,18 +11603,18 @@
    "upd": "2026-09-11"
   },
   {
-   "cr": 0.15,
+   "cr": 0.3,
    "ctx": 262144,
    "efforts": [
     "none",
     "high"
    ],
    "id": "sakana/sakana-namazu",
-   "in": 0.95,
+   "in": 1.9,
    "k": "sakana-namazu",
    "maxOut": 65536,
    "name": "Sakana Namazu",
-   "out": 4,
+   "out": 6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11576,7 +11680,7 @@
   },
   {
    "cr": 0.1,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "low",
     "medium",
@@ -11594,25 +11698,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-01"
-  },
-  {
-   "cr": 0.1,
-   "ctx": 262144,
-   "efforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "stepfun/step-5-preview",
-   "in": 1,
-   "k": "step-5-preview",
-   "maxOut": 32768,
-   "name": "Step 5 Preview",
-   "out": 2.7,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-09-20"
   },
   {
    "ctx": 8192,
@@ -11854,21 +11939,6 @@
    "upd": "2026-07-30"
   },
   {
-   "alwaysOn": true,
-   "cr": 0.02,
-   "ctx": 131072,
-   "id": "tngtech/deepseek-r1t2-chimera",
-   "in": 1,
-   "k": "deepseek-r1t2-chimera",
-   "maxOut": 32768,
-   "name": "DeepSeek R1T2 Chimera",
-   "out": 2.625,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-07-02"
-  },
-  {
    "cr": 0.2,
    "ctx": 6144,
    "id": "undi95/remm-slerp-l2-13b",
@@ -11898,7 +11968,7 @@
    "in": 0.01,
    "k": "solar-mini-4-5",
    "maxOut": 131072,
-   "name": "Solar Mini 4.5 (Preview)",
+   "name": "Solar Mini 4.5",
    "out": 0.04,
    "p": "openrouter",
    "reasoning": true,
@@ -12308,6 +12378,25 @@
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
+   "out": 0.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-26"
+  },
+  {
+   "cr": 0.012,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "z-ai/glm-5.3-flash:tee",
+   "in": 0.08,
+   "k": "glm-5-3-flash",
+   "maxOut": 131072,
+   "name": "GLM 5.3 Flash (TEE)",
    "out": 0.5,
    "p": "openrouter",
    "reasoning": true,
@@ -17492,5 +17581,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-04T07:42:33.500Z"
+ "updatedAt": "2026-12-04T08:42:45.108Z"
 }
