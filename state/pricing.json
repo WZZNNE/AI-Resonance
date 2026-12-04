@@ -533,6 +533,31 @@
     "max": 262144,
     "min": 1
    },
+   "cr": 0.003,
+   "ctx": 1000000,
+   "cw": 0.075,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "xhigh"
+   ],
+   "id": "qwen4-35b-a3b",
+   "in": 0.06,
+   "k": "qwen4-35b-a3b",
+   "maxOut": 262144,
+   "name": "Qwen4 35B-A3B",
+   "out": 0.36,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-04"
+  },
+  {
+   "budget": {
+    "max": 262144,
+    "min": 1
+   },
    "cr": 0.075,
    "ctx": 1000000,
    "cw": 1.875,
@@ -1164,6 +1189,31 @@
     "max": 262144,
     "min": 1
    },
+   "cr": 0.002997,
+   "ctx": 1000000,
+   "cw": 0.074923,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "xhigh"
+   ],
+   "id": "qwen4-35b-a3b",
+   "in": 0.059939,
+   "k": "qwen4-35b-a3b",
+   "maxOut": 262144,
+   "name": "Qwen4 35B-A3B",
+   "out": 0.359633,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-04"
+  },
+  {
+   "budget": {
+    "max": 262144,
+    "min": 1
+   },
    "cr": 0.074858,
    "ctx": 1000000,
    "cw": 1.871454,
@@ -1303,6 +1353,25 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-08-26"
+  },
+  {
+   "cr": 0.299694,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "ZHIPU/GLM-5.4",
+   "in": 1.198775,
+   "k": "glm-5-4",
+   "maxOut": 131072,
+   "name": "GLM-5.4",
+   "out": 4.195713,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-23"
   },
   {
    "cr": 1,
@@ -3638,6 +3707,25 @@
    "maxOut": 131072,
    "name": "GLM 5.3 Flash Flex",
    "out": 0.25,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-26"
+  },
+  {
+   "cr": 0.045,
+   "ctx": 1048573,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/glm-5p3-flash-us",
+   "in": 0.225,
+   "k": "glm-5p3-flash-us",
+   "maxOut": 131072,
+   "name": "GLM 5.3 Flash (US)",
+   "out": 0.75,
    "p": "fireworks-ai",
    "reasoning": true,
    "src": "models.dev",
@@ -6547,7 +6635,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.28,
+   "cr": 0.13,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6556,7 +6644,7 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.2837,
+   "in": 0.1307,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
@@ -6576,9 +6664,9 @@
     "max"
    ],
    "id": "~deepseek/deepseek-v4-flash-latest",
-   "in": 0.0456,
+   "in": 0.0458,
    "k": "deepseek-v4-flash-latest",
-   "maxOut": 384000,
+   "maxOut": 943718,
    "name": "DeepSeek V4 Flash Latest",
    "out": 0.27,
    "p": "openrouter",
@@ -7694,14 +7782,14 @@
    "upd": "2025-09-22"
   },
   {
-   "cr": 0.14,
+   "cr": 0.13,
    "ctx": 163840,
    "id": "deepseek/deepseek-v3.2",
-   "in": 0.259,
+   "in": 0.26,
    "k": "deepseek-v3-2",
    "maxOut": 64000,
    "name": "DeepSeek V3.2",
-   "out": 0.8,
+   "out": 0.38,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7782,7 +7870,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.2,
+   "cr": 0.21,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7790,18 +7878,18 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.89,
+   "in": 0.75726,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5069,
+   "out": 1.5005,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.28,
+   "cr": 0.13,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7810,7 +7898,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.2837,
+   "in": 0.1307,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
@@ -7830,7 +7918,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.0505,
+   "in": 0.0503,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
@@ -11402,6 +11490,26 @@
    "upd": "2026-09-17"
   },
   {
+   "cr": 0.003,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "xhigh"
+   ],
+   "id": "qwen/qwen4-35b-a3b",
+   "in": 0.06,
+   "k": "qwen4-35b-a3b",
+   "maxOut": 65536,
+   "name": "Qwen4 35B-A3B",
+   "out": 0.36,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-04"
+  },
+  {
    "cr": 0.07125,
    "ctx": 1000000,
    "cw": 1.78125,
@@ -11457,7 +11565,7 @@
    "upd": "2026-12-02"
   },
   {
-   "cr": 0.05,
+   "cr": 0.04,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -11467,7 +11575,7 @@
     "max"
    ],
    "id": "reflection/beam-1.0-501b-a23b",
-   "in": 0.25,
+   "in": 0.3,
    "k": "beam-1-0-501b-a23b",
    "maxOut": 131072,
    "name": "Beam 1.0 501B A23B",
@@ -11951,7 +12059,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2025-07-08"
+   "upd": "2025-07-02"
   },
   {
    "cr": 0.2,
@@ -15601,7 +15709,7 @@
    "upd": "2026-12-03"
   },
   {
-   "cr": 0.09888,
+   "cr": 0.1,
    "ctx": 1000000,
    "efforts": [
     "low",
@@ -15611,11 +15719,11 @@
     "max"
    ],
    "id": "step-5",
-   "in": 0.98883,
+   "in": 1,
    "k": "step-5",
    "maxOut": 65536,
    "name": "Step 5",
-   "out": 2.66985,
+   "out": 2.7,
    "p": "tencent-tokenhub",
    "reasoning": true,
    "src": "models.dev",
@@ -17596,5 +17704,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-04T15:43:50.065Z"
+ "updatedAt": "2026-12-04T18:44:14.796Z"
 }
