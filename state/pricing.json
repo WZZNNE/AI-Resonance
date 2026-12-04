@@ -6547,7 +6547,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.29,
+   "cr": 0.28,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6556,7 +6556,7 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.2948,
+   "in": 0.2837,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
@@ -7694,14 +7694,14 @@
    "upd": "2025-09-22"
   },
   {
-   "cr": 0.13,
+   "cr": 0.14,
    "ctx": 163840,
    "id": "deepseek/deepseek-v3.2",
-   "in": 0.26,
+   "in": 0.259,
    "k": "deepseek-v3-2",
    "maxOut": 64000,
    "name": "DeepSeek V3.2",
-   "out": 0.38,
+   "out": 0.8,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7742,7 +7742,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.125,
+   "cr": 0.035,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7751,11 +7751,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-flash-0731",
-   "in": 0.13,
+   "in": 0.0458,
    "k": "deepseek-v4-flash-0731",
    "maxOut": 384000,
    "name": "DeepSeek V4 Flash 0731",
-   "out": 0.23,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7801,7 +7801,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.29,
+   "cr": 0.28,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7810,7 +7810,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.2948,
+   "in": 0.2837,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
@@ -10677,7 +10677,7 @@
    "id": "particle-ai/particle-1",
    "in": 0.07,
    "k": "particle-1",
-   "maxOut": 943718,
+   "maxOut": 131072,
    "name": "Particle-1",
    "out": 0.5,
    "p": "openrouter",
@@ -10699,7 +10699,7 @@
    "id": "particle-ai/particle-1:free",
    "in": 0,
    "k": "particle-1",
-   "maxOut": 943718,
+   "maxOut": 131072,
    "name": "Particle-1 (free)",
    "out": 0,
    "p": "openrouter",
@@ -11195,14 +11195,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.105,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.117,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.875,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11457,7 +11457,7 @@
    "upd": "2026-12-02"
   },
   {
-   "cr": 0.04,
+   "cr": 0.05,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -11467,7 +11467,7 @@
     "max"
    ],
    "id": "reflection/beam-1.0-501b-a23b",
-   "in": 0.3,
+   "in": 0.25,
    "k": "beam-1-0-501b-a23b",
    "maxOut": 131072,
    "name": "Beam 1.0 501B A23B",
@@ -11691,7 +11691,7 @@
    "id": "stepfun/step-5",
    "in": 1,
    "k": "step-5",
-   "maxOut": 64000,
+   "maxOut": 65536,
    "name": "Step 5",
    "out": 2.7,
    "p": "openrouter",
@@ -11937,6 +11937,21 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-07-30"
+  },
+  {
+   "alwaysOn": true,
+   "cr": 0.02,
+   "ctx": 131072,
+   "id": "tngtech/deepseek-r1t2-chimera",
+   "in": 1,
+   "k": "deepseek-r1t2-chimera",
+   "maxOut": 32768,
+   "name": "DeepSeek R1T2 Chimera",
+   "out": 2.625,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2025-07-08"
   },
   {
    "cr": 0.2,
@@ -17581,5 +17596,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-04T09:43:35.253Z"
+ "updatedAt": "2026-12-04T12:45:09.447Z"
 }
