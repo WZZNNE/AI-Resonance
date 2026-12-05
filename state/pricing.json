@@ -61,6 +61,25 @@
    "upd": "2026-08-14"
   },
   {
+   "cr": 0.28,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "glm-5.4",
+   "in": 1.4,
+   "k": "glm-5-4",
+   "maxOut": 131072,
+   "name": "GLM-5.4",
+   "out": 4.4,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-23"
+  },
+  {
    "cr": 0.3,
    "ctx": 1048576,
    "efforts": [
@@ -848,6 +867,36 @@
   },
   {
    "alwaysOn": true,
+   "cr": 0.299373,
+   "ctx": 1048576,
+   "id": "kimi/kimi-k3",
+   "in": 2.99373,
+   "k": "kimi-k3",
+   "maxOut": 1048576,
+   "name": "Kimi K3",
+   "out": 14.968648,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-07-16"
+  },
+  {
+   "alwaysOn": true,
+   "cr": 0.194592,
+   "ctx": 1048576,
+   "id": "kimi/kimi-k3.1-pro",
+   "in": 1.945924,
+   "k": "kimi-k3-1-pro",
+   "maxOut": 1048576,
+   "name": "Kimi K3.1 Pro",
+   "out": 10.178681,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-23"
+  },
+  {
+   "alwaysOn": true,
    "cr": 0.194757,
    "ctx": 1048576,
    "id": "kimi/kimi-k3.1-pro-highspeed",
@@ -926,6 +975,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-19"
+  },
+  {
+   "cr": 0.044906,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "MiniMax/MiniMax-M4",
+   "in": 0.748432,
+   "k": "minimax-m4",
+   "maxOut": 262144,
+   "name": "MiniMax-M4",
+   "out": 2.99373,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-03"
   },
   {
    "ctx": 1000000,
@@ -1309,6 +1379,25 @@
    "upd": "2026-05-29"
   },
   {
+   "cr": 0.104781,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "id": "stepfun/step-5",
+   "in": 1.047805,
+   "k": "step-5",
+   "maxOut": 65536,
+   "name": "Step 5",
+   "out": 2.99373,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-01"
+  },
+  {
    "ctx": 8192,
    "id": "tongyi-intent-detect-v3",
    "in": 0.058,
@@ -1336,6 +1425,25 @@
    "upd": "2026-09-22"
   },
   {
+   "cr": 0.299373,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "ZHIPU/GLM-5.3",
+   "in": 1.197492,
+   "k": "glm-5-3",
+   "maxOut": 131072,
+   "name": "GLM-5.3",
+   "out": 4.191221,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-14"
+  },
+  {
    "cr": 0.034457,
    "ctx": 1048576,
    "efforts": [
@@ -1353,6 +1461,25 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-08-26"
+  },
+  {
+   "cr": 0.085321,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "ZHIPU/GLM-5.3-FlashX",
+   "in": 0.299373,
+   "k": "glm-5-3-flashx",
+   "maxOut": 131072,
+   "name": "GLM-5.3-FlashX",
+   "out": 1.047805,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-09-18"
   },
   {
    "cr": 0.299694,
@@ -7768,14 +7895,14 @@
    "upd": "2025-09-22"
   },
   {
-   "cr": 0.14,
+   "cr": 0.028,
    "ctx": 163840,
    "id": "deepseek/deepseek-v3.2",
-   "in": 0.259,
+   "in": 0.28,
    "k": "deepseek-v3-2",
-   "maxOut": 64000,
+   "maxOut": 65536,
    "name": "DeepSeek V3.2",
-   "out": 0.8,
+   "out": 0.42,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7856,7 +7983,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.24,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7864,11 +7991,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.27054,
+   "in": 0.89,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5638,
+   "out": 1.5069,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10669,7 +10796,7 @@
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.09,
+   "cr": 0.03,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -10677,11 +10804,11 @@
     "high"
    ],
    "id": "openai/gpt-oss-20b",
-   "in": 0.17,
+   "in": 0.03,
    "k": "gpt-oss-20b",
-   "maxOut": 65536,
+   "maxOut": 131072,
    "name": "GPT OSS 20B",
-   "out": 0.36,
+   "out": 0.13,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11253,14 +11380,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.098,
+   "cr": 0.095,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.109,
+   "in": 0.106,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.815,
+   "out": 0.794,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12257,6 +12384,21 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-09-22"
+  },
+  {
+   "cr": 0.025,
+   "ctx": 1048576,
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "in": 0.25,
+   "k": "mimo-v2-6-flash-mopd",
+   "maxOut": 32768,
+   "name": "MiMo-V2.6-Flash-MOPD",
+   "out": 0.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-09-27"
   },
   {
    "cr": 0.0036,
@@ -17639,5 +17781,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-05T15:43:48.626Z"
+ "updatedAt": "2026-12-05T18:43:38.494Z"
 }
