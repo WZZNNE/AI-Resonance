@@ -7126,11 +7126,11 @@
   {
    "ctx": 1000000,
    "id": "amazon/nova-2-lite-v1",
-   "in": 0.3,
+   "in": 0.33,
    "k": "nova-2-lite-v1",
    "maxOut": 65535,
    "name": "Nova 2 Lite",
-   "out": 2.5,
+   "out": 2.75,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7175,20 +7175,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2024-12-05"
-  },
-  {
-   "cr": 2.5,
-   "ctx": 32768,
-   "id": "anthracite-org/magnum-v4-72b",
-   "in": 2.5,
-   "k": "magnum-v4-72b",
-   "maxOut": 4096,
-   "name": "Magnum v4 72B",
-   "out": 5,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-10-22"
   },
   {
    "cr": 1,
@@ -7782,14 +7768,14 @@
    "upd": "2025-09-22"
   },
   {
-   "cr": 0.13,
+   "cr": 0.14,
    "ctx": 163840,
    "id": "deepseek/deepseek-v3.2",
-   "in": 0.26,
+   "in": 0.259,
    "k": "deepseek-v3-2",
    "maxOut": 64000,
    "name": "DeepSeek V3.2",
-   "out": 0.38,
+   "out": 0.8,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7870,7 +7856,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.21,
+   "cr": 0.23,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7878,11 +7864,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.75726,
+   "in": 0.43278,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5005,
+   "out": 1.5356,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8520,14 +8506,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.05,
+   "cr": 0.0375,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.09,
+   "in": 0.0675,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.3,
+   "out": 0.225,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8603,14 +8589,13 @@
    "upd": "2026-03-25"
   },
   {
-   "cr": 0.2,
-   "ctx": 8192,
+   "ctx": 4096,
    "id": "gryphe/mythomax-l2-13b",
-   "in": 0.3,
+   "in": 0.08,
    "k": "mythomax-l2-13b",
    "maxOut": 3200,
    "name": "MythoMax L2 13B",
-   "out": 0.5,
+   "out": 0.11,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -8796,20 +8781,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-06"
-  },
-  {
-   "cr": 0.3,
-   "ctx": 8000,
-   "id": "mancer/weaver",
-   "in": 0.3,
-   "k": "weaver",
-   "maxOut": 6000,
-   "name": "Weaver (alpha)",
-   "out": 0.5,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2023-08-02"
   },
   {
    "ctx": 131072,
@@ -9454,14 +9425,14 @@
    "upd": "2026-01-27"
   },
   {
-   "cr": 0.15,
+   "cr": 0.16,
    "ctx": 262144,
    "id": "moonshotai/kimi-k2.6",
-   "in": 0.65,
+   "in": 0.95,
    "k": "kimi-k2-6",
    "maxOut": 262144,
    "name": "Kimi K2.6",
-   "out": 3.41,
+   "out": 4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9497,7 +9468,7 @@
    "k": "kimi-k3",
    "maxOut": 1048576,
    "name": "Kimi K3",
-   "out": 16,
+   "out": 15.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10680,7 +10651,6 @@
    "upd": "2026-05-05"
   },
   {
-   "cr": 0.03,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -10688,11 +10658,11 @@
     "high"
    ],
    "id": "openai/gpt-oss-120b",
-   "in": 0.03,
+   "in": 0.09,
    "k": "gpt-oss-120b",
    "maxOut": 131072,
    "name": "GPT OSS 120B",
-   "out": 0.187,
+   "out": 0.36,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11283,14 +11253,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.098,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.109,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.875,
+   "out": 0.815,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11768,6 +11738,22 @@
    "upd": "2026-12-01"
   },
   {
+   "ctx": 1048576,
+   "efforts": [
+    "max"
+   ],
+   "id": "stealth/tinsel-alpha",
+   "in": 0,
+   "k": "tinsel-alpha",
+   "maxOut": 943718,
+   "name": "Tinsel Alpha",
+   "out": 0,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-04"
+  },
+  {
    "cr": 0.04,
    "ctx": 256000,
    "efforts": [
@@ -11866,7 +11852,7 @@
    "upd": "2026-07-06"
   },
   {
-   "cr": 0.021,
+   "cr": 0.042,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -11874,11 +11860,11 @@
     "high"
    ],
    "id": "tencent/hy4",
-   "in": 0.417,
+   "in": 0.834,
    "k": "hy4",
    "maxOut": 65536,
    "name": "Hy4",
-   "out": 1.2505,
+   "out": 2.501,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12060,20 +12046,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-07-02"
-  },
-  {
-   "cr": 0.2,
-   "ctx": 6144,
-   "id": "undi95/remm-slerp-l2-13b",
-   "in": 0.3,
-   "k": "remm-slerp-l2-13b",
-   "maxOut": 5529,
-   "name": "ReMM SLERP 13B",
-   "out": 0.5,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2023-07-22"
   },
   {
    "cr": 0.001,
@@ -17682,5 +17654,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-05T03:43:47.125Z"
+ "updatedAt": "2026-12-05T06:45:19.753Z"
 }
