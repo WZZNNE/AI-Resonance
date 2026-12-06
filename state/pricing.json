@@ -7827,11 +7827,11 @@
   {
    "ctx": 163840,
    "id": "deepseek/deepseek-chat",
-   "in": 0.2574,
+   "in": 0.32,
    "k": "deepseek-chat",
-   "maxOut": 16000,
+   "maxOut": 16384,
    "name": "DeepSeek Chat",
-   "out": 1.0287,
+   "out": 0.89,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -7895,14 +7895,14 @@
    "upd": "2025-09-22"
   },
   {
-   "cr": 0.028,
+   "cr": 0.14,
    "ctx": 163840,
    "id": "deepseek/deepseek-v3.2",
-   "in": 0.28,
+   "in": 0.259,
    "k": "deepseek-v3-2",
-   "maxOut": 65536,
+   "maxOut": 64000,
    "name": "DeepSeek V3.2",
-   "out": 0.42,
+   "out": 0.8,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7943,7 +7943,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.035,
+   "cr": 0.015,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7952,11 +7952,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-flash-0731",
-   "in": 0.0458,
+   "in": 0.06,
    "k": "deepseek-v4-flash-0731",
    "maxOut": 384000,
    "name": "DeepSeek V4 Flash 0731",
-   "out": 0.27,
+   "out": 0.18,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9295,20 +9295,6 @@
    "upd": "2025-07-30"
   },
   {
-   "cr": 0.04,
-   "ctx": 262144,
-   "id": "mistralai/devstral-2512",
-   "in": 0.4,
-   "k": "devstral-2512",
-   "maxOut": 209715,
-   "name": "Devstral 2",
-   "out": 2,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2025-12-09"
-  },
-  {
    "cr": 0.02,
    "ctx": 262144,
    "id": "mistralai/ministral-14b-2512",
@@ -9349,34 +9335,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-12-02"
-  },
-  {
-   "cr": 0.2,
-   "ctx": 128000,
-   "id": "mistralai/mistral-large",
-   "in": 2,
-   "k": "mistral-large",
-   "maxOut": 102400,
-   "name": "Mistral Large",
-   "out": 6,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-02-26"
-  },
-  {
-   "cr": 0.2,
-   "ctx": 131072,
-   "id": "mistralai/mistral-large-2407",
-   "in": 2,
-   "k": "mistral-large-2407",
-   "maxOut": 104857,
-   "name": "Mistral Large 2407",
-   "out": 6,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-07-24"
   },
   {
    "cr": 0.05,
@@ -9423,20 +9381,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2024-07-18"
-  },
-  {
-   "cr": 0.02,
-   "ctx": 32768,
-   "id": "mistralai/mistral-saba",
-   "in": 0.2,
-   "k": "mistral-saba",
-   "maxOut": 26214,
-   "name": "Saba",
-   "out": 0.6,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2025-02-17"
   },
   {
    "ctx": 32768,
@@ -9494,20 +9438,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-06-20"
-  },
-  {
-   "cr": 0.2,
-   "ctx": 65536,
-   "id": "mistralai/mixtral-8x22b-instruct",
-   "in": 2,
-   "k": "mixtral-8x22b-instruct",
-   "maxOut": 52428,
-   "name": "Mixtral 8x22B Instruct",
-   "out": 6,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-04-17"
   },
   {
    "ctx": 128000,
@@ -9615,7 +9545,7 @@
    "k": "kimi-k3-1-pro",
    "maxOut": 1048576,
    "name": "Kimi K3.1 Pro",
-   "out": 8.8,
+   "out": 8.1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9822,45 +9752,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-10-15"
-  },
-  {
-   "ctx": 4095,
-   "id": "openai/gpt-3.5-turbo-0613",
-   "in": 1,
-   "k": "gpt-3-5-turbo-0613",
-   "maxOut": 3685,
-   "name": "GPT-3.5 Turbo (older v0613)",
-   "out": 2,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-01-25"
-  },
-  {
-   "ctx": 16385,
-   "id": "openai/gpt-3.5-turbo-16k",
-   "in": 3,
-   "k": "gpt-3-5-turbo-16k",
-   "maxOut": 4096,
-   "name": "GPT-3.5 Turbo 16k",
-   "out": 4,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2023-08-28"
-  },
-  {
-   "ctx": 8191,
-   "id": "openai/gpt-4",
-   "in": 30,
-   "k": "gpt-4",
-   "maxOut": 4096,
-   "name": "GPT-4",
-   "out": 60,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-04-09"
   },
   {
    "cr": 0.5,
@@ -11380,14 +11271,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.095,
+   "cr": 0.104,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.106,
+   "in": 0.116,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.794,
+   "out": 0.867,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17781,5 +17672,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-05T21:43:36.595Z"
+ "updatedAt": "2026-12-06T00:53:34.489Z"
 }
