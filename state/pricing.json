@@ -2592,6 +2592,7 @@
    "ctx": 1048576,
    "cw": 3.5625,
    "efforts": [
+    "none",
     "low",
     "high",
     "max"
@@ -2611,6 +2612,7 @@
    "cr": 0.19,
    "ctx": 1048576,
    "efforts": [
+    "none",
     "low",
     "high",
     "max"
@@ -2768,7 +2770,6 @@
    "upd": "2024-09-19"
   },
   {
-   "alwaysOn": true,
    "ctx": 40960,
    "id": "Qwen/Qwen3-14B",
    "in": 0.12,
@@ -2779,6 +2780,7 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2025-04-28"
   },
   {
@@ -2795,7 +2797,6 @@
    "upd": "2025-07-21"
   },
   {
-   "alwaysOn": true,
    "ctx": 40960,
    "id": "Qwen/Qwen3-30B-A3B",
    "in": 0.12,
@@ -2806,10 +2807,10 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2025-04-28"
   },
   {
-   "alwaysOn": true,
    "ctx": 40960,
    "id": "Qwen/Qwen3-32B",
    "in": 0.08,
@@ -2820,6 +2821,7 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2025-04-28"
   },
   {
@@ -2876,7 +2878,6 @@
    "upd": "2025-10-04"
   },
   {
-   "alwaysOn": true,
    "ctx": 262144,
    "id": "Qwen/Qwen3.5-27B",
    "in": 0.26,
@@ -2887,10 +2888,10 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2026-02-23"
   },
   {
-   "alwaysOn": true,
    "cr": 0.05,
    "ctx": 262144,
    "id": "Qwen/Qwen3.5-35B-A3B",
@@ -2902,10 +2903,10 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2026-02-23"
   },
   {
-   "alwaysOn": true,
    "cr": 0.22,
    "ctx": 262144,
    "id": "Qwen/Qwen3.5-397B-A17B",
@@ -2917,10 +2918,10 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2026-02-15"
   },
   {
-   "alwaysOn": true,
    "ctx": 262144,
    "id": "Qwen/Qwen3.5-9B",
    "in": 0.1,
@@ -2931,10 +2932,10 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2026-02-23"
   },
   {
-   "alwaysOn": true,
    "ctx": 262144,
    "id": "Qwen/Qwen3.6-27B",
    "in": 0.32,
@@ -2945,10 +2946,10 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2026-04-22"
   },
   {
-   "alwaysOn": true,
    "cr": 0.1,
    "ctx": 262144,
    "id": "Qwen/Qwen3.6-35B-A3B",
@@ -2960,6 +2961,7 @@
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
+   "toggle": true,
    "upd": "2026-04-17"
   },
   {
@@ -7827,11 +7829,11 @@
   {
    "ctx": 163840,
    "id": "deepseek/deepseek-chat",
-   "in": 0.32,
+   "in": 0.2574,
    "k": "deepseek-chat",
-   "maxOut": 16384,
+   "maxOut": 16000,
    "name": "DeepSeek Chat",
-   "out": 0.89,
+   "out": 1.0287,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -8893,7 +8895,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-06"
+   "upd": "2026-10-27"
   },
   {
    "alwaysOn": true,
@@ -8907,7 +8909,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-06"
+   "upd": "2026-10-27"
   },
   {
    "ctx": 131072,
@@ -11271,14 +11273,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.105,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.117,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.875,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17672,5 +17674,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-06T15:43:29.689Z"
+ "updatedAt": "2026-12-06T18:43:18.655Z"
 }
