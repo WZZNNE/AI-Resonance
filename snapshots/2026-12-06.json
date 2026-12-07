@@ -4696,100 +4696,6 @@
   {
    "board": "papers",
    "category": "research",
-   "key": "arxiv:2612.07090",
-   "metrics": {
-    "prior": 0.3
-   },
-   "observedAt": "2026-12-07T03:44:38.725Z",
-   "paper": {
-    "abstract": "Jointly modeling visual dynamics and robot actions offers a unified foundation for prediction and control. A central challenge is to accommodate different conditioning directions and execution commitments within a common generative mechanism. We introduce MaD-WAM, a Unified Masked Discrete World-Action Model that formulates these uses as conditional completion of a shared video--action sequence. A single Transformer learns to reconstruct discrete video and action tokens with a shared categorical predictor. Joint completion permits bidirectional video--action interaction, while modality-conditioned completion supports forward and inverse dynamics. During execution, committed action tokens remain fixed while the model completes the remaining trajectory, enabling asynchronous control without RTC-specific training. Evaluations on LIBERO and randomized-goal Push-T demonstrate competitive policy performance, effective forward prediction for planning and policy evaluation, and lower inverse-dynamics replay errors. Physical bimanual experiments further demonstrate the framework's effectiveness in real-world control. Controlled-delay experiments further show that video-first completion improves success over joint decoding at larger delays under matched decoding budgets, highlighting the value of visual prediction for action continuation under execution commitments.",
-    "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
-    "arxivId": "2612.07090",
-    "arxivPublishedAt": "2026-12-04T08:52:10Z",
-    "authors": [
-     "Heng Yu",
-     "Alan Zhang",
-     "David D. Yuan",
-     "Juze Zhang",
-     "Ehsan Adeli"
-    ],
-    "categories": [
-     "cs.RO",
-     "cs.CV"
-    ],
-    "pdfUrl": "https://arxiv.org/pdf/2612.07090"
-   },
-   "publishedAt": "2026-12-07T01:00:00.000Z",
-   "refs": [],
-   "relevance": {
-    "reasons": [
-     "category",
-     "cat:board"
-    ],
-    "score": 1
-   },
-   "sources": [
-    "arxiv"
-   ],
-   "summary": "Jointly modeling visual dynamics and robot actions offers a unified foundation for prediction and control. A central challenge is to accommodate different conditioning directions and execution commitments within a common generative mechanism. We introduce MaD-WAM, a Unified Masked Discrete World-Action Model that formulates these uses as conditional completion of a shared video--action sequence. A single Transformer learns to reconstruct discrete video and action tokens with a shared categorical predictor. Joint completion permits bidirectional video--action interaction, while…",
-   "tags": [
-    "cs.RO",
-    "cs.CV"
-   ],
-   "title": "MaD-WAM: Unified Masked Discrete World-Action Modeling",
-   "url": "https://arxiv.org/abs/2612.07090"
-  },
-  {
-   "board": "papers",
-   "category": "research",
-   "key": "arxiv:2612.07094",
-   "metrics": {
-    "prior": 0.3
-   },
-   "observedAt": "2026-12-07T03:44:38.725Z",
-   "paper": {
-    "abstract": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through response-level confidence or fixed escalation rules, overlooking step-level failures in reasoning trajectories and the need for adaptive interventions tailored to different failure patterns. To address these problems, we propose step-level Risk-Aware Dynamic Action Allocation (RADA), a framework that formulates SLM-LLM collaboration as a risk-aware multi-action decision problem. RADA jointly models global response reliability and step-level reasoning risk to determine when LLM intervention is needed, adapts the intervention criterion using calibrated quality estimates of previously selected actions, and selects the intervention scope between local revision and full regeneration based on the identified failure pattern. Across mathematical and general reasoning benchmarks and multiple SLM-LLM pairs, RADA achieves the highest average accuracy among the evaluated collaboration methods. It improves average mathematical reasoning accuracy by up to 4.33 percentage points over the best-performing baseline while maintaining a favorable accuracy-computation trade-off.",
-    "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
-    "arxivId": "2612.07094",
-    "arxivPublishedAt": "2026-12-04T08:53:54Z",
-    "authors": [
-     "Hongyi Yang",
-     "Ke Ma",
-     "Yanshan Li",
-     "Linhui Dai",
-     "Yangxue Li",
-     "Lizheng Zu",
-     "Pan Zhou"
-    ],
-    "categories": [
-     "cs.CL",
-     "cs.AI"
-    ],
-    "pdfUrl": "https://arxiv.org/pdf/2612.07094"
-   },
-   "publishedAt": "2026-12-07T01:00:00.000Z",
-   "refs": [],
-   "relevance": {
-    "reasons": [
-     "category",
-     "cat:board"
-    ],
-    "score": 1
-   },
-   "sources": [
-    "arxiv"
-   ],
-   "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through response-level confidence or fixed escalation rules, overlooking step-level failures in reasoning trajectories and the need for adaptive interventions tailored to different failure patterns. To address these problems, we propose step-level Risk-Aware Dynamic Action Allocation (RADA), a framework that formulates SLM-LLM collaboration as a…",
-   "tags": [
-    "cs.CL",
-    "cs.AI"
-   ],
-   "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-   "url": "https://arxiv.org/abs/2612.07094"
-  },
-  {
-   "board": "papers",
-   "category": "research",
    "key": "arxiv:2612.07286",
    "metrics": {
     "codeStars": 10,
@@ -4843,7 +4749,7 @@
     "codeStars": 2,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "The force required to slide a drop over a surface is important in many everyday phenomena and technical applications. Therefore, it is desirable to have equations that describe drop friction. Here we explore the potential of equation discovery to describe the frictional force acting on liquid drops sliding down a tilted plate, $F_f$. Equation discovery is an automated AI method that can search for the most simple equation in an unbiased way. As input parameters for the equation-discovery model we used drop velocity, velocity-dependent contact angles, drop widths $w$, lengths $d$, and the height of the averaged geometric center point of the drops. Additionally, the liquids and surfaces were varied. The identified equations achieved an accuracy comparable to existing, more complex models, yet are remarkably simple. The best-performing equation was $F_f = F_0 \\cdot d/w$, where $F_0$ is a constant dependent on the liquid and the surface. This equation can be used to calculate friction forces. However, it does not reveal the physical origin of energy dissipation in drops. Instead, it describes the consequences of energy dissipation: the elongation of the drop opposing surface tensional forces.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -4897,7 +4803,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Block-diffusion (BD) language models have recently emerged as a promising paradigm for parallel language generation without a fixed token-by-token order. In this paper, we identify and characterize a structural failure mode in transferring pretrained autoregressive (AR) checkpoints to BD models. This failure arises when standard BD lets the first token attend to the rest of its block instead of only to itself: later tokens can still attend to the first token, but their attention no longer concentrates there. We propose a simple yet effective solution, ReAnchor, that makes one token in the first denoising block attend only to itself while leaving all other rows of the BD attention mask unchanged, thereby supplying a singleton-anchor slot. We show that ReAnchor restores much of the attention to the first token before adaptation, maintains the recovered pattern through continued training, and scores higher than standard BD on all six evaluated downstream benchmarks. More broadly, these results motivate structural-role compatibility in checkpoint transfer: the target attention mask should preserve or recreate the conditions that allow attention roles learned by the source model to continue functioning. Code is available at https://github.com/Fenghaibo-git/ReAnchor.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -4947,7 +4853,7 @@
     "codeStars": 11,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Fixed-camera streams often have static backgrounds. Dense live video super-resolution (VSR) networks still process every pixel of every frame. We present DeltaSR, a 1.8 M-parameter causal spiking recurrent x4 upscaler (180 x 320 to 720 x 1280) built for event-driven execution. Learned per-channel thresholds control when quantised charge neurons transmit activation changes. A run-time alertness setting tau controls when 4 x 4 tiles reuse their previous output. Varying tau at inference trades quality for compute with no retraining: on clean video calls, event compute scales from 49.5 G/frame at 34.23 dB (tau=1) down to 17.0 G/frame at 33.40 dB (tau=8). To handle real-world compressed streams, we introduce DeltaSR-C, which replaces optical flow with H.264 decoder motion vectors and injects residual-magnitude, block-validity, and I-frame priors through zero-initialised 1 x 1 adapters. On five fixed-camera benchmarks with H.264 at constant rate factor 23, DeltaSR-C improves luma peak signal-to-noise ratio over CDA-VSR while using 11-33% of its event compute (78.7 billion multiply-adds per frame): 31.89 vs. 31.62 dB on calls (18.5 G/frame), 37.29 vs. 36.70 dB on doorbells (17.3 G/frame), 38.34 vs. 37.77 dB on webcams (25.9 G/frame), 27.62 vs. 27.40 dB on 40 MEVA security clips (8.4 G/frame), and 36.56 vs. 36.15 dB on 50 VCD2 webcam clips (24.2 G/frame). On a single RTX 2080 Ti, spiking DeltaSR runs at 21.5-23.2 ms mean latency. Dense or frame-reusing baselines retain an advantage on some high-motion and very low-budget inputs.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -4991,7 +4897,7 @@
     "codeStars": 6,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We present EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings. Around an HNSW index it packages lexical (BM25) and structural ranking signals, a rule-based entity graph, an object and relation store, and device-to-device replication, in a 324 KB library. We evaluate the index on real sentence embeddings on four Android devices with processors from two vendors: a flagship (Snapdragon 8 Gen 3) and three mid-range chips. On all four, EdgeVDB is the fastest engine we tested at high recall. Over 57,638 vectors it reaches 0.994 recall@10 at a median of 0.48 ms per query on the flagship and 0.61 to 0.72 ms on the mid-range devices, which is 1.7 to 2.3 times faster than hnswlib and zvec at the same recall, 6 to 12 times faster than an exhaustive scan, and roughly two orders of magnitude faster than sqlite-vec. Two things make this possible. First, we document and quantify a pitfall in HNSW construction that mature libraries avoid but that is easy to introduce: when over-full neighbour lists are trimmed by distance alone, the long-range links kept by diversity-based selection are lost, and on tightly clustered data recall plateaus regardless of search effort. Second, we describe a low-memory incremental way to keep neighbour lists diverse, which costs one byte per node and brings build time back to that of distance-only trimming. We close with design lessons from building for mobile processors, including why quantised (int8) graph traversal does not yet pay off there.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5040,7 +4946,7 @@
     "codeStars": 8,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The harness distills a candidate Experience when a failing check passes after an edit and admits it to later sessions only after approval; a published Skill reaches other agents once two evaluators other than its publisher report qualifying results. On recurring coding and terminal tasks, Experiences raised success over no memory by 10.6 and 12.0 percentage points at two call budgets, both significant after Holm correction, and used 22 to 23% fewer model calls per solved task. Their success also exceeded that of a summary memory built from the same source runs in every suite and at both budgets. Gains were largest on targets that share the source procedure and smaller on adapted subsets of nine public benchmarks. A coding agent's verified repairs can thus become lessons that it and its team reuse under explicit control. Project page: https://al2wang.github.io/s-code/",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5095,7 +5001,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "LLM-driven GPU kernel optimization must explore interacting transformations under a finite budget. Individual edits provide intermediate feedback, but strictly improving search may miss joint benefits. Composite edits explore these interactions directly, yet failed proposals may discard useful partial implementations. We propose Speculative Kernel Search (SKS), which combines fine-grained optimization with composite exploration and executable backup preservation. From a single generation response, SKS constructs a primary implementation (Main) and at most one independently testable Backup from generator-designated core edits. Its budget-aware scoring combines immediate utility with the Backup's incremental continuation value, taking into account the chance that Main misses its target and the remaining budget. We derive a Backup's incremental value in the final slot and identify when the proposal score captures it. On 59 KernelBench tasks with at most 20 slots each, SKS achieves a $2.196\\times$ geometric mean speedup over PyTorch eager and reaches at least $1.05\\times$ on 37 tasks. SKS outperforms six baselines on both metrics. Of 133 tested backups, 11 improve the incumbent, and four tasks first reach the target through a backup. In decision replay, continuation-aware scoring changes proposal rankings.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5138,12 +5044,113 @@
   {
    "board": "papers",
    "category": "research",
+   "key": "arxiv:2612.07644",
+   "metrics": {
+    "codeStars": 1,
+    "prior": 0.3
+   },
+   "observedAt": "2026-12-07T18:43:51.661Z",
+   "paper": {
+    "abstract": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract, not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior seasons matches the supervised baseline, so case-specific skill comes from supervision, not from the zero-shot LLM. We release the briefings, reference baselines, test manifest, and code as a tropical cyclone testbed and a reusable protocol for scientific LLM agents.",
+    "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
+    "arxivId": "2612.07644",
+    "arxivPublishedAt": "2026-12-04T15:24:39Z",
+    "authors": [
+     "Xiaoning Yu",
+     "Lei Liu",
+     "Wuyang Zhang",
+     "Jiahui Huang",
+     "Bin Li"
+    ],
+    "categories": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "codeStars": 1,
+    "codeUrl": "https://github.com/USTC-AI4EEE/StormDesk",
+    "pdfUrl": "https://arxiv.org/pdf/2612.07644"
+   },
+   "publishedAt": "2026-12-07T01:00:00.000Z",
+   "refs": [
+    "gh:ustc-ai4eee/stormdesk"
+   ],
+   "relevance": {
+    "reasons": [
+     "category",
+     "cat:board"
+    ],
+    "score": 1
+   },
+   "sources": [
+    "arxiv"
+   ],
+   "summary": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical…",
+   "tags": [
+    "cs.AI",
+    "cs.LG"
+   ],
+   "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+   "url": "https://arxiv.org/abs/2612.07644"
+  },
+  {
+   "board": "papers",
+   "category": "research",
+   "key": "arxiv:2612.07648",
+   "metrics": {
+    "codeStars": 1,
+    "prior": 0.3
+   },
+   "observedAt": "2026-12-07T18:43:51.661Z",
+   "paper": {
+    "abstract": "Continual learning with large pre-trained models has converged on parameter-efficient fine-tuning of a nearly frozen model. In open-domain continual learning (ODCL), most methods train one light module per task, which removes forgetting, and route each test image to it, so the stability-plasticity dilemma rests on routing alone. We show that routing is so easy that a simple baseline, RouteDumb, made of zero-shot CLIP, one linear probe per task and a linear discriminant analysis router, outperforms every published method without ever facing the dilemma. We argue that the current benchmarks do not measure how methods face the dilemma. We explain this with two gaps measured against joint fine-tuning, the routing gap and the feature gap, both small because the current datasets are easy to discriminate and close to the pre-training data. We therefore keep the setting and replace its datasets with six collections that lie far from the pre-training data and whose tasks share their acquisition conditions, which makes them hard to tell apart. We evaluate the published ODCL and CIL methods on these collections: modules learned in isolation now forget through routing errors, and every method remains below joint fine-tuning, so that the dilemma returns. Our code is available at https://github.com/yasserben/RouteDumb.",
+    "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
+    "arxivId": "2612.07648",
+    "arxivPublishedAt": "2026-12-04T15:27:00Z",
+    "authors": [
+     "Yasser Benigmim",
+     "Imad Eddine Marouf",
+     "Stéphane Lathuilière",
+     "Karteek Alahari"
+    ],
+    "categories": [
+     "cs.CV",
+     "cs.LG"
+    ],
+    "codeStars": 1,
+    "codeUrl": "https://github.com/yasserben/RouteDumb",
+    "pdfUrl": "https://arxiv.org/pdf/2612.07648"
+   },
+   "publishedAt": "2026-12-07T01:00:00.000Z",
+   "refs": [
+    "gh:yasserben/routedumb"
+   ],
+   "relevance": {
+    "reasons": [
+     "category",
+     "cat:board"
+    ],
+    "score": 1
+   },
+   "sources": [
+    "arxiv"
+   ],
+   "summary": "Continual learning with large pre-trained models has converged on parameter-efficient fine-tuning of a nearly frozen model. In open-domain continual learning (ODCL), most methods train one light module per task, which removes forgetting, and route each test image to it, so the stability-plasticity dilemma rests on routing alone. We show that routing is so easy that a simple baseline, RouteDumb, made of zero-shot CLIP, one linear probe per task and a linear discriminant analysis router, outperforms every published method without ever facing the dilemma. We argue that the current benchmarks do…",
+   "tags": [
+    "cs.CV",
+    "cs.LG"
+   ],
+   "title": "Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks",
+   "url": "https://arxiv.org/abs/2612.07648"
+  },
+  {
+   "board": "papers",
+   "category": "research",
    "key": "arxiv:2612.07716",
    "metrics": {
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "LiDAR panoptic segmentation for driving scenes is challenged by the presence of instances of unknown classes. We introduce LExUS, a complete pipeline for Outlier Exposure (OE) that is designed to leverage auxiliary outliers provided as sparse point clouds drawn from real or CAD-generated synthetic data. The outliers are augmented preserving plausible point density and injected into the scene via an occupancy map to avoid collisions with scene objects. A scene-based intensity assignment ensures consistent reflectivity, preventing obvious learning shortcuts. The mixed samples are then used to fine-tune the model with a novel loss that combines distance-based weighting and hard-point mining to provide a stronger learning signal. Experiments on the STU benchmark demonstrate that LExUS surpasses all existing solutions, with massive improvements both on pixel-level metrics (-21.37 FPR@95, +48.95 AP) and on object-level ones (+21.96 RecallQ, +16.61 RQ, +16.83 UQ). Code is available at https://github.com/vandal-lab/LExUS.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5189,10 +5196,10 @@
    "category": "research",
    "key": "arxiv:2612.07804",
    "metrics": {
-    "codeStars": 267,
+    "codeStars": 270,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining 28 codebooks, instead of one autoregressive step per codebook. Second, text is represented by phonemes of the International Phonetic Alphabet rather than by subwords: every phoneme is decomposed into a root and its stress, length, tone and articulation attributes, so that 157 root phonemes are shared by all languages, and a language embedding is added to every phoneme. Trained on 103.3k hours of speech, against 0.6M to more than 10M hours for comparable systems, VoXtream3 is competitive with much larger models on English, Chinese, multilingual and cross-lingual zero-shot benchmarks, and its character error rate is below 10% in 71 of the 72 FLEURS languages it was evaluated on. It generates speech 11 times faster than real time with a first-packet latency of 20 ms on a consumer GPU, runs in real time on a single CPU core, and keeps both intelligibility and the voice of the prompt over several minutes of speech. The code https://github.com/herimor/voxtream and the model https://huggingface.co/herimor/voxtream3 are available.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5209,7 +5216,7 @@
      "cs.LG",
      "cs.SD"
     ],
-    "codeStars": 267,
+    "codeStars": 270,
     "codeUrl": "https://github.com/herimor/voxtream",
     "pdfUrl": "https://arxiv.org/pdf/2612.07804"
    },
@@ -5245,7 +5252,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are primarily designed for optical character recognition and provide limited demographic information, restricting their utility for studying writer-specific attributes. To address this gap, we introduce the Multi-Featured Handwritten Dataset (MFHD), a large-scale handwriting resource designed to support both character recognition and demographic attribute inference. Its core subset, MFHD-D, contains 200,000 handwritten digit samples collected from 20,000 individuals and is balanced across gender and education levels, enabling the novel task of inferring writer demographics from individual handwritten digits. We further introduce MFHD-TR, the first large-scale publicly available Turkish handwriting dataset, comprising 1,160,000 samples of lowercase and uppercase Turkish characters. Extensive experiments with state-of-the-art convolutional neural networks and Vision Transformer architectures demonstrate the effectiveness of MFHD for handwriting recognition, with MFHD-D achieving up to 98.97% recognition accuracy. Beyond recognition performance, our findings demonstrate that even isolated handwritten digits contain discriminative demographic cues, establishing MFHD as a benchmark for investigating handwriting-based demographic attribute inference. By jointly supporting character recognition and demographic analysis at scale, MFHD provides a foundation for future research in biometrics, forensics, education, and social computing. The MFHD dataset is publicly available at https://github.com/mtutar/MFHD.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5293,7 +5300,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear. We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from $K$ VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or majority consensus. Across four 4-7B VLMs on EmbSpatial-Bench and SpatialMQA, the best configuration achieves the highest accuracy in seven of eight model-benchmark pairs, with a 13.1-point gain for the weakest zero-shot model, although improvements elsewhere remain within statistical uncertainty and require calibration. Beyond accuracy, SCoRE improves answer stability, recovers otherwise unusable responses, and reduces answer-letter bias. Ablations show that a single demonstration, a small sampling budget, label-free consensus, and even the simplest synthetic source can suffice, suggesting that demonstration structure matters more than content. We will open source the code and datasets at: https://github.com/lavi-unibg/synthetic-in-context-learning.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5340,7 +5347,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and regeneration paired with an absolute feasibility certificate, tested via four falsifiable contracts. Combining unary statistics with target-space relational disagreement, QCSI scores every nonempty subset, regenerates from the certified beneficial subset minimizing the upper loss bound under simultaneous Bonferroni feasibility bounds, falls back to certified keep-all when no drop is beneficial, or abstains when no subset qualifies. On BraTS MRI (480 patients), label-informed deletion confirms $+0.0350$ SSIM headroom, while relational and unary evidence complement each other across spatial versus intensity corruptions. On CodeBrain (420 patients), bias-field deletion lowers SSIM whereas noise deletion raises SSIM while harming high-frequency and lesion-boundary fidelity, decoupling utility from corruption labels. On 90 locked patients, QCSI cuts action regret by 73\\% over keep-all and 51\\% over matched soft attenuation, and abstains under negative transfer on cloudy SEN12MS-CR SAR--optical data. Code: https://github.com/exsinger-hub/QCSI",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5393,7 +5400,7 @@
     "codeStars": 2,
     "prior": 0.3
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "paper": {
     "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
     "arxivAnnouncedAt": "2026-12-07T01:00:00.000Z",
@@ -5443,20 +5450,20 @@
    "category": "discussion",
    "key": "hn:50783316",
    "metrics": {
-    "comments": 478,
+    "comments": 481,
     "frontPage": 0,
-    "points": 608
+    "points": 613
    },
    "news": {
     "author": "potluri",
-    "comments": 478,
+    "comments": 481,
     "createdAt": "2026-12-06T12:32:50.000Z",
     "domain": "potluria.com",
     "hnId": 50783316,
     "hnUrl": "https://news.ycombinator.com/item?id=50783316",
-    "points": 608
+    "points": 613
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T12:32:50.000Z",
    "refs": [
     "url:potluria.com/blog/local-models-are-good-enough-now"
@@ -5482,20 +5489,20 @@
    "category": "discussion",
    "key": "hn:50783703",
    "metrics": {
-    "comments": 331,
+    "comments": 344,
     "frontPage": 0,
-    "points": 1034
+    "points": 1059
    },
    "news": {
     "author": "supermatt",
-    "comments": 331,
+    "comments": 344,
     "createdAt": "2026-12-06T13:36:11.000Z",
     "domain": "gist.github.com",
     "hnId": 50783703,
     "hnUrl": "https://news.ycombinator.com/item?id=50783703",
-    "points": 1034
+    "points": 1059
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T13:36:11.000Z",
    "refs": [
     "url:gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
@@ -5522,7 +5529,7 @@
    "metrics": {
     "comments": 198,
     "frontPage": 0,
-    "points": 354
+    "points": 358
    },
    "news": {
     "author": "Noaidi",
@@ -5531,9 +5538,9 @@
     "domain": "twitter.com",
     "hnId": 50784182,
     "hnUrl": "https://news.ycombinator.com/item?id=50784182",
-    "points": 354
+    "points": 358
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T14:46:23.000Z",
    "refs": [
     "x:2128911006709457268"
@@ -5558,20 +5565,20 @@
    "category": "research",
    "key": "hn:50784883",
    "metrics": {
-    "comments": 334,
+    "comments": 337,
     "frontPage": 0,
-    "points": 956
+    "points": 962
    },
    "news": {
     "author": "iamjs",
-    "comments": 334,
+    "comments": 337,
     "createdAt": "2026-12-06T16:04:41.000Z",
     "domain": "hy.tencent.ai",
     "hnId": 50784883,
     "hnUrl": "https://news.ycombinator.com/item?id=50784883",
-    "points": 956
+    "points": 962
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T16:04:41.000Z",
    "refs": [
     "url:hy.tencent.ai/research/hymath?langVersion=en"
@@ -5611,7 +5618,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50785466",
     "points": 99
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T17:08:35.000Z",
    "refs": [
     "url:blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
@@ -5636,20 +5643,20 @@
    "category": "tool",
    "key": "hn:50785564",
    "metrics": {
-    "comments": 18,
+    "comments": 20,
     "frontPage": 0,
-    "points": 31
+    "points": 32
    },
    "news": {
     "author": "6bR35",
-    "comments": 18,
+    "comments": 20,
     "createdAt": "2026-12-06T17:20:26.000Z",
     "domain": "opsh.dev",
     "hnId": 50785564,
     "hnUrl": "https://news.ycombinator.com/item?id=50785564",
-    "points": 31
+    "points": 32
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T17:20:26.000Z",
    "refs": [
     "url:opsh.dev"
@@ -5690,7 +5697,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50786345",
     "points": 12
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T18:42:05.000Z",
    "refs": [
     "url:huggingface.co/spaces/hf-audio/open_tts_leaderboard"
@@ -5719,7 +5726,7 @@
    "metrics": {
     "comments": 3,
     "frontPage": 0,
-    "points": 12
+    "points": 13
    },
    "news": {
     "author": "random3",
@@ -5728,9 +5735,9 @@
     "domain": "tomshardware.com",
     "hnId": 50787017,
     "hnUrl": "https://news.ycombinator.com/item?id=50787017",
-    "points": 12
+    "points": 13
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T19:49:14.000Z",
    "refs": [
     "url:tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
@@ -5758,7 +5765,7 @@
    "metrics": {
     "comments": 21,
     "frontPage": 0,
-    "points": 113
+    "points": 115
    },
    "news": {
     "author": "konnora",
@@ -5767,9 +5774,9 @@
     "domain": "vectoral.com",
     "hnId": 50787125,
     "hnUrl": "https://news.ycombinator.com/item?id=50787125",
-    "points": 113
+    "points": 115
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T20:02:17.000Z",
    "refs": [
     "url:vectoral.com/blog/llm-honeypot-network"
@@ -5794,20 +5801,20 @@
    "category": "discussion",
    "key": "hn:50788769",
    "metrics": {
-    "comments": 156,
+    "comments": 159,
     "frontPage": 0,
-    "points": 524
+    "points": 553
    },
    "news": {
     "author": "bennydog224",
-    "comments": 156,
+    "comments": 159,
     "createdAt": "2026-12-06T22:53:09.000Z",
     "domain": "twitter.com",
     "hnId": 50788769,
     "hnUrl": "https://news.ycombinator.com/item?id=50788769",
-    "points": 524
+    "points": 553
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T22:53:09.000Z",
    "refs": [
     "x:2129709935953076495"
@@ -5834,20 +5841,20 @@
    "category": "discussion",
    "key": "hn:50790538",
    "metrics": {
-    "comments": 110,
+    "comments": 116,
     "frontPage": 0,
-    "points": 137
+    "points": 142
    },
    "news": {
     "author": "reasonableklout",
-    "comments": 110,
+    "comments": 116,
     "createdAt": "2026-12-07T03:10:45.000Z",
     "domain": "cnas.org",
     "hnId": 50790538,
     "hnUrl": "https://news.ycombinator.com/item?id=50790538",
-    "points": 137
+    "points": 142
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-07T03:10:45.000Z",
    "refs": [
     "url:cnas.org/publications/reports/sovereign-agents"
@@ -5874,12 +5881,12 @@
    "key": "x:2129709935953076495",
    "metrics": {
     "authority": 0,
-    "likes": 119,
+    "likes": 135,
     "quotes": 0,
-    "replies": 5,
+    "replies": 7,
     "reposts": 0
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-06T22:49:51.000Z",
    "refs": [
     "x:2129709935953076495",
@@ -5897,10 +5904,10 @@
    "social": {
     "author": "game00dev",
     "authorKind": "community",
-    "comments": 5,
+    "comments": 7,
     "createdAt": "2026-12-06T22:49:51.000Z",
     "handle": "game00dev",
-    "likes": 119,
+    "likes": 135,
     "linkUrl": "https://x.com/game00dev/status/2129709935953076495",
     "permalink": "https://x.com/game00dev/status/2129709935953076495",
     "platform": "x",
@@ -5934,7 +5941,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-07T15:43:33.399Z",
+   "observedAt": "2026-12-07T18:43:51.661Z",
    "publishedAt": "2026-12-07T07:43:09.000Z",
    "refs": [],
    "relevance": {
@@ -5954,7 +5961,7 @@
   }
  ],
  "date": "2026-12-06",
- "fetchedAt": "2026-12-07T15:43:33.399Z",
+ "fetchedAt": "2026-12-07T18:43:51.661Z",
  "runs": [
   "2026-12-06T08:43:02.838Z",
   "2026-12-06T09:43:57.391Z",
@@ -5969,64 +5976,72 @@
   "2026-12-07T08:42:55.967Z",
   "2026-12-07T09:43:49.924Z",
   "2026-12-07T12:44:45.180Z",
-  "2026-12-07T15:43:33.399Z"
+  "2026-12-07T15:43:33.399Z",
+  "2026-12-07T18:43:51.661Z"
  ],
  "schema": 2,
  "sources": [
   {
    "board": "papers",
    "count": 200,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "arxiv",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "repos",
    "count": 308,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "github-search",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "repos",
    "count": 97,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "github-trending",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "news",
-   "count": 194,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "count": 193,
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "hacker-news",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "papers",
-   "count": 126,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "count": 127,
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "hf-papers",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "papers",
    "count": 37,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "journals",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 9,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-anthropic",
    "message": "anthropic-research: payload: no entries | anthropic-engineering: payload: no entries | claude-blog: html: no entries | claude-apps: html: no entries",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-deepseek",
    "message": "deepseek-news: sitemap: no entries",
    "state": "degraded"
@@ -6034,14 +6049,15 @@
   {
    "board": "labs",
    "count": 16,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-google",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-kimi",
    "message": "kimi-platform: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -6049,44 +6065,49 @@
   {
    "board": "labs",
    "count": 2,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-meta",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 1,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 5,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 28,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-openai",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 1,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-qwen",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-xai",
    "message": "read through r.jina.ai (site blocks bots)",
    "mode": "jina",
@@ -6095,7 +6116,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "labs-zhipu",
    "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -6103,7 +6124,7 @@
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
@@ -6112,7 +6133,7 @@
    "board": "social",
    "costUsd": 0,
    "count": 0,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "x",
    "message": "~$0.00 of $20 this month; 5 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
    "mode": "syndication",
@@ -6121,9 +6142,10 @@
   {
    "board": "social",
    "count": 4,
-   "fetchedAt": "2026-12-07T15:43:33.399Z",
+   "fetchedAt": "2026-12-07T18:43:51.661Z",
    "id": "x-linked",
    "mode": "syndication",
+   "settledAt": "2026-12-07T18:43:51.661Z",
    "state": "ok"
   }
  ],
