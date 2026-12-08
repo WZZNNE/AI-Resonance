@@ -2486,34 +2486,19 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.012,
-   "ctx": 131072,
-   "id": "inclusionAI/Ling-3.0-flash",
-   "in": 0.06,
-   "k": "ling-3-0-flash",
+   "cr": 0.06,
+   "ctx": 262144,
+   "id": "inclusionAI/Ling-3.2-flash",
+   "in": 0.3,
+   "k": "ling-3-2-flash",
    "maxOut": 32768,
-   "name": "Ling 3.0 Flash",
-   "out": 0.18,
+   "name": "Ling 3.2 Flash",
+   "out": 0.9,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-07-23"
-  },
-  {
-   "cr": 0.012,
-   "ctx": 131072,
-   "id": "inclusionAI/Ling-3.0-flash-VL",
-   "in": 0.06,
-   "k": "ling-3-0-flash-vl",
-   "maxOut": 32768,
-   "name": "Ling 3.0 Flash VL",
-   "out": 0.18,
-   "p": "deepinfra",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-09-10"
+   "upd": "2026-11-05"
   },
   {
    "cr": 0.024,
@@ -8865,21 +8850,6 @@
    "upd": "2026-07-23"
   },
   {
-   "cr": 0.012,
-   "ctx": 131072,
-   "id": "inclusionai/ling-3.0-flash-vl",
-   "in": 0.06,
-   "k": "ling-3-0-flash-vl",
-   "maxOut": 32768,
-   "name": "Ling 3.0 Flash VL",
-   "out": 0.18,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-09-10"
-  },
-  {
    "cr": 0.06,
    "ctx": 1048576,
    "id": "inclusionai/ling-3.1-flash",
@@ -9123,6 +9093,7 @@
   {
    "cr": 0.004,
    "ctx": 1048576,
+   "cw": 0.125,
    "efforts": [
     "minimal",
     "low",
@@ -9800,7 +9771,7 @@
   },
   {
    "cr": 0.03,
-   "ctx": 262144,
+   "ctx": 1048576,
    "id": "nvidia/nemotron-3.5-lightning",
    "in": 0.06,
    "k": "nemotron-3-5-lightning",
@@ -11361,14 +11332,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.105,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.117,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.878,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12202,7 +12173,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-24"
+   "upd": "2026-12-03"
   },
   {
    "cr": 0.018,
@@ -16311,7 +16282,7 @@
   },
   {
    "cr": 0.00299,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16321,7 +16292,7 @@
    "id": "deepseek-v4-1-flash-260910",
    "in": 0.14972,
    "k": "deepseek-v4-1-flash-260910",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash",
    "out": 0.59886,
    "p": "volcengine",
@@ -16331,7 +16302,7 @@
   },
   {
    "cr": 0.00299,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16341,7 +16312,7 @@
    "id": "deepseek-v4-1-flash-261017",
    "in": 0.14972,
    "k": "deepseek-v4-1-flash-261017",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash 1017",
    "out": 0.59886,
    "p": "volcengine",
@@ -16351,7 +16322,7 @@
   },
   {
    "cr": 0.0024,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16361,7 +16332,7 @@
    "id": "deepseek-v4-1-flash-economy-261017",
    "in": 0.11977,
    "k": "deepseek-v4-1-flash-economy-261017",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash 1017 Economy",
    "out": 0.47909,
    "p": "volcengine",
@@ -16451,7 +16422,7 @@
   },
   {
    "cr": 0.02395,
-   "ctx": 1024000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16461,7 +16432,7 @@
    "id": "doubao-seed-2-1-lite-260915",
    "in": 0.11977,
    "k": "doubao-seed-2-1-lite-260915",
-   "maxOut": 256000,
+   "maxOut": 262144,
    "name": "Seed 2.1 Lite",
    "out": 0.40423,
    "p": "volcengine",
@@ -16471,7 +16442,7 @@
   },
   {
    "cr": 0.17812,
-   "ctx": 256000,
+   "ctx": 262144,
    "efforts": [
     "none",
     "low",
@@ -16481,7 +16452,7 @@
    "id": "doubao-seed-2-1-pro-260628",
    "in": 0.8906,
    "k": "doubao-seed-2-1-pro-260628",
-   "maxOut": 256000,
+   "maxOut": 262144,
    "name": "Seed 2.1 Pro",
    "out": 4.45301,
    "p": "volcengine",
@@ -16491,7 +16462,7 @@
   },
   {
    "cr": 0.17966,
-   "ctx": 1024000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16501,7 +16472,7 @@
    "id": "doubao-seed-2-1-pro-260915",
    "in": 0.8983,
    "k": "doubao-seed-2-1-pro-260915",
-   "maxOut": 256000,
+   "maxOut": 262144,
    "name": "Seed 2.1 Pro",
    "out": 4.49149,
    "p": "volcengine",
@@ -16531,7 +16502,7 @@
   },
   {
    "cr": 0.02375,
-   "ctx": 128000,
+   "ctx": 131072,
    "efforts": [
     "none",
     "low",
@@ -16541,7 +16512,7 @@
    "id": "doubao-seed-character-260628",
    "in": 0.11875,
    "k": "doubao-seed-character-260628",
-   "maxOut": 32000,
+   "maxOut": 32768,
    "name": "Seed Character",
    "out": 0.29687,
    "p": "volcengine",
@@ -16551,7 +16522,7 @@
   },
   {
    "cr": 0.17812,
-   "ctx": 1024000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16561,7 +16532,7 @@
    "id": "doubao-seed-evolving",
    "in": 0.8906,
    "k": "doubao-seed-evolving",
-   "maxOut": 256000,
+   "maxOut": 262144,
    "name": "Seed Evolving",
    "out": 4.45301,
    "p": "volcengine",
@@ -17822,5 +17793,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-08T03:44:00.796Z"
+ "updatedAt": "2026-12-08T06:47:28.338Z"
 }
