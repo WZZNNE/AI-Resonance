@@ -2181,7 +2181,7 @@
    "id": "ByteDance/Seed-2.0-pro",
    "in": 0.5,
    "k": "seed-2-0-pro",
-   "maxOut": 128000,
+   "maxOut": 131072,
    "name": "Seed 2.0 Pro",
    "out": 3,
    "p": "deepinfra",
@@ -6833,7 +6833,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.3,
+   "cr": 0.13,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6842,7 +6842,7 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.3,
+   "in": 0.1259,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
@@ -7322,9 +7322,15 @@
    "upd": "2026-12-01"
   },
   {
-   "alwaysOn": true,
-   "cr": 0.027005,
+   "cr": 0.025628,
    "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
    "id": "amazon/ergo-1.0:tee",
    "in": 0.765,
    "k": "ergo-1-0",
@@ -7768,7 +7774,7 @@
    "id": "bytedance-seed/seed-2-1-turbo",
    "in": 0.5,
    "k": "seed-2-1-turbo",
-   "maxOut": 256000,
+   "maxOut": 262144,
    "name": "Seed 2.1 Turbo",
    "out": 2.5,
    "p": "openrouter",
@@ -8070,7 +8076,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.2,
+   "cr": 0.21,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8078,18 +8084,18 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.89,
+   "in": 0.73698,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5069,
+   "out": 1.5087,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.3,
+   "cr": 0.13,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8098,7 +8104,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.3,
+   "in": 0.1259,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
@@ -8118,7 +8124,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.0503,
+   "in": 0.05,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
@@ -8635,6 +8641,24 @@
   {
    "ctx": 131072,
    "efforts": [
+    "none",
+    "minimal",
+    "high"
+   ],
+   "id": "google/gemini-nano-banana-3",
+   "in": 1.5,
+   "k": "gemini-nano-banana-3",
+   "maxOut": 65536,
+   "name": "Nano Banana 3",
+   "out": 7.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-08"
+  },
+  {
+   "ctx": 131072,
+   "efforts": [
     "low",
     "high"
    ],
@@ -8706,27 +8730,28 @@
    "upd": "2025-03-12"
   },
   {
+   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.05,
+   "in": 0.04,
    "k": "gemma-3-4b-it",
-   "maxOut": 16384,
+   "maxOut": 131072,
    "name": "Gemma 3 4B IT",
-   "out": 0.1,
+   "out": 0.05,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.0125,
+   "cr": 0.045,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.04455,
+   "in": 0.09,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.16335,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8748,14 +8773,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.0045,
+   "cr": 0.00433,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it:tee",
-   "in": 0.045,
+   "in": 0.0433,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 65536,
    "name": "Gemma 4 26B A4B  (TEE)",
-   "out": 0.165,
+   "out": 0.159,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9141,6 +9166,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-09"
+  },
+  {
+   "ctx": 1048576,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "meta/muse-ember-1.1:free",
+   "in": 0,
+   "k": "muse-ember-1-1",
+   "maxOut": 524288,
+   "name": "Muse Ember 1.1 (free)",
+   "out": 0,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-08"
   },
   {
    "cr": 0.04,
@@ -11273,6 +11319,21 @@
    "upd": "2026-02-23"
   },
   {
+   "cr": 0.018,
+   "ctx": 262144,
+   "id": "qwen/qwen3.5-27b:tee",
+   "in": 0.18,
+   "k": "qwen3-5-27b",
+   "maxOut": 65536,
+   "name": "Qwen3.5-27B (TEE)",
+   "out": 1.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-02-23"
+  },
+  {
    "cr": 0.05,
    "ctx": 262144,
    "id": "qwen/qwen3.5-35b-a3b",
@@ -11346,10 +11407,10 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.025,
+   "cr": 0.0249,
    "ctx": 262144,
    "id": "qwen/qwen3.6-27b",
-   "in": 0.25,
+   "in": 0.249,
    "k": "qwen3-6-27b",
    "maxOut": 65536,
    "name": "Qwen3.6 27B",
@@ -11361,14 +11422,29 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.0249,
+   "ctx": 262144,
+   "id": "qwen/qwen3.6-27b:tee",
+   "in": 0.249,
+   "k": "qwen3-6-27b",
+   "maxOut": 65536,
+   "name": "Qwen3.6 27B (TEE)",
+   "out": 2.43,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-04-22"
+  },
+  {
+   "cr": 0.104,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.115,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.864,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11488,6 +11564,26 @@
    "maxOut": 131072,
    "name": "Qwen3.8 27B",
    "out": 1.96,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-14"
+  },
+  {
+   "cr": 0.0034,
+   "ctx": 262144,
+   "efforts": [
+    "none",
+    "low",
+    "medium",
+    "xhigh"
+   ],
+   "id": "qwen/qwen3.8-27b:tee",
+   "in": 0.034,
+   "k": "qwen3-8-27b",
+   "maxOut": 65536,
+   "name": "Qwen3.8 27B (TEE)",
+   "out": 1.25,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12062,7 +12158,7 @@
    "upd": "2026-07-15"
   },
   {
-   "cr": 0.01176,
+   "cr": 0.012,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -12073,18 +12169,18 @@
     "max"
    ],
    "id": "thinkingmachines/inkling-2-mini",
-   "in": 0.02475,
+   "in": 0.06,
    "k": "inkling-2-mini",
    "maxOut": 65536,
    "name": "Inkling 2 Mini",
-   "out": 0.099,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-20"
   },
   {
-   "cr": 0.0025,
+   "cr": 0.00241,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -12095,11 +12191,11 @@
     "max"
    ],
    "id": "thinkingmachines/inkling-2-mini:tee",
-   "in": 0.025,
+   "in": 0.0241,
    "k": "inkling-2-mini",
    "maxOut": 65536,
    "name": "Inkling 2 Mini (TEE)",
-   "out": 0.1,
+   "out": 0.0965,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12524,14 +12620,14 @@
    "upd": "2026-03-16"
   },
   {
-   "cr": 0.26,
+   "cr": 0.14196,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 1.4,
+   "in": 0.7644,
    "k": "glm-5-1",
    "maxOut": 131072,
    "name": "GLM-5.1",
-   "out": 4.4,
+   "out": 2.4024,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12539,14 +12635,14 @@
    "upd": "2026-04-07"
   },
   {
-   "cr": 0.085,
+   "cr": 0.0765,
    "ctx": 202752,
    "id": "z-ai/glm-5.1:tee",
-   "in": 0.85,
+   "in": 0.765,
    "k": "glm-5-1",
    "maxOut": 65535,
    "name": "GLM 5.1 (TEE)",
-   "out": 2.75,
+   "out": 2.475,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12592,7 +12688,7 @@
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.03,
+   "cr": 0.02,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -12600,11 +12696,11 @@
     "max"
    ],
    "id": "z-ai/glm-5.3-flash",
-   "in": 0.0399,
+   "in": 0.105,
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
-   "out": 0.0784,
+   "out": 0.34,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16334,7 +16430,7 @@
   },
   {
    "cr": 0.01484,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16344,7 +16440,7 @@
    "id": "deepseek-v4-flash-ga-260731",
    "in": 0.4453,
    "k": "deepseek-v4-flash-ga-260731",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4 Flash 0731",
    "out": 1.3359,
    "p": "volcengine",
@@ -16354,7 +16450,7 @@
   },
   {
    "cr": 0.04453,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "low",
@@ -16364,7 +16460,7 @@
    "id": "deepseek-v4-pro-ga-260813",
    "in": 1.3359,
    "k": "deepseek-v4-pro-ga-260813",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
    "out": 4.00771,
    "p": "volcengine",
@@ -16374,7 +16470,7 @@
   },
   {
    "cr": 0.01781,
-   "ctx": 256000,
+   "ctx": 262144,
    "efforts": [
     "none",
     "low",
@@ -16394,7 +16490,7 @@
   },
   {
    "cr": 0.00594,
-   "ctx": 256000,
+   "ctx": 262144,
    "efforts": [
     "none",
     "low",
@@ -16474,7 +16570,7 @@
   },
   {
    "cr": 0.08906,
-   "ctx": 256000,
+   "ctx": 262144,
    "efforts": [
     "none",
     "low",
@@ -16484,7 +16580,7 @@
    "id": "doubao-seed-2-1-turbo-260628",
    "in": 0.4453,
    "k": "doubao-seed-2-1-turbo-260628",
-   "maxOut": 256000,
+   "maxOut": 262144,
    "name": "Seed 2.1 Turbo",
    "out": 2.22651,
    "p": "volcengine",
@@ -16547,7 +16643,7 @@
   },
   {
    "cr": 0.29687,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "none",
     "high",
@@ -16566,7 +16662,7 @@
   },
   {
    "cr": 0.03414,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "low",
     "high",
@@ -16585,7 +16681,7 @@
   },
   {
    "cr": 0.29952,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "low",
     "high",
@@ -17785,5 +17881,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-08T15:43:58.703Z"
+ "updatedAt": "2026-12-08T18:43:42.208Z"
 }
