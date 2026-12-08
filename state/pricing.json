@@ -100,7 +100,7 @@
    "upd": "2026-07-16"
   },
   {
-   "cr": 0.2,
+   "cr": 0.184,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -109,11 +109,11 @@
     "max"
    ],
    "id": "kimi-k3.1-pro",
-   "in": 2,
+   "in": 1.837,
    "k": "kimi-k3-1-pro",
    "maxOut": 1048576,
    "name": "Kimi K3.1 Pro",
-   "out": 10,
+   "out": 9.611,
    "p": "alibaba",
    "reasoning": true,
    "src": "models.dev",
@@ -464,15 +464,15 @@
   },
   {
    "budget": {},
-   "cr": 0.08,
+   "cr": 0.056,
    "ctx": 1000000,
-   "cw": 0.5,
+   "cw": 0.344,
    "id": "qwen3.7-plus",
-   "in": 0.4,
+   "in": 0.276,
    "k": "qwen3-7-plus",
    "maxOut": 131072,
    "name": "Qwen3.7 Plus",
-   "out": 1.6,
+   "out": 1.101,
    "p": "alibaba",
    "reasoning": true,
    "src": "models.dev",
@@ -483,20 +483,20 @@
    "budget": {
     "max": 262144
    },
-   "cr": 0.016,
+   "cr": 0.014,
    "ctx": 1000000,
-   "cw": 0.2,
+   "cw": 0.177,
    "efforts": [
     "low",
     "medium",
     "xhigh"
    ],
    "id": "qwen3.8-flash",
-   "in": 0.15,
+   "in": 0.113,
    "k": "qwen3-8-flash",
    "maxOut": 131072,
    "name": "Qwen3.8 Flash",
-   "out": 0.47,
+   "out": 0.382,
    "p": "alibaba",
    "reasoning": true,
    "src": "models.dev",
@@ -7322,6 +7322,21 @@
    "upd": "2026-12-01"
   },
   {
+   "alwaysOn": true,
+   "cr": 0.027005,
+   "ctx": 1048576,
+   "id": "amazon/ergo-1.0:tee",
+   "in": 0.765,
+   "k": "ergo-1-0",
+   "maxOut": 131072,
+   "name": "Amazon Ergo (TEE)",
+   "out": 2.385,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-01"
+  },
+  {
    "ctx": 1000000,
    "id": "amazon/nova-2-lite-v1",
    "in": 0.33,
@@ -8015,7 +8030,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.015,
+   "cr": 0.035,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8024,11 +8039,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-flash-0731",
-   "in": 0.06,
+   "in": 0.0458,
    "k": "deepseek-v4-flash-0731",
    "maxOut": 384000,
    "name": "DeepSeek V4 Flash 0731",
-   "out": 0.18,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8691,14 +8706,13 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.04,
+   "in": 0.05,
    "k": "gemma-3-4b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 4B IT",
-   "out": 0.05,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -8770,6 +8784,21 @@
    "maxOut": 32768,
    "name": "Gemma 4 31B (free)",
    "out": 0,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-04-02"
+  },
+  {
+   "cr": 0.0096,
+   "ctx": 131072,
+   "id": "google/gemma-4-31b-it:tee",
+   "in": 0.096,
+   "k": "gemma-4-31b-it",
+   "maxOut": 65536,
+   "name": "Gemma 4 31B (TEE)",
+   "out": 0.296,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11332,14 +11361,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.878,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11410,15 +11439,15 @@
    "upd": "2026-05-21"
   },
   {
-   "cr": 0.064,
+   "cr": 0.0448,
    "ctx": 1000000,
-   "cw": 0.4,
+   "cw": 0.2752,
    "id": "qwen/qwen3.7-plus",
-   "in": 0.32,
+   "in": 0.2208,
    "k": "qwen3-7-plus",
    "maxOut": 131072,
    "name": "Qwen3.7 Plus",
-   "out": 1.28,
+   "out": 0.8808,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11466,14 +11495,15 @@
   },
   {
    "budget": {},
-   "cr": 0.016,
+   "cr": 0.014,
    "ctx": 1000000,
+   "cw": 0.177,
    "id": "qwen/qwen3.8-flash",
-   "in": 0.15,
+   "in": 0.113,
    "k": "qwen3-8-flash",
    "maxOut": 131072,
    "name": "Qwen3.8 Flash",
-   "out": 0.47,
+   "out": 0.382,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11967,25 +11997,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-11-16"
-  },
-  {
-   "cr": 0.042,
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "low",
-    "high"
-   ],
-   "id": "tencent/hy4-preview",
-   "in": 0.834,
-   "k": "hy4-preview",
-   "maxOut": 262144,
-   "name": "Hy4 preview",
-   "out": 2.501,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-08-28"
   },
   {
    "cr": 0.15,
@@ -12556,25 +12567,6 @@
    "maxOut": 131072,
    "name": "GLM-5.2",
    "out": 5.8,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-06-13"
-  },
-  {
-   "cr": 0.055,
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "high",
-    "xhigh"
-   ],
-   "id": "z-ai/glm-5.2:tee",
-   "in": 0.55,
-   "k": "glm-5-2",
-   "maxOut": 65535,
-   "name": "GLM 5.2 (TEE)",
-   "out": 1.75,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17793,5 +17785,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-08T09:44:01.078Z"
+ "updatedAt": "2026-12-08T12:44:35.503Z"
 }
