@@ -6842,7 +6842,7 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.3,
+   "in": 0.2956,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
@@ -8104,7 +8104,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.3,
+   "in": 0.2956,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
@@ -8730,28 +8730,27 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.04,
+   "in": 0.05,
    "k": "gemma-3-4b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 4B IT",
-   "out": 0.05,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.03825,
+   "cr": 0.045,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.0765,
+   "in": 0.09,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.2295,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8773,7 +8772,7 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.00433,
+   "cr": 0.011691,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it:tee",
    "in": 0.0433,
@@ -8816,7 +8815,7 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.0096,
+   "cr": 0.05664,
    "ctx": 131072,
    "id": "google/gemma-4-31b-it:tee",
    "in": 0.096,
@@ -9807,7 +9806,7 @@
   },
   {
    "budget": {},
-   "cr": 0.1,
+   "cr": 0.12,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -9815,11 +9814,11 @@
     "high"
    ],
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
-   "in": 0.5,
+   "in": 0.6,
    "k": "nemotron-3-ultra-550b-a55b",
-   "maxOut": 16384,
+   "maxOut": 128000,
    "name": "Nemotron 3 Ultra 550B A55B",
-   "out": 2.2,
+   "out": 2.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11125,14 +11124,13 @@
    "upd": "2025-04-28"
   },
   {
-   "cr": 0.05,
    "ctx": 262144,
    "id": "qwen/qwen3-235b-a22b-2507",
-   "in": 0.14,
+   "in": 0.09,
    "k": "qwen3-235b-a22b-2507",
    "maxOut": 16384,
    "name": "Qwen3 235B A22B Instruct 2507",
-   "out": 0.8,
+   "out": 0.55,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -11407,7 +11405,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.0249,
+   "cr": 0.09462,
    "ctx": 262144,
    "id": "qwen/qwen3.6-27b",
    "in": 0.249,
@@ -11422,7 +11420,7 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.0249,
+   "cr": 0.09462,
    "ctx": 262144,
    "id": "qwen/qwen3.6-27b:tee",
    "in": 0.249,
@@ -11570,7 +11568,7 @@
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.0034,
+   "cr": 0.01632,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -11665,7 +11663,7 @@
    "upd": "2026-09-17"
   },
   {
-   "cr": 0.003,
+   "cr": 0.0012,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -11674,11 +11672,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b",
-   "in": 0.06,
+   "in": 0.024,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B-A3B",
-   "out": 0.36,
+   "out": 0.144,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12180,7 +12178,7 @@
    "upd": "2026-11-20"
   },
   {
-   "cr": 0.00241,
+   "cr": 0.006989,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -12635,14 +12633,14 @@
    "upd": "2026-04-07"
   },
   {
-   "cr": 0.085,
+   "cr": 0.141,
    "ctx": 202752,
    "id": "z-ai/glm-5.1:tee",
-   "in": 0.85,
+   "in": 0.94,
    "k": "glm-5-1",
    "maxOut": 65535,
    "name": "GLM 5.1 (TEE)",
-   "out": 2.75,
+   "out": 2.95,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12688,7 +12686,7 @@
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.02,
+   "cr": 0.041,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -12696,11 +12694,11 @@
     "max"
    ],
    "id": "z-ai/glm-5.3-flash",
-   "in": 0.105,
+   "in": 0.042,
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
-   "out": 0.34,
+   "out": 0.184,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17882,5 +17880,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-09T03:47:31.202Z"
+ "updatedAt": "2026-12-09T06:54:50.886Z"
 }
