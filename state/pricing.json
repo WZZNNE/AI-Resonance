@@ -785,6 +785,25 @@
    "upd": "2026-08-14"
   },
   {
+   "cr": 0.29918,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "glm-5.4",
+   "in": 1.19672,
+   "k": "glm-5-4",
+   "maxOut": 131072,
+   "name": "GLM-5.4",
+   "out": 4.188521,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-23"
+  },
+  {
    "budget": {
     "max": 81920
    },
@@ -3136,36 +3155,36 @@
    "upd": "2026-11-18"
   },
   {
-   "cr": 0.0357,
+   "cr": 0.042,
    "ctx": 1048576,
    "efforts": [
     "none",
     "high"
    ],
    "id": "tencent/Hy4",
-   "in": 0.7089,
+   "in": 0.834,
    "k": "hy4",
    "maxOut": 65536,
    "name": "Hy4",
-   "out": 2.12585,
+   "out": 2.501,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-04"
   },
   {
-   "cr": 0.00255,
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
     "high"
    ],
    "id": "tencent/Hy4-flash",
-   "in": 0.0595,
+   "in": 0.07,
    "k": "hy4-flash",
    "maxOut": 65536,
    "name": "Hy4 flash",
-   "out": 0.23885,
+   "out": 0.281,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -6852,7 +6871,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.18,
+   "cr": 0.13,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -6861,7 +6880,7 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.1805,
+   "in": 0.1294,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
@@ -8055,7 +8074,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.035,
+   "cr": 0.015,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8064,11 +8083,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-flash-0731",
-   "in": 0.0458,
+   "in": 0.06,
    "k": "deepseek-v4-flash-0731",
    "maxOut": 384000,
    "name": "DeepSeek V4 Flash 0731",
-   "out": 0.27,
+   "out": 0.18,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8095,7 +8114,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.2,
+   "cr": 0.21,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8103,18 +8122,18 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.8688,
+   "in": 0.74712,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5217,
+   "out": 1.5075,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.18,
+   "cr": 0.13,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8123,7 +8142,7 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.1805,
+   "in": 0.1294,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
@@ -11454,14 +11473,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.104,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.116,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.867,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -15947,25 +15966,6 @@
    "upd": "2026-12-01"
   },
   {
-   "cr": 0.05,
-   "ctx": 1000000,
-   "efforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "step-5-preview",
-   "in": 1,
-   "k": "step-5-preview",
-   "maxOut": 65536,
-   "name": "Step 5 Preview",
-   "out": 2.7,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-09-20"
-  },
-  {
    "cr": 0.006,
    "ctx": 1048576,
    "efforts": [
@@ -17899,5 +17899,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-09T15:45:10.995Z"
+ "updatedAt": "2026-12-09T18:43:46.146Z"
 }
