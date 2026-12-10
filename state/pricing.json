@@ -39,7 +39,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.56,
@@ -614,7 +614,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.26,
@@ -649,6 +649,21 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-09-29"
+  },
+  {
+   "cr": 0.059831,
+   "ctx": 1048576,
+   "id": "antdigital/ling-3.2-air",
+   "in": 0.299153,
+   "k": "ling-3-2-air",
+   "maxOut": 262144,
+   "name": "Ling 3.2 Air",
+   "out": 0.897458,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-11-24"
   },
   {
    "ctx": 1000000,
@@ -744,7 +759,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.275,
@@ -3235,9 +3250,16 @@
    "upd": "2026-11-12"
   },
   {
-   "alwaysOn": true,
    "cr": 0.1,
    "ctx": 524288,
+   "efforts": [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "max"
+   ],
    "id": "thinkingmachines/Inkling-Small",
    "in": 0.45,
    "k": "inkling-small",
@@ -3327,7 +3349,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.125,
@@ -6200,7 +6222,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.26,
@@ -7193,7 +7215,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.004914,
+   "cr": 0.00441,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7202,11 +7224,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.15444,
+   "in": 0.1386,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
-   "out": 0.46332,
+   "out": 0.4158,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7336,7 +7358,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.14,
+   "cr": 0.182,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7345,11 +7367,11 @@
     "max"
    ],
    "id": "~moonshotai/kimi-latest",
-   "in": 0.1453,
+   "in": 0.192,
    "k": "kimi-latest",
    "maxOut": 943718,
    "name": "Kimi Latest",
-   "out": 12.2894,
+   "out": 15.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7682,7 +7704,7 @@
    "upd": "2026-12-01"
   },
   {
-   "cr": 0.029453,
+   "cr": 0.025628,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -8436,7 +8458,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.2,
+   "cr": 0.21,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8444,18 +8466,18 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.84852,
+   "in": 0.72515,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5217,
+   "out": 1.5228,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.16,
+   "cr": 0.3,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8464,11 +8486,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.1556,
+   "in": 0.55,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
-   "out": 4.4,
+   "out": 2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8583,6 +8605,22 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-10-02"
+  },
+  {
+   "cr": 0.01,
+   "ctx": 1048576,
+   "cw": 0.083333,
+   "id": "google/gemini-2.5-flash-lite",
+   "in": 0.1,
+   "k": "gemini-2-5-flash-lite",
+   "maxOut": 65535,
+   "name": "Gemini 2.5 Flash-Lite",
+   "out": 0.4,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2025-07-22"
   },
   {
    "budget": {
@@ -9290,7 +9328,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-11-25"
+   "upd": "2026-11-24"
   },
   {
    "cr": 0.06,
@@ -11685,14 +11723,14 @@
    "upd": "2026-02-23"
   },
   {
-   "cr": 0.3,
+   "cr": 0.22,
    "ctx": 262144,
    "id": "qwen/qwen3.5-397b-a17b",
-   "in": 0.5,
+   "in": 0.45,
    "k": "qwen3-5-397b-a17b",
-   "maxOut": 65536,
+   "maxOut": 81920,
    "name": "Qwen3.5 397B-A17B",
-   "out": 3.6,
+   "out": 3,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11773,14 +11811,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.104,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.116,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.869,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12953,7 +12991,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-03-16"
+   "upd": "2026-03-15"
   },
   {
    "cr": 0.17446,
@@ -13002,7 +13040,7 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.0689,
@@ -13150,7 +13188,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-04-01"
+   "upd": "2026-04-02"
   },
   {
    "alwaysOn": true,
@@ -14936,7 +14974,7 @@
    "p": "siliconflow",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.26,
@@ -14996,7 +15034,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-04-01"
+   "upd": "2026-04-02"
   },
   {
    "ctx": 262000,
@@ -15566,7 +15604,7 @@
    "p": "siliconflow-cn",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.29986959,
@@ -15808,6 +15846,26 @@
    "upd": "2026-10-17"
   },
   {
+   "cr": 0.002393,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4.1-flash-economy",
+   "in": 0.119661,
+   "k": "deepseek-v4-1-flash-economy",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash Economy",
+   "out": 0.478644,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-09-10"
+  },
+  {
    "cr": 0.003,
    "ctx": 1000000,
    "efforts": [
@@ -15864,7 +15922,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.26,
@@ -16646,7 +16704,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.234,
@@ -16976,7 +17034,7 @@
    "p": "volcengine",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.03414,
@@ -17413,7 +17471,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-03-16"
+   "upd": "2026-03-15"
   },
   {
    "cr": 0.26,
@@ -17449,7 +17507,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.26,
@@ -17565,7 +17623,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-04-01"
+   "upd": "2026-04-02"
   },
   {
    "cr": 0.11,
@@ -17777,7 +17835,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-06-13"
+   "upd": "2026-06-16"
   },
   {
    "cr": 0.29879,
@@ -17893,7 +17951,7 @@
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-04-01"
+   "upd": "2026-04-02"
   }
  ],
  "providers": {
@@ -18199,5 +18257,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-10T15:44:00.365Z"
+ "updatedAt": "2026-12-10T18:46:55.012Z"
 }
