@@ -8114,7 +8114,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.22,
+   "cr": 0.23,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8122,11 +8122,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.58488,
+   "in": 0.43278,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5286,
+   "out": 1.5356,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8781,14 +8781,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.0125,
+   "cr": 0.045,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.04455,
+   "in": 0.09,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.16335,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8810,10 +8810,10 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.013446,
+   "cr": 0.011691,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it:tee",
-   "in": 0.0498,
+   "in": 0.0433,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 65536,
    "name": "Gemma 4 26B A4B  (TEE)",
@@ -8825,14 +8825,13 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.1,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.1,
+   "in": 0.2,
    "k": "gemma-4-31b-it",
-   "maxOut": 65024,
+   "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.34,
+   "out": 0.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8854,10 +8853,10 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.065136,
+   "cr": 0.05664,
    "ctx": 131072,
    "id": "google/gemma-4-31b-it:tee",
-   "in": 0.1104,
+   "in": 0.096,
    "k": "gemma-4-31b-it",
    "maxOut": 65536,
    "name": "Gemma 4 31B (TEE)",
@@ -10930,28 +10929,6 @@
    "maxOut": 131072,
    "name": "Particle-1",
    "out": 0.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-10-28"
-  },
-  {
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max"
-   ],
-   "id": "particle-ai/particle-1:free",
-   "in": 0,
-   "k": "particle-1",
-   "maxOut": 131072,
-   "name": "Particle-1 (free)",
-   "out": 0,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17900,5 +17877,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-10T03:48:05.206Z"
+ "updatedAt": "2026-12-10T06:55:30.457Z"
 }
