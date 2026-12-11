@@ -7175,7 +7175,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.001,
+   "cr": 0.0013,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7184,11 +7184,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.02,
+   "in": 0.026,
    "k": "deepseek-flash-latest",
    "maxOut": 384000,
    "name": "DeepSeek Flash Latest",
-   "out": 0.2,
+   "out": 0.26,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7391,7 +7391,7 @@
    "k": "kimi-pro-latest",
    "maxOut": 943718,
    "name": "Kimi Pro Latest",
-   "out": 24.46,
+   "out": 8.1523,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8458,7 +8458,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.22,
+   "cr": 0.23,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8466,11 +8466,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.54263,
+   "in": 0.38039,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.558,
+   "out": 1.5721,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8497,7 +8497,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.0024,
+   "cr": 0.000996,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8506,11 +8506,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.12,
+   "in": 0.0498,
    "k": "deepseek-v4-1-flash",
    "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.48,
+   "out": 0.1992,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16383,6 +16383,26 @@
    "upd": "2026-10-17"
   },
   {
+   "cr": 0.004,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+   "in": 0.2,
+   "k": "deepseek-v4-1-flash-1017-spot",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash 1017 Spot",
+   "out": 0.8,
+   "p": "togetherai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-17"
+  },
+  {
    "cr": 0.06,
    "ctx": 262144,
    "efforts": [
@@ -18256,5 +18276,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-11T03:47:22.317Z"
+ "updatedAt": "2026-12-11T06:55:21.798Z"
 }
