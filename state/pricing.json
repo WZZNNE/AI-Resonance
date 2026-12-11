@@ -5737,7 +5737,7 @@
    "upd": "2026-10-23"
   },
   {
-   "ctx": 128000,
+   "ctx": 8192,
    "id": "google/google-paligemma",
    "in": 0,
    "k": "google-paligemma",
@@ -8478,7 +8478,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.2,
+   "cr": 0.22,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8486,11 +8486,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.77585,
+   "in": 0.60347,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5793,
+   "out": 1.5016,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8517,7 +8517,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.0024,
+   "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8526,9 +8526,9 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.12,
+   "in": 0.05,
    "k": "deepseek-v4-1-flash",
-   "maxOut": 393216,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
    "out": 0.48,
    "p": "openrouter",
@@ -9352,7 +9352,7 @@
   },
   {
    "cr": 0.06,
-   "ctx": 1048576,
+   "ctx": 262144,
    "id": "inclusionai/ling-3.2-flash",
    "in": 0.3,
    "k": "ling-3-2-flash",
@@ -10048,14 +10048,14 @@
    "upd": "2026-01-27"
   },
   {
-   "cr": 0.16,
+   "cr": 0.15,
    "ctx": 262144,
    "id": "moonshotai/kimi-k2.6",
-   "in": 0.95,
+   "in": 0.65,
    "k": "kimi-k2-6",
    "maxOut": 262144,
    "name": "Kimi K2.6",
-   "out": 4,
+   "out": 3.41,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11240,7 +11240,7 @@
    "upd": "2025-08-05"
   },
   {
-   "cr": 0.009,
+   "cr": 0.03,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -11248,11 +11248,11 @@
     "high"
    ],
    "id": "openai/gpt-oss-20b",
-   "in": 0.018,
+   "in": 0.03,
    "k": "gpt-oss-20b",
    "maxOut": 131072,
    "name": "GPT OSS 20B",
-   "out": 0.09,
+   "out": 0.13,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11415,6 +11415,40 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2025-03-07"
+  },
+  {
+   "cr": 0.0375,
+   "ctx": 262144,
+   "efforts": [
+    "none",
+    "medium",
+    "xhigh"
+   ],
+   "id": "prism-ml/ternary-bonsai-2-27b",
+   "in": 0.075,
+   "k": "ternary-bonsai-2-27b",
+   "maxOut": 32768,
+   "name": "Ternary Bonsai 2 27B",
+   "out": 0.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-09-18"
+  },
+  {
+   "cr": 0.04,
+   "ctx": 262144,
+   "id": "prism-ml/ternary-bonsai-2-9b",
+   "in": 0.08,
+   "k": "ternary-bonsai-2-9b",
+   "maxOut": 65536,
+   "name": "Ternary Bonsai 2 9B",
+   "out": 0.13,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-10-16"
   },
   {
    "ctx": 32768,
@@ -11909,7 +11943,7 @@
    "upd": "2026-08-12"
   },
   {
-   "cr": 0.059,
+   "cr": 0.018,
    "ctx": 1024000,
    "efforts": [
     "none",
@@ -11918,11 +11952,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen3.8-27b",
-   "in": 0.06,
+   "in": 0.04,
    "k": "qwen3-8-27b",
-   "maxOut": 131072,
+   "maxOut": 65536,
    "name": "Qwen3.8 27B",
-   "out": 1.96,
+   "out": 1.35,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11938,7 +11972,7 @@
     "xhigh"
    ],
    "id": "qwen/qwen3.8-27b:tee",
-   "in": 0.034,
+   "in": 0.06,
    "k": "qwen3-8-27b",
    "maxOut": 65536,
    "name": "Qwen3.8 27B (TEE)",
@@ -12024,7 +12058,7 @@
    "upd": "2026-09-17"
   },
   {
-   "cr": 0.003,
+   "cr": 0.0012,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -12033,11 +12067,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b",
-   "in": 0.06,
+   "in": 0.024,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B-A3B",
-   "out": 0.36,
+   "out": 0.144,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16042,51 +16076,6 @@
    "upd": "2026-11-16"
   },
   {
-   "cr": 0.145,
-   "ctx": 262144,
-   "id": "kimi-k2.6",
-   "in": 0.858,
-   "k": "kimi-k2-6",
-   "maxOut": 262144,
-   "name": "Kimi K2.6",
-   "out": 3.566,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-04-20"
-  },
-  {
-   "alwaysOn": true,
-   "cr": 0.19,
-   "ctx": 262144,
-   "id": "kimi-k2.7-code",
-   "in": 0.95,
-   "k": "kimi-k2-7-code",
-   "maxOut": 262144,
-   "name": "Kimi K2.7 Code",
-   "out": 4,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-06-12"
-  },
-  {
-   "alwaysOn": true,
-   "cr": 0.38,
-   "ctx": 262144,
-   "id": "kimi-k2.7-code-highspeed",
-   "in": 1.9,
-   "k": "kimi-k2-7-code-highspeed",
-   "maxOut": 262144,
-   "name": "Kimi K2.7 Code Highspeed",
-   "out": 8,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-06-12"
-  },
-  {
    "cr": 0.25,
    "ctx": 1048576,
    "efforts": [
@@ -18243,5 +18232,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-11T15:44:22.813Z"
+ "updatedAt": "2026-12-11T18:45:07.812Z"
 }
