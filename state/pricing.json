@@ -2535,21 +2535,6 @@
    "upd": "2026-11-05"
   },
   {
-   "cr": 0.024,
-   "ctx": 131072,
-   "id": "inclusionAI/LingSante-3.1-air-VL",
-   "in": 0.12,
-   "k": "lingsante-3-1-air-vl",
-   "maxOut": 32768,
-   "name": "LingSante 3.1 Air VL",
-   "out": 0.36,
-   "p": "deepinfra",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-11-19"
-  },
-  {
    "ctx": 131072,
    "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
    "in": 0.1,
@@ -8500,7 +8485,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.22,
+   "cr": 0.23,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8508,11 +8493,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.60347,
+   "in": 0.42095,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5016,
+   "out": 1.5368,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9183,14 +9168,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.045,
+   "cr": 0.03375,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.09,
+   "in": 0.0675,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.27,
+   "out": 0.2025,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9386,21 +9371,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-11-05"
-  },
-  {
-   "cr": 0.024,
-   "ctx": 131072,
-   "id": "inclusionai/lingsante-3.1-air-vl",
-   "in": 0.12,
-   "k": "lingsante-3-1-air-vl",
-   "maxOut": 32768,
-   "name": "LingSante 3.1 Air VL",
-   "out": 0.36,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-11-19"
   },
   {
    "cr": 0.05,
@@ -10284,14 +10254,14 @@
    "upd": "2026-06-04"
   },
   {
-   "cr": 0.005,
+   "cr": 0.01,
    "ctx": 1048576,
    "id": "nvidia/nemotron-3.5-lightning",
-   "in": 0.025,
+   "in": 0.05,
    "k": "nemotron-3-5-lightning",
    "maxOut": 262144,
    "name": "Nemotron 3.5 Lightning 30B A3B",
-   "out": 0.1,
+   "out": 0.16,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11204,6 +11174,28 @@
    "upd": "2026-11-17"
   },
   {
+   "cr": 0.4,
+   "ctx": 1050000,
+   "cw": 10,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "openai/gpt-6.3-astra",
+   "in": 8,
+   "k": "gpt-6-3-astra",
+   "maxOut": 128000,
+   "name": "GPT-6.3 Astra",
+   "out": 40,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-11"
+  },
+  {
    "ctx": 128000,
    "id": "openai/gpt-audio",
    "in": 2.5,
@@ -11852,14 +11844,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.099,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.11,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.824,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12006,15 +11998,15 @@
   },
   {
    "budget": {},
-   "cr": 0.014,
+   "cr": 0.016,
    "ctx": 1000000,
-   "cw": 0.177,
+   "cw": 0.2,
    "id": "qwen/qwen3.8-flash",
-   "in": 0.113,
+   "in": 0.15,
    "k": "qwen3-8-flash",
    "maxOut": 131072,
    "name": "Qwen3.8 Flash",
-   "out": 0.382,
+   "out": 0.47,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12024,6 +12016,7 @@
   {
    "cr": 0.25,
    "ctx": 1000000,
+   "cw": 2.5,
    "efforts": [
     "minimal",
     "low",
@@ -12532,7 +12525,7 @@
    "upd": "2024-11-08"
   },
   {
-   "cr": 0.2125,
+   "cr": 0.27,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -12543,11 +12536,11 @@
     "max"
    ],
    "id": "thinkingmachines/inkling",
-   "in": 1.25,
+   "in": 1.2,
    "k": "inkling",
-   "maxOut": 524288,
+   "maxOut": 262144,
    "name": "Inkling",
-   "out": 5.0625,
+   "out": 5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12608,11 +12601,11 @@
     "max"
    ],
    "id": "thinkingmachines/inkling-2-small",
-   "in": 0.15,
+   "in": 0.3,
    "k": "inkling-2-small",
    "maxOut": 262144,
    "name": "Inkling 2 Small",
-   "out": 0.5,
+   "out": 1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13092,11 +13085,11 @@
     "max"
    ],
    "id": "z-ai/glm-5.3-flash",
-   "in": 0.105,
+   "in": 0.074,
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
-   "out": 0.34,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -18254,5 +18247,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-11T21:43:37.303Z"
+ "updatedAt": "2026-12-12T00:59:19.275Z"
 }
