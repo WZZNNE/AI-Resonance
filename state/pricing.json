@@ -8592,7 +8592,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.0042,
+   "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8601,11 +8601,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.14,
+   "in": 0.05,
    "k": "deepseek-v4-1-flash",
-   "maxOut": 393216,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.42,
+   "out": 0.48,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11725,14 +11725,14 @@
    "src": "models.dev"
   },
   {
-   "cr": 0.1,
+   "cr": 0.11,
    "ctx": 262144,
    "id": "qwen/qwen3-vl-235b-a22b-instruct",
-   "in": 0.21,
+   "in": 0.2,
    "k": "qwen3-vl-235b-a22b-instruct",
-   "maxOut": 32768,
+   "maxOut": 16384,
    "name": "Qwen3 VL 235B A22B Instruct",
-   "out": 1.9,
+   "out": 0.88,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -12161,7 +12161,7 @@
    "upd": "2026-12-04"
   },
   {
-   "cr": 0.002925,
+   "cr": 0.00145,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -12170,11 +12170,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b:tee",
-   "in": 0.039,
+   "in": 0.029,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B A3B (TEE)",
-   "out": 0.29,
+   "out": 0.175,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13018,21 +13018,6 @@
    "upd": "2025-12-08"
   },
   {
-   "cr": 0.08,
-   "ctx": 202752,
-   "id": "z-ai/glm-4.7",
-   "in": 0.4,
-   "k": "glm-4-7",
-   "maxOut": 131072,
-   "name": "GLM-4.7",
-   "out": 1.75,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-12-22"
-  },
-  {
    "ctx": 131072,
    "id": "z-ai/glm-4.7-flash",
    "in": 0.0605,
@@ -13107,7 +13092,7 @@
    "upd": "2026-04-07"
   },
   {
-   "cr": 0.006,
+   "cr": 0.14,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -13115,11 +13100,11 @@
     "xhigh"
    ],
    "id": "z-ai/glm-5.2",
-   "in": 0.007,
+   "in": 0.62,
    "k": "glm-5-2",
    "maxOut": 131072,
    "name": "GLM-5.2",
-   "out": 5.8,
+   "out": 2.42,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -18315,5 +18300,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-12T21:43:51.284Z"
+ "updatedAt": "2026-12-13T01:02:54.196Z"
 }
