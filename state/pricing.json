@@ -3700,6 +3700,40 @@
    "upd": "2026-10-15"
   },
   {
+   "cr": 0.12,
+   "ctx": 262144,
+   "efforts": [
+    "none",
+    "medium",
+    "high"
+   ],
+   "id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
+   "in": 0.6,
+   "k": "nemotron-3-ultra-nvfp4",
+   "maxOut": 128000,
+   "name": "Nemotron 3 Ultra 550B A55B",
+   "out": 2.4,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-06-04"
+  },
+  {
+   "cr": 0.01,
+   "ctx": 262144,
+   "id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+   "in": 0.05,
+   "k": "nemotron-lightning-3p5-30b-a3b",
+   "maxOut": 262144,
+   "name": "Nemotron 3.5 Lightning 30B A3B",
+   "out": 0.2,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-08-11"
+  },
+  {
    "cr": 0.25,
    "ctx": 262144,
    "efforts": [
@@ -4556,6 +4590,40 @@
    "upd": "2026-10-15"
   },
   {
+   "cr": 0.06,
+   "ctx": 262144,
+   "efforts": [
+    "none",
+    "medium",
+    "high"
+   ],
+   "id": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+   "in": 0.3,
+   "k": "nemotron-3-ultra-nvfp4-spot",
+   "maxOut": 128000,
+   "name": "Nemotron 3 Ultra 550B A55B Spot",
+   "out": 1.2,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-06-04"
+  },
+  {
+   "cr": 0.005,
+   "ctx": 262144,
+   "id": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+   "in": 0.025,
+   "k": "nemotron-lightning-3p5-30b-a3b-spot",
+   "maxOut": 262144,
+   "name": "Nemotron 3.5 Lightning 30B A3B Spot",
+   "out": 0.1,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-08-11"
+  },
+  {
    "cr": 0.25,
    "ctx": 262144,
    "efforts": [
@@ -5132,6 +5200,26 @@
    "upd": "2025-07-31"
   },
   {
+   "cr": 0.003,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "DeepSeek-Flash",
+   "in": 0.15,
+   "k": "deepseek-flash",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.6,
+   "p": "minimax",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.06,
    "ctx": 1000000,
    "id": "MiniMax-M3",
@@ -5189,6 +5277,47 @@
    "upd": "2026-12-03"
   },
   {
+   "cr": 0.1,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "MiniMax-M4-Highspeed",
+   "in": 1.6,
+   "k": "minimax-m4-highspeed",
+   "maxOut": 262144,
+   "name": "MiniMax-M4-Highspeed",
+   "out": 6.2,
+   "p": "minimax",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
+  },
+  {
+   "cr": 0.003,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "DeepSeek-Flash",
+   "in": 0.1498,
+   "k": "deepseek-flash",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.5993,
+   "p": "minimax-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.0627,
    "ctx": 1000000,
    "id": "MiniMax-M3",
@@ -5244,6 +5373,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-03"
+  },
+  {
+   "cr": 0.0899,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "MiniMax-M4-Highspeed",
+   "in": 1.4981,
+   "k": "minimax-m4-highspeed",
+   "maxOut": 262144,
+   "name": "MiniMax-M4-Highspeed",
+   "out": 5.9925,
+   "p": "minimax-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.007,
@@ -15982,13 +16132,13 @@
    "in": 0.15,
    "k": "deepseek-flash",
    "maxOut": 384000,
-   "name": "DeepSeek V4.1 Flash 1017",
+   "name": "DeepSeek V4.1 Flash 1214",
    "out": 0.6,
    "p": "tencent-tokenhub",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-10-17"
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.022,
@@ -16261,21 +16411,6 @@
    "upd": "2026-10-23"
   },
   {
-   "cr": 0.0036,
-   "ctx": 1048576,
-   "id": "mimo-v2.5-pro",
-   "in": 0.435,
-   "k": "mimo-v2-5-pro",
-   "maxOut": 131072,
-   "name": "MiMo-V2.5-Pro",
-   "out": 0.87,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-04-22"
-  },
-  {
    "cr": 0.0028,
    "ctx": 1048576,
    "id": "mimo-v2.6-flash",
@@ -16361,6 +16496,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-03"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "minimax-m4-highspeed",
+   "in": 1.6,
+   "k": "minimax-m4-highspeed",
+   "maxOut": 262144,
+   "name": "MiniMax-M4-Highspeed",
+   "out": 6.2,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.1,
@@ -18337,5 +18493,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-14T15:44:54.431Z"
+ "updatedAt": "2026-12-14T18:47:23.650Z"
 }

@@ -5113,7 +5113,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "paper": {
     "abstract": "Community detection in complex networks is often framed as modularity maximization. Over two decades, research has split into two largely separate communities: classical combinatorial heuristics that use only graph structure, and deep graph neural networks (GNNs) that include node attributes through continuous modularity relaxations. Because each community mostly tests against methods from its own paradigm, key trade-offs in solution quality, ground-truth recovery, scalability, and parameter sensitivity remain unclear. Here we benchmark 17 representative clustering algorithms from seven paradigms across attributed real-world networks, topology benchmarks with up to 3.3 billion edges, and synthetic graphs with controlled noise. Across three protocols covering default parameters, hardware acceleration, and hyperparameter tuning, we find that classical heuristics (VieClus and Leiden) lead in pure modularity and scalability without tuning. Conversely, GNNs recover ground-truth communities better when informative node attributes exist, but require careful tuning and large GPU memory.",
     "arxivAnnouncedAt": "2026-12-14T01:00:00.000Z",
@@ -5162,7 +5162,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "paper": {
     "abstract": "Purpose: Achieving fine-grained understanding of surgical gestures remains a fundamental challenge in computer vision, due to the subtle and temporally overlapping nature of surgical motions. Gesture boundaries, where transitions between surgical actions occur, present challenges for precise temporal localization. We propose a temporal boundary analysis framework that improves overall surgical gesture segmentation by explicitly modeling transitions between actions. While most existing methods rely on both RGB and kinematic data, our approach operates on RGB-only video, without requiring additional annotations or computational overhead at inference. Methods: We introduce a Temporal Boundary Distillation Module (TBDM) that leverages privileged information during training to learn boundary-aware features. TBDM employs cross-attention between class-present and class-absent temporal regions derived from ground-truth annotations, explicitly encoding transition information. A lightweight projection layer learns boundary-aware features through knowledge distillation from TBDM, supervised by classification and distillation loss (MSE). At inference, only the trained projection layer is required, resulting in no additional computational cost. Results: We evaluated TBDM on CholecT50 and RARP-45 surgical datasets. TBDM consistently improved baseline models across all metrics, achieving up to +8.5 edit score improvement on CholecT50. On RARP-45, our approach achieved state-of-the-art edit score (81.4) and F1@50 (77.9), demonstrating effectiveness across different architectures and datasets. Conclusion: TBDM provides a generalized, plug-and-play framework for fine-grained surgical gesture segmentation, using RGB-only data. By explicitly modeling temporal boundaries, it achieves consistent improvement across multiple architectures and surgical datasets without increasing inference complexity. Code is publicly available at https://github.com/ezemsuraekmekci/TBDM-Surgical-Gesture-Segmentation.",
     "arxivAnnouncedAt": "2026-12-14T01:00:00.000Z",
@@ -5213,10 +5213,10 @@
    "category": "research",
    "key": "arxiv:2612.18472",
    "metrics": {
-    "codeStars": 3,
+    "codeStars": 5,
     "prior": 0.3
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "paper": {
     "abstract": "Recursive retrieval comes in several flavors: single-hop retrieval iteratively expands context around one concept, whereas multi-hop retrieval continues an evidence chain (depth) and/or searches for complementary evidence (width). Although every scenario requires, at each step, decisions on (i) what to search for next and (ii) how to organize the evidence gathered along the way, encoder training and inference remain largely scenario-specific. We introduce RDR, a recursive dense retrieval framework that unifies single- and multi-hop retrieval. At the core of RDR is an instruction-conditioned encoder trained to map a retrieval goal and observed artifacts into a dense next-step query. Repeated encoding and index lookups build a retrieval tree, and we produce readouts (i.e., evidence rankings) by aggregating evidence scores across the tree's nodes. Because the instruction is part of the embedded state, the same encoder can both refine single-hop queries and follow multi-hop evidence chains. We train RDR-8B on Recursive Retrieval Worlds (RRW), a 4.75M-sample dataset compiled from existing retrieval data, contextual transformations, constructed worlds, and recovery supervision. With a four-level retrieval tree of branching factor three, RDR reaches 80.14 and 25.28 Recall@5 on MuSiQue and BrowseComp+, outperforming state-of-the-art encoders and multi-hop retrievers on all four multi-hop benchmarks. In single-hop retrieval, RDR's tree-based readout improves the encoder's five-benchmark mean by 2.5 points, most on conversational retrieval (70.79 nDCG@10) and on multi-aspect reasoning queries, where it nearly closes the gap to the strongest reasoning retriever. On average, RDR outperforms the strongest evaluated baselines by 5.8 Recall@5 on multi-hop and 3.6 nDCG@10 on single-hop retrieval. We will publicly release RDR-8B, RRW data, and the evaluation code.",
     "arxivAnnouncedAt": "2026-12-14T01:00:00.000Z",
@@ -5234,7 +5234,7 @@
      "cs.IR",
      "cs.CL"
     ],
-    "codeStars": 3,
+    "codeStars": 5,
     "codeUrl": "https://github.com/UKPLab/RecursiveDenseRetrieval",
     "pdfUrl": "https://arxiv.org/pdf/2612.18472"
    },
@@ -5268,7 +5268,7 @@
     "codeStars": 4,
     "prior": 0.3
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "paper": {
     "abstract": "Autoregressive (AR) video generation, with its streaming and interactive nature, has become a key building block for world models, game engines, and virtual companions, but suffers from severe drift as errors accumulate over long rollouts. Recently, methods based on on-policy self-distillation (OPSD) have been introduced to address this problem, as they provide denser supervision over longer windows than Forcing-based methods. However, existing OPSD-based methods either suffer from severe degradation or achieve only limited gains. In this work, we first find that the drift co-occurs with natural motion, and the resulting unpredictable content degrades the output under the regression loss of OPSD. To this end, we propose DECODE, a novel self-distillation framework that decouples the unpredictable content from the drift on both the data and the training sides. On the data side, we propose Drift Grafting, which adds the difference between the student's online rollout and the real video onto the clean history, preserving the real content while carrying the student's own drift. To further avoid the unpredictable high-frequency details superimposed by grafting, on the training side, we propose Target Projection Supervision, which makes the teacher supervise the student only in the low-frequency band. Besides, we introduce a Content-root Anchor to keep the opening clean. We conduct extensive experiments and demonstrate that DECODE surpasses current state-of-the-art self-distillation methods on VBench-Long and additional drift-sensitive metrics.",
     "arxivAnnouncedAt": "2026-12-14T01:00:00.000Z",
@@ -5318,7 +5318,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "paper": {
     "abstract": "Accurate 3D tooth segmentation can support orthodontic assessment and digital treatment planning. However, balancing full-arch context, fine boundary details, and computational cost remains challenging for direct 3D and multi-view methods. To address these challenges, we propose GUTooth, which combines single-image prediction with supervision on the original dental surface. Specifically, we introduce Boundary-Relaxed Geometric Encoding (BRGE) to construct a low-distortion normal map of the full arch together with original-surface correspondences. The resulting correspondences further support instance matching and mask supervision at sampled original vertices, reducing the influence of local compression on training. Built on SAM2, the network automatically predicts tooth instances and identities from the normal map. Experiments show that GUTooth outperforms the evaluated methods on Teeth3DS and transfers effectively to 3D-IOSSeg without target-dataset training.",
     "arxivAnnouncedAt": "2026-12-14T01:00:00.000Z",
@@ -5478,7 +5478,7 @@
     "codeStars": 35,
     "prior": 0.3
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "paper": {
     "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
     "arxivAnnouncedAt": "2026-12-14T01:00:00.000Z",
@@ -5541,7 +5541,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50873875",
     "points": 14
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "publishedAt": "2026-12-13T08:13:05.000Z",
    "refs": [
     "url:scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims"
@@ -5580,7 +5580,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50876647",
     "points": 15
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "publishedAt": "2026-12-13T14:15:04.000Z",
    "refs": [
     "url:historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html"
@@ -5606,19 +5606,19 @@
    "category": "discussion",
    "key": "hn:50876719",
    "metrics": {
-    "comments": 82,
+    "comments": 83,
     "frontPage": 0,
     "points": 45
    },
    "news": {
     "author": "code-delta-app",
-    "comments": 82,
+    "comments": 83,
     "createdAt": "2026-12-13T14:22:07.000Z",
     "hnId": 50876719,
     "hnUrl": "https://news.ycombinator.com/item?id=50876719",
     "points": 45
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "publishedAt": "2026-12-13T14:22:07.000Z",
    "refs": [],
    "relevance": {
@@ -5643,20 +5643,20 @@
    "category": "release",
    "key": "hn:50876782",
    "metrics": {
-    "comments": 44,
+    "comments": 45,
     "frontPage": 0,
-    "points": 317
+    "points": 319
    },
    "news": {
     "author": "thepirateface",
-    "comments": 44,
+    "comments": 45,
     "createdAt": "2026-12-13T14:26:20.000Z",
     "domain": "github.com",
     "hnId": 50876782,
     "hnUrl": "https://news.ycombinator.com/item?id=50876782",
-    "points": 317
+    "points": 319
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "publishedAt": "2026-12-13T14:26:20.000Z",
    "refs": [
     "gh:pirateface/pirateface_cli"
@@ -5682,20 +5682,20 @@
    "category": "discussion",
    "key": "hn:50879674",
    "metrics": {
-    "comments": 72,
+    "comments": 73,
     "frontPage": 0,
-    "points": 103
+    "points": 104
    },
    "news": {
     "author": "Anon84",
-    "comments": 72,
+    "comments": 73,
     "createdAt": "2026-12-13T18:47:49.000Z",
     "domain": "air.security",
     "hnId": 50879674,
     "hnUrl": "https://news.ycombinator.com/item?id=50879674",
-    "points": 103
+    "points": 104
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "publishedAt": "2026-12-13T18:47:49.000Z",
    "refs": [
     "url:air.security/blog-posts/ai-hulud"
@@ -5739,12 +5739,12 @@
    "metrics": {
     "company": 1,
     "hfDownloads": 0,
-    "hfLikes": 1260,
+    "hfLikes": 1610,
     "kind": 1,
     "release": 0.7,
     "surface": 0.1
    },
-   "observedAt": "2026-12-14T15:44:54.431Z",
+   "observedAt": "2026-12-14T18:47:23.650Z",
    "publishedAt": "2026-12-14T04:00:00.000Z",
    "refs": [],
    "relevance": {
@@ -5757,14 +5757,14 @@
    "sources": [
     "labs-deepseek"
    ],
-   "summary": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model. Compared with DeepSeek-V4.1-Flash-1017, the new model delivers substantial improvements across benchmarks: Note: Coding agent scores for v4.1-flash-1214 were tested with the Claude Code framework; THU-ResearchMath is a private test set of 65 research-level math problems from Tsinghua University.…",
+   "summary": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model. Compared with DeepSeek-V4.1-Flash-1017, the new model delivers substantial improvements across benchmarks: Note: The coding agent scores for v4.1-flash-1214 were obtained using the Claude Code harness; OSWorld V2.1 scores marked with * are evaluated on the official offline subset (82 tasks without…",
    "tags": [],
    "title": "DeepSeek-V4.1-Flash-1214 Update",
    "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update"
   }
  ],
  "date": "2026-12-13",
- "fetchedAt": "2026-12-14T15:44:54.431Z",
+ "fetchedAt": "2026-12-14T18:47:23.650Z",
  "runs": [
   "2026-12-13T08:44:48.684Z",
   "2026-12-13T09:43:56.960Z",
@@ -5779,79 +5779,89 @@
   "2026-12-14T08:47:40.478Z",
   "2026-12-14T09:47:36.648Z",
   "2026-12-14T12:51:11.866Z",
-  "2026-12-14T15:44:54.431Z"
+  "2026-12-14T15:44:54.431Z",
+  "2026-12-14T18:47:23.650Z"
  ],
  "schema": 2,
  "sources": [
   {
    "board": "papers",
    "count": 200,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "arxiv",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "repos",
    "count": 309,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "github-search",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "repos",
    "count": 93,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "github-trending",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "news",
-   "count": 189,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "count": 216,
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "hacker-news",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "papers",
-   "count": 88,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "count": 93,
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "hf-papers",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "papers",
    "count": 35,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "journals",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 17,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-anthropic",
    "message": "anthropic-research: payload: no entries | anthropic-engineering: payload: no entries | claude-blog: html: no entries | claude-apps: html: no entries",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 1,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-deepseek",
    "message": "deepseek-news: sitemap: no entries",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "degraded"
   },
   {
    "board": "labs",
-   "count": 27,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "count": 32,
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-google",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-kimi",
    "message": "kimi-platform: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -5859,15 +5869,16 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-meta",
    "message": "nothing in the last 7 days",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
    "state": "degraded"
@@ -5875,29 +5886,31 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
    "state": "degraded"
   },
   {
    "board": "labs",
-   "count": 22,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "count": 25,
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-openai",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 2,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-qwen",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-xai",
    "message": "read through r.jina.ai (site blocks bots)",
    "mode": "jina",
@@ -5906,7 +5919,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "labs-zhipu",
    "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -5914,7 +5927,7 @@
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
@@ -5923,7 +5936,7 @@
    "board": "social",
    "costUsd": 0,
    "count": 0,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "x",
    "message": "~$0.00 of $20 this month; 5 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
    "mode": "syndication",
@@ -5931,10 +5944,11 @@
   },
   {
    "board": "social",
-   "count": 4,
-   "fetchedAt": "2026-12-14T15:44:54.431Z",
+   "count": 3,
+   "fetchedAt": "2026-12-14T18:47:23.650Z",
    "id": "x-linked",
    "mode": "syndication",
+   "settledAt": "2026-12-14T18:47:23.650Z",
    "state": "ok"
   }
  ],
