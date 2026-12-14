@@ -3233,7 +3233,7 @@
    "upd": "2026-11-20"
   },
   {
-   "cr": 0.0285,
+   "cr": 0.024,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -3244,11 +3244,11 @@
     "max"
    ],
    "id": "thinkingmachines/Inkling-2-Small",
-   "in": 0.285,
+   "in": 0.24,
    "k": "inkling-2-small",
    "maxOut": 262144,
    "name": "Inkling 2 Small",
-   "out": 0.95,
+   "out": 0.8,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3406,13 +3406,13 @@
    "in": 0.15,
    "k": "deepseek-flash",
    "maxOut": 393216,
-   "name": "DeepSeek V4.1 Flash 1017",
+   "name": "DeepSeek V4.1 Flash 1214",
    "out": 0.6,
    "p": "deepseek",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-10-17"
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.022,
@@ -7310,7 +7310,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.3,
+   "cr": 0.017472,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7319,11 +7319,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.55,
+   "in": 0.54912,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
-   "out": 2,
+   "out": 1.64736,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7482,7 +7482,7 @@
     "max"
    ],
    "id": "~moonshotai/kimi-pro-latest",
-   "in": 0.23,
+   "in": 0.21,
    "k": "kimi-pro-latest",
    "maxOut": 693000,
    "name": "Kimi Pro Latest",
@@ -8561,11 +8561,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.81303,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5069,
+   "out": 1.5534,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8650,6 +8650,26 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-17"
+  },
+  {
+   "cr": 0.003,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "in": 0.15,
+   "k": "deepseek-v4-1-flash-1214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.6,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.06,
@@ -10167,7 +10187,7 @@
     "max"
    ],
    "id": "moonshotai/kimi-k3.1-pro",
-   "in": 0.23,
+   "in": 0.21,
    "k": "kimi-k3-1-pro",
    "maxOut": 770000,
    "name": "Kimi K3.1 Pro",
@@ -11989,15 +12009,15 @@
    "upd": "2026-05-21"
   },
   {
-   "cr": 0.0448,
+   "cr": 0.064,
    "ctx": 1000000,
-   "cw": 0.2752,
+   "cw": 0.4,
    "id": "qwen/qwen3.7-plus",
-   "in": 0.2208,
+   "in": 0.32,
    "k": "qwen3-7-plus",
    "maxOut": 131072,
    "name": "Qwen3.7 Plus",
-   "out": 0.8808,
+   "out": 1.28,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13222,6 +13242,24 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-09-23"
+  },
+  {
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "z-ai/glm-5.3:free",
+   "in": 0,
+   "k": "glm-5-3",
+   "maxOut": 131072,
+   "name": "GLM 5.3 (free)",
+   "out": 0,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-14"
   },
   {
    "cr": 0.26,
@@ -18299,5 +18337,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-14T09:47:36.648Z"
+ "updatedAt": "2026-12-14T12:51:11.866Z"
 }
