@@ -22,6 +22,26 @@
    "upd": "2026-07-31"
   },
   {
+   "cr": 0.006,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4.1-flash-1214",
+   "in": 0.3,
+   "k": "deepseek-v4-1-flash-1214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 1.2,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.28,
    "ctx": 1000000,
    "cw": 0,
@@ -35,6 +55,25 @@
    "maxOut": 131072,
    "name": "GLM-5.2",
    "out": 4.4,
+   "p": "alibaba",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-06-16"
+  },
+  {
+   "cr": 0.56,
+   "ctx": 1000000,
+   "efforts": [
+    "high",
+    "max"
+   ],
+   "id": "glm-5.2-fast-preview",
+   "in": 2.8,
+   "k": "glm-5-2-fast-preview",
+   "maxOut": 131072,
+   "name": "GLM-5.2 Fast Preview",
+   "out": 8.8,
    "p": "alibaba",
    "reasoning": true,
    "src": "models.dev",
@@ -666,6 +705,7 @@
    "upd": "2026-11-24"
   },
   {
+   "cr": 0.044915,
    "ctx": 1000000,
    "efforts": [
     "low",
@@ -703,7 +743,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.01488,
+   "cr": 0.005951,
    "ctx": 1000000,
    "efforts": [
     "low",
@@ -752,9 +792,28 @@
    "id": "glm-5.2",
    "in": 1.1,
    "k": "glm-5-2",
-   "maxOut": 128000,
+   "maxOut": 131072,
    "name": "GLM-5.2",
    "out": 3.851,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-06-16"
+  },
+  {
+   "cr": 0.55,
+   "ctx": 1000000,
+   "efforts": [
+    "high",
+    "max"
+   ],
+   "id": "glm-5.2-fast-preview",
+   "in": 2.2,
+   "k": "glm-5-2-fast-preview",
+   "maxOut": 131072,
+   "name": "GLM-5.2 Fast Preview",
+   "out": 7.702,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
@@ -1368,11 +1427,11 @@
    "alwaysOn": true,
    "ctx": 163840,
    "id": "siliconflow/deepseek-r1-0528",
-   "in": 0.5,
+   "in": 0.59686,
    "k": "deepseek-r1-0528",
    "maxOut": 32768,
    "name": "siliconflow/deepseek-r1-0528",
-   "out": 2.18,
+   "out": 2.387441,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
@@ -1381,11 +1440,11 @@
   {
    "ctx": 163840,
    "id": "siliconflow/deepseek-v3-0324",
-   "in": 0.25,
+   "in": 0.29843,
    "k": "deepseek-v3-0324",
    "maxOut": 163840,
    "name": "siliconflow/deepseek-v3-0324",
-   "out": 1,
+   "out": 1.19372,
    "p": "alibaba-cn",
    "reasoning": false,
    "src": "models.dev",
@@ -1394,11 +1453,11 @@
   {
    "ctx": 163840,
    "id": "siliconflow/deepseek-v3.1-terminus",
-   "in": 0.27,
+   "in": 0.59686,
    "k": "deepseek-v3-1-terminus",
    "maxOut": 65536,
    "name": "siliconflow/deepseek-v3.1-terminus",
-   "out": 1,
+   "out": 1.790581,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
@@ -1408,11 +1467,11 @@
   {
    "ctx": 163840,
    "id": "siliconflow/deepseek-v3.2",
-   "in": 0.27,
+   "in": 0.29843,
    "k": "deepseek-v3-2",
    "maxOut": 65536,
    "name": "siliconflow/deepseek-v3.2",
-   "out": 0.42,
+   "out": 0.447645,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
@@ -1489,6 +1548,7 @@
    "upd": "2026-04-24"
   },
   {
+   "cr": 0.044906,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -1949,6 +2009,29 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2025-08-05"
+  },
+  {
+   "cr": 0.19,
+   "ctx": 262144,
+   "efforts": [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "inkling-2-small",
+   "in": 0.19,
+   "k": "inkling-2-small",
+   "maxOut": 40960,
+   "name": "Inkling 2 Small",
+   "out": 1.5,
+   "p": "cerebras",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-12"
   },
   {
    "cr": 0.99,
@@ -5654,6 +5737,7 @@
    "upd": "2026-03-16"
   },
   {
+   "cr": 0.01,
    "ctx": 32768,
    "id": "voxtral-small-2507",
    "in": 0.1,
@@ -5667,6 +5751,7 @@
    "upd": "2025-07-15"
   },
   {
+   "cr": 0.01,
    "ctx": 32768,
    "id": "voxtral-small-latest",
    "in": 0.1,
@@ -5985,23 +6070,6 @@
    "upd": "2026-10-19"
   },
   {
-   "ctx": 262144,
-   "efforts": [
-    "none",
-    "high"
-   ],
-   "id": "mistralai/mistral-large-4-1t-a52b",
-   "in": 0,
-   "k": "mistral-large-4-1t-a52b",
-   "maxOut": 262144,
-   "name": "Mistral Large 4",
-   "out": 0,
-   "p": "nvidia",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-10-05"
-  },
-  {
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -6247,7 +6315,7 @@
    "id": "qwen/qwen4-35b-a3b",
    "in": 0,
    "k": "qwen4-35b-a3b",
-   "maxOut": 262144,
+   "maxOut": 1048576,
    "name": "Qwen4 35B-A3B",
    "out": 0,
    "p": "nvidia",
@@ -7888,7 +7956,7 @@
    "upd": "2026-07-08"
   },
   {
-   "cr": 0.041,
+   "cr": 0.02,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -7896,11 +7964,11 @@
     "max"
    ],
    "id": "~z-ai/glm-flash-latest",
-   "in": 0.042,
+   "in": 0.074,
    "k": "glm-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 131072,
    "name": "GLM Flash Latest",
-   "out": 0.184,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8808,11 +8876,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.77585,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5075,
+   "out": 1.5863,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12007,14 +12075,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.1,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.111,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.835,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13225,7 +13293,7 @@
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.041,
+   "cr": 0.02,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -13233,11 +13301,11 @@
     "max"
    ],
    "id": "z-ai/glm-5.3-flash",
-   "in": 0.042,
+   "in": 0.074,
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
-   "out": 0.184,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16027,6 +16095,26 @@
    "upd": "2026-10-17"
   },
   {
+   "cr": 0.003,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4.1-flash-1214",
+   "in": 0.15,
+   "k": "deepseek-v4-1-flash-1214",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.6,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.002393,
    "ctx": 1000000,
    "efforts": [
@@ -16830,6 +16918,46 @@
    "upd": "2026-08-26"
   },
   {
+   "cr": 0.00298,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4-1-flash-1214-261214",
+   "in": 0.14922,
+   "k": "deepseek-v4-1-flash-1214-261214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.59686,
+   "p": "volcengine",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
+  },
+  {
+   "cr": 0.00239,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4-1-flash-1214-economy-261214",
+   "in": 0.11937,
+   "k": "deepseek-v4-1-flash-1214-economy-261214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214 Economy",
+   "out": 0.47749,
+   "p": "volcengine",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.00299,
    "ctx": 1048576,
    "efforts": [
@@ -17050,6 +17178,26 @@
    "upd": "2026-06-23"
   },
   {
+   "cr": 0.02238,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "doubao-seed-2-2-turbo-261215",
+   "in": 0.44765,
+   "k": "doubao-seed-2-2-turbo-261215",
+   "maxOut": 262144,
+   "name": "Seed 2.2 Turbo",
+   "out": 2.23823,
+   "p": "volcengine",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-15"
+  },
+  {
    "cr": 0.02375,
    "ctx": 131072,
    "efforts": [
@@ -17070,24 +17218,24 @@
    "upd": "2026-06-23"
   },
   {
-   "cr": 0.17812,
+   "cr": 0.02238,
    "ctx": 1048576,
    "efforts": [
     "none",
     "low",
-    "medium",
-    "high"
+    "high",
+    "max"
    ],
    "id": "doubao-seed-evolving",
-   "in": 0.8906,
+   "in": 0.44765,
    "k": "doubao-seed-evolving",
    "maxOut": 262144,
    "name": "Seed Evolving",
-   "out": 4.45301,
+   "out": 2.23823,
    "p": "volcengine",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-05"
+   "upd": "2026-12-16"
   },
   {
    "ctx": 4000,
@@ -18342,5 +18490,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-15T15:44:59.361Z"
+ "updatedAt": "2026-12-15T18:48:29.632Z"
 }
