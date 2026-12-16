@@ -1132,7 +1132,7 @@
    "id": "qwen-plus-character",
    "in": 0.115,
    "k": "qwen-plus-character",
-   "maxOut": 4096,
+   "maxOut": 32768,
    "name": "Qwen Plus Character",
    "out": 0.287,
    "p": "alibaba-cn",
@@ -1586,6 +1586,26 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-09-10"
+  },
+  {
+   "cr": 0.005987,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "vanchin/deepseek-v4.1-flash-1214",
+   "in": 0.299373,
+   "k": "deepseek-v4-1-flash-1214",
+   "maxOut": 393216,
+   "name": "vanchin/deepseek-v4.1-flash-1214",
+   "out": 1.197492,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.037453,
@@ -7642,7 +7662,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.003,
+   "cr": 0.01,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7651,11 +7671,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.15,
+   "in": 0.036,
    "k": "deepseek-flash-latest",
-   "maxOut": 393216,
+   "maxOut": 943718,
    "name": "DeepSeek Flash Latest",
-   "out": 0.6,
+   "out": 0.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8916,11 +8936,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.78599,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5082,
+   "out": 1.5594,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9007,7 +9027,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.003,
+   "cr": 0.01,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9016,11 +9036,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "in": 0.15,
+   "in": 0.036,
    "k": "deepseek-v4-1-flash-1214",
-   "maxOut": 393216,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.6,
+   "out": 0.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9724,6 +9744,19 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2026-04-16"
+  },
+  {
+   "ctx": 32000,
+   "id": "juice/juice-1",
+   "in": 4,
+   "k": "juice-1",
+   "maxOut": 32000,
+   "name": "Juice 1",
+   "out": 22,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-12-04"
   },
   {
    "cr": 0.04,
@@ -11930,11 +11963,12 @@
    "upd": "2026-02-03"
   },
   {
+   "cr": 0.07,
    "ctx": 262144,
    "id": "qwen/qwen3-next-80b-a3b-instruct",
-   "in": 0.09,
+   "in": 0.1,
    "k": "qwen3-next-80b-a3b-instruct",
-   "maxOut": 16384,
+   "maxOut": 32768,
    "name": "Qwen3-Next 80B-A3B Instruct",
    "out": 1.1,
    "p": "openrouter",
@@ -11942,14 +11976,14 @@
    "src": "models.dev"
   },
   {
-   "cr": 0.11,
+   "cr": 0.1,
    "ctx": 262144,
    "id": "qwen/qwen3-vl-235b-a22b-instruct",
-   "in": 0.2,
+   "in": 0.21,
    "k": "qwen3-vl-235b-a22b-instruct",
-   "maxOut": 16384,
+   "maxOut": 32768,
    "name": "Qwen3 VL 235B A22B Instruct",
-   "out": 0.88,
+   "out": 1.9,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -13263,6 +13297,21 @@
    "upd": "2025-12-08"
   },
   {
+   "cr": 0.08,
+   "ctx": 202752,
+   "id": "z-ai/glm-4.7",
+   "in": 0.4,
+   "k": "glm-4-7",
+   "maxOut": 131072,
+   "name": "GLM-4.7",
+   "out": 1.75,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2025-12-22"
+  },
+  {
    "ctx": 131072,
    "id": "z-ai/glm-4.7-flash",
    "in": 0.0605,
@@ -13307,14 +13356,14 @@
    "upd": "2026-03-15"
   },
   {
-   "cr": 0.26,
+   "cr": 0.17446,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 1.4,
+   "in": 0.9394,
    "k": "glm-5-1",
    "maxOut": 131072,
    "name": "GLM-5.1",
-   "out": 4.4,
+   "out": 2.9524,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17020,46 +17069,6 @@
    "upd": "2026-08-26"
   },
   {
-   "cr": 0.00298,
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "low",
-    "high",
-    "max"
-   ],
-   "id": "deepseek-v4-1-flash-1214-261214",
-   "in": 0.14922,
-   "k": "deepseek-v4-1-flash-1214-261214",
-   "maxOut": 393216,
-   "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.59686,
-   "p": "volcengine",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-12-14"
-  },
-  {
-   "cr": 0.00239,
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "low",
-    "high",
-    "max"
-   ],
-   "id": "deepseek-v4-1-flash-1214-economy-261214",
-   "in": 0.11937,
-   "k": "deepseek-v4-1-flash-1214-economy-261214",
-   "maxOut": 393216,
-   "name": "DeepSeek V4.1 Flash 1214 Economy",
-   "out": 0.47749,
-   "p": "volcengine",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-12-14"
-  },
-  {
    "cr": 0.00299,
    "ctx": 1048576,
    "efforts": [
@@ -17100,6 +17109,26 @@
    "upd": "2026-10-17"
   },
   {
+   "cr": 0.00298,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4-1-flash-261214",
+   "in": 0.14922,
+   "k": "deepseek-v4-1-flash-261214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.59686,
+   "p": "volcengine",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.0024,
    "ctx": 1048576,
    "efforts": [
@@ -17118,6 +17147,26 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-17"
+  },
+  {
+   "cr": 0.00239,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4-1-flash-economy-261214",
+   "in": 0.11937,
+   "k": "deepseek-v4-1-flash-economy-261214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214 Economy",
+   "out": 0.47749,
+   "p": "volcengine",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.01484,
@@ -18592,5 +18641,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-16T15:43:43.487Z"
+ "updatedAt": "2026-12-16T18:43:57.954Z"
 }
