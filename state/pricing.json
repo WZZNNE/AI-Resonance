@@ -4076,6 +4076,26 @@
    "upd": "2026-10-17"
   },
   {
+   "cr": 0.0015,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+   "in": 0.075,
+   "k": "deepseek-v4p1-flash-1214-spot",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash 1214 Spot",
+   "out": 0.3,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.0075,
    "ctx": 1048576,
    "efforts": [
@@ -4109,6 +4129,26 @@
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1214 (US)",
    "out": 0.75,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
+   "cr": 0.001875,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+   "in": 0.09375,
+   "k": "deepseek-v4p1-flash-1214-us-spot",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash 1214 Spot (US)",
+   "out": 0.375,
    "p": "fireworks-ai",
    "reasoning": true,
    "src": "models.dev",
@@ -8868,7 +8908,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.22,
+   "cr": 0.23,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8876,11 +8916,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.60178,
+   "in": 0.49024,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5028,
+   "out": 1.5027,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8927,7 +8967,7 @@
    "upd": "2026-09-10"
   },
   {
-   "cr": 0.01,
+   "cr": 0.0025,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8936,11 +8976,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1017",
-   "in": 0.036,
+   "in": 0.045,
    "k": "deepseek-v4-1-flash-1017",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017",
-   "out": 0.5,
+   "out": 0.25,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9440,14 +9480,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.03825,
+   "cr": 0.045,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.0765,
+   "in": 0.09,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.2295,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9859,27 +9899,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-09"
-  },
-  {
-   "ctx": 1048576,
-   "efforts": [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max"
-   ],
-   "id": "meta/muse-ember-1.1:free",
-   "in": 0,
-   "k": "muse-ember-1-1",
-   "maxOut": 524288,
-   "name": "Muse Ember 1.1 (free)",
-   "out": 0,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-12-08"
   },
   {
    "cr": 0.02,
@@ -12087,14 +12106,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.878,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16675,6 +16694,26 @@
    "upd": "2026-10-17"
   },
   {
+   "cr": 0.0048,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "in": 0.24,
+   "k": "deepseek-v4-1-flash-1214",
+   "maxOut": 384000,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 0.96,
+   "p": "togetherai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-14"
+  },
+  {
    "cr": 0.06,
    "ctx": 262144,
    "efforts": [
@@ -18531,5 +18570,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-16T03:43:22.674Z"
+ "updatedAt": "2026-12-16T06:44:35.164Z"
 }
