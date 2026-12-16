@@ -8908,7 +8908,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.23,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8916,11 +8916,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.49024,
+   "in": 0.888188,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5027,
+   "out": 1.5082,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9899,6 +9899,28 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-09"
+  },
+  {
+   "cr": 0.002,
+   "ctx": 1048576,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "meta/muse-ember-1.1",
+   "in": 0.07,
+   "k": "muse-ember-1-1",
+   "maxOut": 524288,
+   "name": "Muse Ember 1.1",
+   "out": 0.35,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-08"
   },
   {
    "cr": 0.02,
@@ -12004,14 +12026,14 @@
    "upd": "2026-02-23"
   },
   {
-   "cr": 0.05,
+   "cr": 0.0325,
    "ctx": 262144,
    "id": "qwen/qwen3.5-35b-a3b",
-   "in": 0.15,
+   "in": 0.065,
    "k": "qwen3-5-35b-a3b",
-   "maxOut": 65536,
+   "maxOut": 131072,
    "name": "Qwen3.5 35B-A3B",
-   "out": 1,
+   "out": 0.75,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13285,14 +13307,14 @@
    "upd": "2026-03-15"
   },
   {
-   "cr": 0.17446,
+   "cr": 0.26,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 0.9394,
+   "in": 1.4,
    "k": "glm-5-1",
    "maxOut": 131072,
    "name": "GLM-5.1",
-   "out": 2.9524,
+   "out": 4.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -18570,5 +18592,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-16T09:43:53.545Z"
+ "updatedAt": "2026-12-16T12:43:38.112Z"
 }
