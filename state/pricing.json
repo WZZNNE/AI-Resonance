@@ -3356,7 +3356,7 @@
    "upd": "2026-11-20"
   },
   {
-   "cr": 0.024,
+   "cr": 0.027,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -3367,11 +3367,11 @@
     "max"
    ],
    "id": "thinkingmachines/Inkling-2-Small",
-   "in": 0.24,
+   "in": 0.27,
    "k": "inkling-2-small",
    "maxOut": 262144,
    "name": "Inkling 2 Small",
-   "out": 0.8,
+   "out": 0.9,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3821,6 +3821,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-19"
+  },
+  {
+   "cr": 0.05,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "accounts/fireworks/models/minimax-m4",
+   "in": 0.8,
+   "k": "minimax-m4",
+   "maxOut": 262144,
+   "name": "MiniMax-M4",
+   "out": 3.1,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-03"
   },
   {
    "cr": 0.15,
@@ -8928,7 +8949,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.22,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8936,11 +8957,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.62375,
+   "in": 0.888188,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5086,
+   "out": 1.5082,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9500,14 +9521,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.03825,
+   "cr": 0.045,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.0765,
+   "in": 0.09,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.2295,
+   "out": 0.27,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10574,7 +10595,7 @@
   },
   {
    "budget": {},
-   "cr": 0.1,
+   "cr": 0.06,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -10582,11 +10603,11 @@
     "high"
    ],
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
-   "in": 0.5,
+   "in": 0.3,
    "k": "nemotron-3-ultra-550b-a55b",
-   "maxOut": 16384,
+   "maxOut": 128000,
    "name": "Nemotron 3 Ultra 550B A55B",
-   "out": 2.2,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12332,22 +12353,6 @@
    "upd": "2026-08-26"
   },
   {
-   "budget": {},
-   "cr": 0.03,
-   "ctx": 262144,
-   "id": "qwen/qwen3.8-flash-next",
-   "in": 0.15,
-   "k": "qwen3-8-flash-next",
-   "maxOut": 32768,
-   "name": "Qwen3.8 Flash Next",
-   "out": 0.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-08-27"
-  },
-  {
    "cr": 0.25,
    "ctx": 1000000,
    "cw": 2.5,
@@ -12407,7 +12412,6 @@
    "upd": "2026-09-17"
   },
   {
-   "cr": 0.0012,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -12416,11 +12420,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b",
-   "in": 0.024,
+   "in": 0.02,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B-A3B",
-   "out": 0.144,
+   "out": 0.15,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13356,14 +13360,14 @@
    "upd": "2026-03-15"
   },
   {
-   "cr": 0.17446,
+   "cr": 0.26,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 0.9394,
+   "in": 1.4,
    "k": "glm-5-1",
    "maxOut": 131072,
    "name": "GLM-5.1",
-   "out": 2.9524,
+   "out": 4.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -18641,5 +18645,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-17T03:43:56.486Z"
+ "updatedAt": "2026-12-17T06:44:42.316Z"
 }
