@@ -763,6 +763,26 @@
    "upd": "2026-09-10"
   },
   {
+   "cr": 0.005969,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "deepseek-v4.1-flash-1214",
+   "in": 0.298429,
+   "k": "deepseek-v4-1-flash-1214",
+   "maxOut": 393216,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "out": 1.193717,
+   "p": "alibaba-cn",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-14"
+  },
+  {
    "budget": {
     "max": 131072
    },
@@ -3278,7 +3298,7 @@
    "upd": "2026-11-16"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.05,
    "ctx": 262144,
    "efforts": [
     "low",
@@ -3286,11 +3306,11 @@
     "xhigh"
    ],
    "id": "RadixArk/DaisyRose-27B",
-   "in": 0.15,
+   "in": 0.2,
    "k": "daisyrose-27b",
    "maxOut": 262144,
    "name": "DaisyRose-27B",
-   "out": 1.875,
+   "out": 2.5,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -3356,7 +3376,7 @@
    "upd": "2026-11-20"
   },
   {
-   "cr": 0.027,
+   "cr": 0.03,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -3367,37 +3387,15 @@
     "max"
    ],
    "id": "thinkingmachines/Inkling-2-Small",
-   "in": 0.27,
+   "in": 0.3,
    "k": "inkling-2-small",
    "maxOut": 262144,
    "name": "Inkling 2 Small",
-   "out": 0.9,
+   "out": 1,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-12"
-  },
-  {
-   "cr": 0.1,
-   "ctx": 524288,
-   "efforts": [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "max"
-   ],
-   "id": "thinkingmachines/Inkling-Small",
-   "in": 0.45,
-   "k": "inkling-small",
-   "maxOut": 524288,
-   "name": "Inkling Small",
-   "out": 1.2,
-   "p": "deepinfra",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-07-30"
   },
   {
    "cr": 0.0028,
@@ -5904,7 +5902,7 @@
    "upd": "2026-08-26"
   },
   {
-   "cr": 0.14,
+   "cr": 0.18,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -6227,7 +6225,7 @@
    "upd": "2026-07-20"
   },
   {
-   "ctx": 128000,
+   "ctx": 8192,
    "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
    "in": 0,
    "k": "llama-3-1-nemotron-safety-guard-8b-v3",
@@ -6290,20 +6288,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-10-23"
-  },
-  {
-   "ctx": 131072,
-   "id": "nvidia/nemotron-3.5-content-safety",
-   "in": 0,
-   "k": "nemotron-3-5-content-safety",
-   "maxOut": 8192,
-   "name": "Nemotron 3.5 Content Safety",
-   "out": 0,
-   "p": "nvidia",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-06-02"
   },
   {
    "ctx": 262144,
@@ -8057,7 +8041,7 @@
    "upd": "2026-07-08"
   },
   {
-   "cr": 0.02,
+   "cr": 0.041,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -8065,11 +8049,11 @@
     "max"
    ],
    "id": "~z-ai/glm-flash-latest",
-   "in": 0.074,
+   "in": 0.042,
    "k": "glm-flash-latest",
-   "maxOut": 131072,
+   "maxOut": 943718,
    "name": "GLM Flash Latest",
-   "out": 0.24,
+   "out": 0.184,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8977,11 +8961,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.84347,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5082,
+   "out": 1.5381,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9028,7 +9012,7 @@
    "upd": "2026-09-10"
   },
   {
-   "cr": 0.0025,
+   "cr": 0.002,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9037,11 +9021,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1017",
-   "in": 0.045,
+   "in": 0.1,
    "k": "deepseek-v4-1-flash-1017",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017",
-   "out": 0.25,
+   "out": 0.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10232,7 +10216,7 @@
   },
   {
    "cr": 0.05,
-   "ctx": 1000000,
+   "ctx": 1048576,
    "efforts": [
     "low",
     "medium",
@@ -10292,6 +10276,44 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-12-02"
+  },
+  {
+   "cr": 0.0125,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "mistralai/mistral-5-flash",
+   "in": 0.105,
+   "k": "mistral-5-flash",
+   "maxOut": 262144,
+   "name": "Mistral 5 Flash",
+   "out": 0.3,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-17"
+  },
+  {
+   "cr": 0.00625,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "mistralai/mistral-5-nano",
+   "in": 0.0525,
+   "k": "mistral-5-nano",
+   "maxOut": 262144,
+   "name": "Mistral 5 Nano",
+   "out": 0.15,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-17"
   },
   {
    "cr": 0.05,
@@ -12316,7 +12338,7 @@
    "upd": "2026-08-12"
   },
   {
-   "cr": 0.0175,
+   "cr": 0.018,
    "ctx": 1024000,
    "efforts": [
     "none",
@@ -12325,11 +12347,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen3.8-27b",
-   "in": 0.035,
+   "in": 0.04,
    "k": "qwen3-8-27b",
-   "maxOut": 131072,
+   "maxOut": 65536,
    "name": "Qwen3.8 27B",
-   "out": 1.5,
+   "out": 1.35,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12492,7 +12514,7 @@
    "upd": "2026-11-16"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.05,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -12501,11 +12523,11 @@
     "xhigh"
    ],
    "id": "radixark/daisyrose-27b",
-   "in": 0.15,
+   "in": 0.2,
    "k": "daisyrose-27b",
    "maxOut": 262144,
    "name": "DaisyRose-27B",
-   "out": 1.875,
+   "out": 2.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12983,28 +13005,6 @@
    "upd": "2026-11-12"
   },
   {
-   "cr": 0.1,
-   "ctx": 524288,
-   "efforts": [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "max"
-   ],
-   "id": "thinkingmachines/inkling-small",
-   "in": 0.45,
-   "k": "inkling-small",
-   "maxOut": 262144,
-   "name": "Inkling Small",
-   "out": 1.2,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-07-30"
-  },
-  {
    "alwaysOn": true,
    "cr": 0.02,
    "ctx": 131072,
@@ -13448,7 +13448,7 @@
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.02,
+   "cr": 0.041,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -13456,11 +13456,11 @@
     "max"
    ],
    "id": "z-ai/glm-5.3-flash",
-   "in": 0.074,
+   "in": 0.042,
    "k": "glm-5-3-flash",
    "maxOut": 131072,
    "name": "GLM-5.3-Flash",
-   "out": 0.24,
+   "out": 0.184,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -18665,5 +18665,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-17T15:43:48.565Z"
+ "updatedAt": "2026-12-17T18:44:01.738Z"
 }
