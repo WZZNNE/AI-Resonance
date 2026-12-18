@@ -2678,6 +2678,21 @@
    "upd": "2026-11-05"
   },
   {
+   "cr": 0.024,
+   "ctx": 131072,
+   "id": "inclusionAI/LingSante-3.1-air-VL",
+   "in": 0.12,
+   "k": "lingsante-3-1-air-vl",
+   "maxOut": 32768,
+   "name": "LingSante 3.1 Air VL",
+   "out": 0.36,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-11-19"
+  },
+  {
    "ctx": 131072,
    "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
    "in": 0.1,
@@ -2748,6 +2763,19 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-08-10"
+  },
+  {
+   "ctx": 16384,
+   "id": "microsoft/phi-4",
+   "in": 0.07,
+   "k": "phi-4",
+   "maxOut": 16384,
+   "name": "Phi-4",
+   "out": 0.14,
+   "p": "deepinfra",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2024-12-12"
   },
   {
    "alwaysOn": true,
@@ -3398,6 +3426,28 @@
    "upd": "2026-11-12"
   },
   {
+   "cr": 0.1,
+   "ctx": 524288,
+   "efforts": [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "max"
+   ],
+   "id": "thinkingmachines/Inkling-Small",
+   "in": 0.45,
+   "k": "inkling-small",
+   "maxOut": 524288,
+   "name": "Inkling Small",
+   "out": 1.2,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-07-30"
+  },
+  {
    "cr": 0.0028,
    "ctx": 1048576,
    "id": "XiaomiMiMo/MiMo-V2.6-Flash",
@@ -3963,11 +4013,30 @@
     "high",
     "max"
    ],
+   "id": "accounts/fireworks/models/ultramarine-1-flash",
+   "in": 0.15,
+   "k": "ultramarine-1-flash",
+   "maxOut": 131072,
+   "name": "Ultramarine 1 Flash",
+   "out": 0.5,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-12"
+  },
+  {
+   "cr": 0.03,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
    "id": "accounts/fireworks/models/ultramarine-1-flash-us",
    "in": 0.15,
    "k": "ultramarine-1-flash-us",
    "maxOut": 131072,
-   "name": "Ultramarine 1 Flash",
+   "name": "Ultramarine 1 Flash (legacy -us ID)",
    "out": 0.5,
    "p": "fireworks-ai",
    "reasoning": true,
@@ -4852,6 +4921,27 @@
    "upd": "2026-06-01"
   },
   {
+   "cr": 0.0075,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/minimax-m3p1-flash-spot",
+   "in": 0.075,
+   "k": "minimax-m3p1-flash-spot",
+   "maxOut": 524288,
+   "name": "MiniMax-M3.1-Flash Spot",
+   "out": 0.3,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-19"
+  },
+  {
    "cr": 0.075,
    "ctx": 1048576,
    "efforts": [
@@ -4976,6 +5066,19 @@
    "upd": "2026-04-21"
   },
   {
+   "ctx": 65536,
+   "id": "gemini-2.5-flash-image",
+   "in": 0.3,
+   "k": "gemini-2-5-flash-image",
+   "maxOut": 32768,
+   "name": "Nano Banana",
+   "out": 2.5,
+   "p": "google",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2025-10-02"
+  },
+  {
    "budget": {
     "max": 24576,
     "min": 512
@@ -5030,6 +5133,26 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-05-28"
+  },
+  {
+   "cr": 0.025,
+   "ctx": 1048576,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high"
+   ],
+   "id": "gemini-3.1-flash-lite",
+   "in": 0.25,
+   "k": "gemini-3-1-flash-lite",
+   "maxOut": 65536,
+   "name": "Gemini 3.1 Flash Lite",
+   "out": 1.5,
+   "p": "google",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-05-07"
   },
   {
    "ctx": 65536,
@@ -5274,6 +5397,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-07-21"
+  },
+  {
+   "cr": 0.075,
+   "ctx": 1048576,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "gemini-helium",
+   "in": 1.5,
+   "k": "gemini-helium",
+   "maxOut": 65536,
+   "name": "Gemini Helium",
+   "out": 7.5,
+   "p": "google",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-18"
   },
   {
    "cr": 0.2,
@@ -5792,7 +5936,7 @@
    "id": "mistral-5-flash",
    "in": 0.21,
    "k": "mistral-5-flash",
-   "maxOut": 262144,
+   "maxOut": 256000,
    "name": "Mistral 5 Flash",
    "out": 0.6,
    "p": "mistral",
@@ -5811,7 +5955,7 @@
    "id": "mistral-5-nano",
    "in": 0.105,
    "k": "mistral-5-nano",
-   "maxOut": 262144,
+   "maxOut": 256000,
    "name": "Mistral 5 Nano",
    "out": 0.3,
    "p": "mistral",
@@ -7851,7 +7995,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.011,
+   "cr": 0.0135,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -7862,9 +8006,9 @@
    "id": "~deepseek/deepseek-flash-latest",
    "in": 0.034,
    "k": "deepseek-flash-latest",
-   "maxOut": 393216,
+   "maxOut": 943718,
    "name": "DeepSeek Flash Latest",
-   "out": 0.5,
+   "out": 0.55,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -7933,7 +8077,6 @@
   {
    "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
@@ -7953,8 +8096,8 @@
   {
    "cr": 0.075,
    "ctx": 1048576,
-   "cw": 0.083333,
    "efforts": [
+    "minimal",
     "low",
     "medium",
     "high",
@@ -7963,7 +8106,7 @@
    "id": "~google/gemini-flash-latest",
    "in": 1.5,
    "k": "gemini-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 65536,
    "name": "Gemini Flash Latest",
    "out": 7.5,
    "p": "openrouter",
@@ -7974,8 +8117,29 @@
   {
    "cr": 0.075,
    "ctx": 1048576,
-   "cw": 0.083333,
    "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "~google/gemini-helium-latest",
+   "in": 1.5,
+   "k": "gemini-helium-latest",
+   "maxOut": 65536,
+   "name": "Gemini Helium Latest",
+   "out": 7.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-18"
+  },
+  {
+   "cr": 0.075,
+   "ctx": 1048576,
+   "efforts": [
+    "minimal",
     "low",
     "medium",
     "high",
@@ -7984,7 +8148,7 @@
    "id": "~google/gemini-hydrogen-latest",
    "in": 1.5,
    "k": "gemini-hydrogen-latest",
-   "maxOut": 943718,
+   "maxOut": 65536,
    "name": "Gemini Hydrogen Latest",
    "out": 7.5,
    "p": "openrouter",
@@ -7995,7 +8159,6 @@
   {
    "cr": 0.15,
    "ctx": 1048576,
-   "cw": 0.083333,
    "efforts": [
     "low",
     "medium",
@@ -8016,7 +8179,6 @@
   {
    "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
@@ -8961,11 +9123,11 @@
   {
    "ctx": 163840,
    "id": "deepseek/deepseek-chat",
-   "in": 0.32,
+   "in": 0.2574,
    "k": "deepseek-chat",
-   "maxOut": 16384,
+   "maxOut": 16000,
    "name": "DeepSeek Chat",
-   "out": 0.89,
+   "out": 1.0287,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -9125,7 +9287,7 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.881228,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
@@ -9216,7 +9378,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.011,
+   "cr": 0.0135,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9227,9 +9389,9 @@
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "in": 0.034,
    "k": "deepseek-v4-1-flash-1214",
-   "maxOut": 393216,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.5,
+   "out": 0.55,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9507,7 +9669,6 @@
   {
    "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
@@ -9527,7 +9688,6 @@
   {
    "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.375,
    "efforts": [
     "low",
     "medium",
@@ -9547,7 +9707,6 @@
   {
    "cr": 0.075,
    "ctx": 1048576,
-   "cw": 0.083333,
    "efforts": [
     "low",
     "medium",
@@ -9568,7 +9727,6 @@
   {
    "cr": 0.15,
    "ctx": 1048576,
-   "cw": 0.083333,
    "efforts": [
     "low",
     "medium",
@@ -9585,6 +9743,27 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-18"
+  },
+  {
+   "cr": 0.075,
+   "ctx": 1048576,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "google/gemini-helium",
+   "in": 1.5,
+   "k": "gemini-helium",
+   "maxOut": 65536,
+   "name": "Gemini Helium",
+   "out": 7.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-18"
   },
   {
    "ctx": 65536,
@@ -10165,7 +10344,7 @@
    "upd": "2026-12-08"
   },
   {
-   "cr": 0.02,
+   "cr": 0.04,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -10174,11 +10353,11 @@
     "xhigh"
    ],
    "id": "meta/muse-glimmer-30b",
-   "in": 0.13,
+   "in": 0.3,
    "k": "muse-glimmer-30b",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Muse Glimmer 30B",
-   "out": 0.9,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10713,6 +10892,21 @@
    "upd": "2026-11-02"
   },
   {
+   "cr": 0.012,
+   "ctx": 262144,
+   "id": "nex-agi/nex-ic",
+   "in": 0.6,
+   "k": "nex-ic",
+   "maxOut": 235929,
+   "name": "Nex-IC",
+   "out": 2.4,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-17"
+  },
+  {
    "cr": 0.2,
    "ctx": 131072,
    "id": "nousresearch/hermes-4-405b",
@@ -10816,14 +11010,14 @@
    "upd": "2026-06-04"
   },
   {
-   "cr": 0.006,
-   "ctx": 1048576,
+   "cr": 0.01,
+   "ctx": 262144,
    "id": "nvidia/nemotron-3.5-lightning",
-   "in": 0.03,
+   "in": 0.02,
    "k": "nemotron-3-5-lightning",
-   "maxOut": 262144,
+   "maxOut": 65536,
    "name": "Nemotron 3.5 Lightning 30B A3B",
-   "out": 0.15,
+   "out": 0.096,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -16298,6 +16492,18 @@
    "upd": "2026-05-09"
   },
   {
+   "cr": 0.10427,
+   "id": "stepaudio-3-chat",
+   "in": 0.4022,
+   "k": "stepaudio-3-chat",
+   "name": "StepAudio 3 Chat",
+   "out": 3.2772,
+   "p": "stepfun",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-12-18"
+  },
+  {
    "cr": 0.145,
    "ctx": 1000000,
    "efforts": [
@@ -16592,6 +16798,25 @@
    "upd": "2026-11-24"
   },
   {
+   "cr": 0.033,
+   "ctx": 256000,
+   "efforts": [
+    "none",
+    "low",
+    "high"
+   ],
+   "id": "hy3",
+   "in": 0.132,
+   "k": "hy3",
+   "maxOut": 128000,
+   "name": "Hy3",
+   "out": 0.528,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-07-06"
+  },
+  {
    "cr": 0.042,
    "ctx": 1048576,
    "efforts": [
@@ -16626,6 +16851,51 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-16"
+  },
+  {
+   "cr": 0.145,
+   "ctx": 262144,
+   "id": "kimi-k2.6",
+   "in": 0.858,
+   "k": "kimi-k2-6",
+   "maxOut": 262144,
+   "name": "Kimi K2.6",
+   "out": 3.566,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-04-20"
+  },
+  {
+   "alwaysOn": true,
+   "cr": 0.19,
+   "ctx": 262144,
+   "id": "kimi-k2.7-code",
+   "in": 0.95,
+   "k": "kimi-k2-7-code",
+   "maxOut": 262144,
+   "name": "Kimi K2.7 Code",
+   "out": 4,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-06-12"
+  },
+  {
+   "alwaysOn": true,
+   "cr": 0.38,
+   "ctx": 262144,
+   "id": "kimi-k2.7-code-highspeed",
+   "in": 1.9,
+   "k": "kimi-k2-7-code-highspeed",
+   "maxOut": 262144,
+   "name": "Kimi K2.7 Code Highspeed",
+   "out": 8,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-06-12"
   },
   {
    "cr": 0.25,
@@ -16835,6 +17105,25 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-01"
+  },
+  {
+   "cr": 0.05,
+   "ctx": 1000000,
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "id": "step-5-preview",
+   "in": 1,
+   "k": "step-5-preview",
+   "maxOut": 65536,
+   "name": "Step 5 Preview",
+   "out": 2.7,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-09-20"
   },
   {
    "cr": 0.006,
@@ -17278,7 +17567,7 @@
    "p": "volcengine",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-12-15"
+   "upd": "2026-12-16"
   },
   {
    "cr": 0.00299,
@@ -17558,7 +17847,7 @@
    "p": "volcengine",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-12-15"
+   "upd": "2026-12-16"
   },
   {
    "cr": 0.02383,
@@ -18866,5 +19155,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-18T15:43:34.496Z"
+ "updatedAt": "2026-12-18T18:43:49.167Z"
 }
