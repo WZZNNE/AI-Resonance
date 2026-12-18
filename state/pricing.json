@@ -8903,11 +8903,11 @@
   {
    "ctx": 163840,
    "id": "deepseek/deepseek-chat",
-   "in": 0.2574,
+   "in": 0.32,
    "k": "deepseek-chat",
-   "maxOut": 16000,
+   "maxOut": 16384,
    "name": "DeepSeek Chat",
-   "out": 1.0287,
+   "out": 0.89,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -9067,11 +9067,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.84347,
+   "in": 0.888188,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5381,
+   "out": 1.5082,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9631,14 +9631,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.045,
+   "cr": 0.03825,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.09,
+   "in": 0.0765,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.27,
+   "out": 0.2295,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10149,27 +10149,6 @@
    "upd": "2026-08-05"
   },
   {
-   "cr": 0.002,
-   "ctx": 1048576,
-   "efforts": [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh"
-   ],
-   "id": "meta/muse-spark-1.2-contributor",
-   "in": 0.1,
-   "k": "muse-spark-1-2-contributor",
-   "maxOut": 943718,
-   "name": "Muse Spark 1.2 Contributor",
-   "out": 0.2,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-08-21"
-  },
-  {
    "cr": 0.15,
    "ctx": 1048576,
    "efforts": [
@@ -10186,28 +10165,6 @@
    "maxOut": 131072,
    "name": "Muse Spark 1.3",
    "out": 4.25,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-09-02"
-  },
-  {
-   "cr": 0.002,
-   "ctx": 1048576,
-   "efforts": [
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "xhigh",
-    "max"
-   ],
-   "id": "meta/muse-spark-1.3-contributor",
-   "in": 0.1,
-   "k": "muse-spark-1-3-contributor",
-   "maxOut": 943718,
-   "name": "Muse Spark 1.3 Contributor",
-   "out": 0.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12444,7 +12401,7 @@
    "upd": "2026-08-12"
   },
   {
-   "cr": 0.018,
+   "cr": 0.1,
    "ctx": 1024000,
    "efforts": [
     "none",
@@ -12453,11 +12410,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen3.8-27b",
-   "in": 0.04,
+   "in": 0.45,
    "k": "qwen3-8-27b",
-   "maxOut": 65536,
+   "maxOut": 131072,
    "name": "Qwen3.8 27B",
-   "out": 1.35,
+   "out": 3,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13046,7 +13003,7 @@
    "upd": "2026-07-15"
   },
   {
-   "cr": 0.015,
+   "cr": 0.012,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -13057,11 +13014,11 @@
     "max"
    ],
    "id": "thinkingmachines/inkling-2-mini",
-   "in": 0.075,
+   "in": 0.06,
    "k": "inkling-2-mini",
    "maxOut": 65536,
    "name": "Inkling 2 Mini",
-   "out": 0.3,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13425,21 +13382,6 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2025-12-08"
-  },
-  {
-   "cr": 0.08,
-   "ctx": 202752,
-   "id": "z-ai/glm-4.7",
-   "in": 0.4,
-   "k": "glm-4-7",
-   "maxOut": 131072,
-   "name": "GLM-4.7",
-   "out": 1.75,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-12-22"
   },
   {
    "ctx": 131072,
@@ -18771,5 +18713,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-18T00:48:16.253Z"
+ "updatedAt": "2026-12-18T03:43:47.308Z"
 }
