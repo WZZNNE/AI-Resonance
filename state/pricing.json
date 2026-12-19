@@ -8008,7 +8008,7 @@
    "k": "deepseek-flash-latest",
    "maxOut": 943718,
    "name": "DeepSeek Flash Latest",
-   "out": 0.6,
+   "out": 0.75,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8215,7 +8215,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.135,
+   "cr": 0.155,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8224,11 +8224,11 @@
     "max"
    ],
    "id": "~moonshotai/kimi-pro-latest",
-   "in": 1.35,
+   "in": 0.207,
    "k": "kimi-pro-latest",
-   "maxOut": 943718,
+   "maxOut": 693000,
    "name": "Kimi Pro Latest",
-   "out": 6.75,
+   "out": 8.1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9122,11 +9122,11 @@
   {
    "ctx": 163840,
    "id": "deepseek/deepseek-chat",
-   "in": 0.32,
+   "in": 0.2574,
    "k": "deepseek-chat",
-   "maxOut": 16384,
+   "maxOut": 16000,
    "name": "DeepSeek Chat",
-   "out": 0.89,
+   "out": 1.0287,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -9390,7 +9390,7 @@
    "k": "deepseek-v4-1-flash-1214",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.6,
+   "out": 0.75,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9861,14 +9861,13 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.04,
    "ctx": 131072,
    "id": "google/gemma-3-27b-it",
    "in": 0.08,
    "k": "gemma-3-27b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 27B IT",
-   "out": 0.45,
+   "out": 0.16,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -10851,7 +10850,7 @@
    "upd": "2026-07-16"
   },
   {
-   "cr": 0.135,
+   "cr": 0.155,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -10860,11 +10859,11 @@
     "max"
    ],
    "id": "moonshotai/kimi-k3.1-pro",
-   "in": 1.35,
+   "in": 0.207,
    "k": "kimi-k3-1-pro",
-   "maxOut": 1048576,
+   "maxOut": 770000,
    "name": "Kimi K3.1 Pro",
-   "out": 6.75,
+   "out": 8.1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11972,6 +11971,7 @@
    "upd": "2026-05-05"
   },
   {
+   "cr": 0.0185,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -11979,11 +11979,11 @@
     "high"
    ],
    "id": "openai/gpt-oss-120b",
-   "in": 0.09,
+   "in": 0.037,
    "k": "gpt-oss-120b",
    "maxOut": 131072,
    "name": "GPT OSS 120B",
-   "out": 0.36,
+   "out": 0.17,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12165,6 +12165,43 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2025-03-07"
+  },
+  {
+   "cr": 0.01,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "prime-intellect/intellect-4",
+   "in": 0.1,
+   "k": "intellect-4",
+   "maxOut": 131072,
+   "name": "INTELLECT-4",
+   "out": 0.4,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-19"
+  },
+  {
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "prime-intellect/intellect-4:free",
+   "in": 0,
+   "k": "intellect-4",
+   "maxOut": 131072,
+   "name": "INTELLECT-4 (free)",
+   "out": 0,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-19"
   },
   {
    "cr": 0.0375,
@@ -13691,14 +13728,14 @@
    "upd": "2026-01-19"
   },
   {
-   "cr": 0.2,
+   "cr": 0.12,
    "ctx": 204800,
    "id": "z-ai/glm-5",
-   "in": 1,
+   "in": 0.6,
    "k": "glm-5",
-   "maxOut": 131072,
+   "maxOut": 128000,
    "name": "GLM-5",
-   "out": 3.2,
+   "out": 1.92,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13706,29 +13743,14 @@
    "upd": "2026-02-12"
   },
   {
-   "cr": 0.24,
-   "ctx": 202752,
-   "id": "z-ai/glm-5-turbo",
-   "in": 1.2,
-   "k": "glm-5-turbo",
-   "maxOut": 131072,
-   "name": "GLM-5-Turbo",
-   "out": 4,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-03-15"
-  },
-  {
-   "cr": 0.26,
+   "cr": 0.17014,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 1.4,
+   "in": 0.94,
    "k": "glm-5-1",
-   "maxOut": 131072,
+   "maxOut": 65535,
    "name": "GLM-5.1",
-   "out": 4.4,
+   "out": 2.95,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19174,5 +19196,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-19T03:43:44.968Z"
+ "updatedAt": "2026-12-19T06:43:30.500Z"
 }
