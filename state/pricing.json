@@ -7995,7 +7995,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.0165,
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8004,11 +8004,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.034,
+   "in": 0.15,
    "k": "deepseek-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 393216,
    "name": "DeepSeek Flash Latest",
-   "out": 0.75,
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9377,7 +9377,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.0165,
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9386,11 +9386,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "in": 0.034,
+   "in": 0.15,
    "k": "deepseek-v4-1-flash-1214",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.75,
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10341,6 +10341,26 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-08"
+  },
+  {
+   "cr": 0.04,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "meta/muse-glimmer-1.5",
+   "in": 0.3,
+   "k": "muse-glimmer-1-5",
+   "maxOut": 943718,
+   "name": "Muse Glimmer 1.5",
+   "out": 1.2,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-18"
   },
   {
    "cr": 0.04,
@@ -12618,14 +12638,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.878,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13188,7 +13208,7 @@
    "id": "stepfun/step-5",
    "in": 1,
    "k": "step-5",
-   "maxOut": 65536,
+   "maxOut": 64000,
    "name": "Step 5",
    "out": 2.7,
    "p": "openrouter",
@@ -19196,5 +19216,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-19T09:43:46.169Z"
+ "updatedAt": "2026-12-19T12:43:29.692Z"
 }
