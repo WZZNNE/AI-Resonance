@@ -8488,14 +8488,14 @@
   },
   {
    "alwaysOn": true,
-   "cr": 0.02574,
+   "cr": 0.03,
    "ctx": 1048576,
    "id": "amazon/ergo-1.0",
-   "in": 0.78,
+   "in": 1,
    "k": "ergo-1-0",
    "maxOut": 131072,
    "name": "Ergo 1.0",
-   "out": 2.34,
+   "out": 3,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10759,13 +10759,14 @@
    "upd": "2025-07-15"
   },
   {
+   "cr": 0.15,
    "ctx": 262144,
    "id": "moonshotai/kimi-k2.5",
-   "in": 0.6,
+   "in": 0.5,
    "k": "kimi-k2-5",
-   "maxOut": 131072,
+   "maxOut": 262144,
    "name": "Kimi K2.5",
-   "out": 3,
+   "out": 2.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12558,14 +12559,14 @@
    "upd": "2026-02-15"
   },
   {
-   "cr": 0.054,
+   "cr": 0.0765,
    "ctx": 262144,
    "id": "qwen/qwen3.5-9b",
-   "in": 0.06,
+   "in": 0.085,
    "k": "qwen3-5-9b",
    "maxOut": 40960,
    "name": "Qwen3.5 9B",
-   "out": 0.088,
+   "out": 0.125,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12646,14 +12647,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.878,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19252,5 +19253,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-20T09:43:38.629Z"
+ "updatedAt": "2026-12-20T12:43:51.257Z"
 }
