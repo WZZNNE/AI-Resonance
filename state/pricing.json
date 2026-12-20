@@ -2746,6 +2746,26 @@
   },
   {
    "cr": 0.04,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+   ],
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "in": 0.3,
+   "k": "muse-glimmer-1-5-30b",
+   "maxOut": 1048576,
+   "name": "Muse Glimmer 1.5",
+   "out": 1.2,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-18"
+  },
+  {
+   "cr": 0.04,
    "ctx": 131072,
    "efforts": [
     "low",
@@ -4455,6 +4475,25 @@
    "maxOut": 131072,
    "name": "GLM 5.3 Flash Spot",
    "out": 0.25,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-08-26"
+  },
+  {
+   "cr": 0.03,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+   "in": 0.15,
+   "k": "glm-5p3-flash-ultrafast",
+   "maxOut": 131072,
+   "name": "GLM 5.3 Flash Ultra-fast",
+   "out": 0.5,
    "p": "fireworks-ai",
    "reasoning": true,
    "src": "models.dev",
@@ -12519,14 +12558,14 @@
    "upd": "2026-02-15"
   },
   {
-   "cr": 0.0765,
+   "cr": 0.054,
    "ctx": 262144,
    "id": "qwen/qwen3.5-9b",
-   "in": 0.085,
+   "in": 0.06,
    "k": "qwen3-5-9b",
    "maxOut": 40960,
    "name": "Qwen3.5 9B",
-   "out": 0.125,
+   "out": 0.088,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12607,14 +12646,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.105,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.117,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.878,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19213,5 +19252,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-20T03:43:53.961Z"
+ "updatedAt": "2026-12-20T06:44:06.459Z"
 }
