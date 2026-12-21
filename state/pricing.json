@@ -8201,7 +8201,7 @@
    "id": "~moonshotai/kimi-pro-latest",
    "in": 0.207,
    "k": "kimi-pro-latest",
-   "maxOut": 693000,
+   "maxOut": 943718,
    "name": "Kimi Pro Latest",
    "out": 8.1,
    "p": "openrouter",
@@ -9249,7 +9249,7 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.881228,
+   "in": 0.888188,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
@@ -9280,7 +9280,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.018,
+   "cr": 0.002,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9289,11 +9289,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.05,
+   "in": 0.13,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.48,
+   "out": 0.59,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9850,14 +9850,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.028125,
+   "cr": 0.0375,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.05625,
+   "in": 0.075,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.16875,
+   "out": 0.225,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10846,7 +10846,7 @@
    "id": "moonshotai/kimi-k3.1-pro",
    "in": 0.207,
    "k": "kimi-k3-1-pro",
-   "maxOut": 770000,
+   "maxOut": 1048576,
    "name": "Kimi K3.1 Pro",
    "out": 8.1,
    "p": "openrouter",
@@ -12551,14 +12551,14 @@
    "upd": "2026-02-15"
   },
   {
-   "cr": 0.0765,
+   "cr": 0.067,
    "ctx": 262144,
    "id": "qwen/qwen3.5-9b",
-   "in": 0.085,
+   "in": 0.075,
    "k": "qwen3-5-9b",
    "maxOut": 40960,
    "name": "Qwen3.5 9B",
-   "out": 0.125,
+   "out": 0.11,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12639,14 +12639,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.878,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12772,7 +12772,7 @@
    "upd": "2026-08-14"
   },
   {
-   "cr": 0.0204,
+   "cr": 0.01632,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -12781,11 +12781,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen3.8-27b:tee",
-   "in": 0.075,
+   "in": 0.04,
    "k": "qwen3-8-27b",
    "maxOut": 65536,
    "name": "Qwen3.8 27B (TEE)",
-   "out": 1.56,
+   "out": 1.25,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13426,6 +13426,27 @@
    "maxOut": 262144,
    "name": "Inkling 2 Small",
    "out": 0.5,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-12"
+  },
+  {
+   "cr": 0.03,
+   "ctx": 524288,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "max"
+   ],
+   "id": "thinkingmachines/inkling-2-small:tee",
+   "in": 0.3,
+   "k": "inkling-2-small",
+   "maxOut": 262144,
+   "name": "Inkling 2 Small (TEE)",
+   "out": 1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19245,5 +19266,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-21T03:44:14.203Z"
+ "updatedAt": "2026-12-21T06:52:24.687Z"
 }
