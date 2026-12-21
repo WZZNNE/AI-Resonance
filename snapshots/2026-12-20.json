@@ -5233,7 +5233,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "paper": {
     "abstract": "Pretrained symbolic-music models output embedding spaces whose geometry may reflect musically meaningful dimensions. We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis. We compare handcrafted symbolic descriptors extracted with musif (which includes jSymbolic and music21 features) against global MIDI embeddings from the pretrained ARIA and CLaMP3 models. We evaluate four continuous axes: composition chronology, valence, arousal, and pitch. Model selection uses a grid search over anchor-selection rules, anchor cardinality, representation-space transformations, and projection variants, with validation based on Spearman correlation. On music LLM embeddings, our method improves rank recovery on most settings while typically selecting simpler pipelines and smaller anchor sets. On ASAP chronology, embeddings reach Spearman 0.93 versus 0.72 for handcrafted descriptors. On VG-MIDI, embeddings improve valence to 0.76 compared with 0.50 and arousal to 0.76 compared with 0.60. On the controlled synthetic pitch set, where duration and velocity vary, the pitch ordering is recovered almost perfectly (Spearman 0.96). In other words, the embedding space already contains directions that 2 to 28 samples can expose with a simple linear readout. Across representations, both ARIA and CLaMP3 C2 embeddings outperform musif traditional features for predicting arousal/valence and music composition year. The source code is available at: https://github.com/LaudareProject/music_llm_understanding.",
     "arxivAnnouncedAt": "2026-12-21T01:00:00.000Z",
@@ -5282,7 +5282,7 @@
     "codeStars": 4,
     "prior": 0.3
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "paper": {
     "abstract": "Inversion-based image editing requires repeated model evaluations during both inversion and denoising, making inference computationally expensive. Training-free caching can reduce this cost, but applying caching policies independently to the two stages leaves a shared-budget planning problem unresolved: where to refresh predictions within each stage and how to allocate computation between stages. We propose \\textbf{DARTCache}, a training-free framework that jointly plans these two decisions using a single trajectory-based surrogate objective. We introduce \\emph{Temporal Variation Exposure} (TVE), which quantifies cumulative prediction variation between refresh locations. A quadratic TVE objective promotes exposure-balanced refresh placement and guides stage-wise budget allocation. \\textbf{DARTCache} estimates temporal variation profiles from full-computation trajectories on a small calibration set and constructs fixed refresh schedules without candidate-level replay or online schedule search. On RF-Inversion and OT-RF, \\textbf{DARTCache} achieves end-to-end speedups of 2.80$\\times$ and 2.67$\\times$, with full-image LPIPS of 0.107 and 0.137 relative to the full-inference outputs, yielding favorable efficiency--fidelity trade-offs against evaluated acceleration baselines. Further experiments on U-Net-based MasaCtrl and EDICT support the applicability of the planning framework beyond FLUX-based editing pipelines. Code is available at https://github.com/yiming-l21/DARTCache",
     "arxivAnnouncedAt": "2026-12-21T01:00:00.000Z",
@@ -5331,7 +5331,7 @@
     "codeStars": 2,
     "prior": 0.3
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "paper": {
     "abstract": "EEG foundation models aim to learn general-purpose latent representations from raw recordings, yet different physiological structures are not equally easy to discover in a single signal space. We study feature-space mismatch: under finite data, model capacity, optimization, and readout budgets, a task-relevant structure may be present in the EEG signal, yet pretraining struggles to learn latent features in a mismatched feature space. Although a deterministic change of feature space adds no information, it can make target structures more accessible to a finite learner. Motivated by this principle, we propose operator preconditioning: a fixed operator first maps raw EEG into an observation space guided by prior knowledge, and self-supervised pretraining then learns latent features in that space. Without any learning, our parameter-free operators already perform better than most released pretrained models, underscoring the role of the feature space prior to representation learning. We instantiate this principle as OpView, a modular multi-view EEG foundation model comprising independently pretrained waveform, spectral, cross-spectral, spatial-topographic, and dynamical views whose operators can be extended or replaced to match the invariances of different task families. By separating the contributions of the operator, the architecture, and learning for every view, we show that most of the performance comes from the operator-defined feature spaces, and OpView achieves strong results across multiple EEG paradigms. For EEG foundation models, the feature space is a design choice in its own right, and new operators can direct pretraining toward further structures that decoders use.",
     "arxivAnnouncedAt": "2026-12-21T01:00:00.000Z",
@@ -5381,7 +5381,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "paper": {
     "abstract": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientific tasks from research papers, code, and data. Paper2ALE adopts a multi-step, multi-shot approach to reproduce experiments, using execution logs to diagnose failures and verified intermediate results to repair and retry failed steps. It then constructs task-specific verifiers that assess numerical accuracy and protocol compliance based on reproduction evidence. Across 24 workflows from nine papers in numerical methods and optimization, 18 Paper2ALE tasks pass expert review directly (compared with 13 for independent best-of-three synthesis), with four additional tasks passing after minor edits. With one rollout per task, the best of five frontier agent systems passes only 10 of the 22 tasks, revealing three key scientific failure modes, namely protocol violations, upstream error propagation, and inconsistencies between reasoning and execution.",
     "arxivAnnouncedAt": "2026-12-21T01:00:00.000Z",
@@ -5430,10 +5430,10 @@
    "category": "research",
    "key": "arxiv:2612.31255",
    "metrics": {
-    "codeStars": 18,
+    "codeStars": 19,
     "prior": 0.3
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "paper": {
     "abstract": "Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a server. We present WebSfM, an open-source photogrammetric pipeline that runs entirely in a web browser, from photographs to georeferenced dense point clouds, digital elevation models, orthophotos and textured meshes, with nothing installed and nothing uploaded. Its kernels are written in Rust, compiled to WebAssembly and run in parallel web workers, using the graphics card through WebGPU. We compare it with COLMAP, Agisoft Metashape and OpenDroneMap on the same machine and images, against laser-scanned ground truth, RTK camera positions, surveyed checkpoints, airborne LiDAR and ground control on scanned historical film. On ETH3D, its camera errors are up to 0.8 mm larger than Metashape's and smaller than COLMAP's, repeating within 0.02 mm between runs; its dense clouds lead Metashape's on low-texture interiors and trail them on most open outdoor scenes. Out of the box, it completes the whole pipeline on a drone block faster than Metashape and OpenDroneMap, with a smaller mesh and a coarser orthophoto, and processes 1,940 photographs in one browser tab. We describe how the pipeline works within the browser's limits. WebSfM 1.0.0 is available at https://websfm.app/v/1.0.0/.",
     "arxivAnnouncedAt": "2026-12-21T01:00:00.000Z",
@@ -5447,7 +5447,7 @@
      "cs.GR",
      "cs.SE"
     ],
-    "codeStars": 18,
+    "codeStars": 19,
     "codeUrl": "https://github.com/fdahle/websfm",
     "pdfUrl": "https://arxiv.org/pdf/2612.31255"
    },
@@ -5482,7 +5482,7 @@
     "codeStars": 1,
     "prior": 0.3
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "paper": {
     "abstract": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecules have a training neighbor within one edit. To measure the effect of this exposure, we removed either all test analogs or the same number of molecules at random from a common pool. Across three paired MIST training seeds with a fixed structure decoder, mean top-10 recovery fell from 12.12% under random removal to 0.72% under targeted removal, a difference of 11.40 percentage points. To support large-scale training while preserving the benchmark's structural separation, we introduce AURIC, comprising 16,794,327 training entries screened at the ten-edit threshold and 254,511,216 simulated spectra. In a fixed-budget comparison, expanding the screened single-simulator pool improved fingerprint prediction. On the full corpus, a discrete-flow fingerprint predictor also modestly improved mean Tanimoto over MIST, without a consistent gain in structure recovery. With a decoder trained on AURIC structures, both predictors achieved top-10 recovery below 1%, compared with 91.82% when the same decoder received true fingerprints. Spectrum-to-fingerprint inference is therefore the principal recovery bottleneck for the studied models. These findings show that structural separation must extend to simulated augmentation if benchmark accuracy is to measure generalization.",
     "arxivAnnouncedAt": "2026-12-21T01:00:00.000Z",
@@ -5541,7 +5541,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50975784",
     "points": 16
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T11:37:16.000Z",
    "refs": [
     "url:ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
@@ -5579,7 +5579,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50975925",
     "points": 20
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T11:57:53.000Z",
    "refs": [
     "url:fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai"
@@ -5604,20 +5604,20 @@
    "category": "discussion",
    "key": "hn:50976255",
    "metrics": {
-    "comments": 647,
+    "comments": 649,
     "frontPage": 0,
-    "points": 1601
+    "points": 1613
    },
    "news": {
     "author": "ashbreaker",
-    "comments": 647,
+    "comments": 649,
     "createdAt": "2026-12-20T12:37:23.000Z",
     "domain": "github.com",
     "hnId": 50976255,
     "hnUrl": "https://news.ycombinator.com/item?id=50976255",
-    "points": 1601
+    "points": 1613
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T12:37:23.000Z",
    "refs": [
     "gh:lexuge/robotic"
@@ -5655,7 +5655,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50977005",
     "points": 36
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T13:57:40.000Z",
    "refs": [
     "x:2134350677040374067"
@@ -5680,20 +5680,20 @@
    "category": "tool",
    "key": "hn:50978303",
    "metrics": {
-    "comments": 16,
+    "comments": 17,
     "frontPage": 0,
-    "points": 14
+    "points": 15
    },
    "news": {
     "author": "dean_stratakos",
-    "comments": 16,
+    "comments": 17,
     "createdAt": "2026-12-20T16:06:19.000Z",
     "domain": "vespin.dev",
     "hnId": 50978303,
     "hnUrl": "https://news.ycombinator.com/item?id=50978303",
-    "points": 14
+    "points": 15
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T16:06:19.000Z",
    "refs": [
     "gh:reviewstage/vespin",
@@ -5735,7 +5735,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50978326",
     "points": 12
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T16:08:27.000Z",
    "refs": [
     "x:2134393303441576034"
@@ -5761,20 +5761,20 @@
    "category": "discussion",
    "key": "hn:50979301",
    "metrics": {
-    "comments": 92,
+    "comments": 96,
     "frontPage": 0,
     "points": 88
    },
    "news": {
     "author": "vinyl7",
-    "comments": 92,
+    "comments": 96,
     "createdAt": "2026-12-20T17:35:58.000Z",
     "domain": "twitter.com",
     "hnId": 50979301,
     "hnUrl": "https://news.ycombinator.com/item?id=50979301",
     "points": 88
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T17:35:58.000Z",
    "refs": [
     "x:2134655237818294442"
@@ -5799,20 +5799,20 @@
    "category": "discussion",
    "key": "hn:50979732",
    "metrics": {
-    "comments": 72,
+    "comments": 73,
     "frontPage": 0,
-    "points": 111
+    "points": 114
    },
    "news": {
     "author": "AureliusMA",
-    "comments": 72,
+    "comments": 73,
     "createdAt": "2026-12-20T18:09:31.000Z",
     "domain": "octopus-os.si",
     "hnId": 50979732,
     "hnUrl": "https://news.ycombinator.com/item?id=50979732",
-    "points": 111
+    "points": 114
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T18:09:31.000Z",
    "refs": [
     "url:octopus-os.si/experiments/silent-earth"
@@ -5840,7 +5840,7 @@
    "metrics": {
     "comments": 11,
     "frontPage": 0,
-    "points": 43
+    "points": 44
    },
    "news": {
     "author": "nutjob2",
@@ -5849,9 +5849,9 @@
     "domain": "app.ft.com",
     "hnId": 50980473,
     "hnUrl": "https://news.ycombinator.com/item?id=50980473",
-    "points": 43
+    "points": 44
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T19:14:21.000Z",
    "refs": [
     "url:app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
@@ -5889,7 +5889,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50980549",
     "points": 28
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T19:22:00.000Z",
    "refs": [
     "url:thenewstack.io/bun-javascript-aot-compiler"
@@ -5916,7 +5916,7 @@
    "metrics": {
     "comments": 4,
     "frontPage": 0,
-    "points": 14
+    "points": 15
    },
    "news": {
     "author": "DeepLogin",
@@ -5925,9 +5925,9 @@
     "domain": "transformernews.ai",
     "hnId": 50980764,
     "hnUrl": "https://news.ycombinator.com/item?id=50980764",
-    "points": 14
+    "points": 15
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T19:41:08.000Z",
    "refs": [
     "url:transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk"
@@ -5952,20 +5952,20 @@
    "category": "discussion",
    "key": "hn:50980867",
    "metrics": {
-    "comments": 226,
+    "comments": 230,
     "frontPage": 0,
-    "points": 827
+    "points": 832
    },
    "news": {
     "author": "sdko",
-    "comments": 226,
+    "comments": 230,
     "createdAt": "2026-12-20T19:52:05.000Z",
     "domain": "paul.koeck.dev",
     "hnId": 50980867,
     "hnUrl": "https://news.ycombinator.com/item?id=50980867",
-    "points": 827
+    "points": 832
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T19:52:05.000Z",
    "refs": [
     "url:paul.koeck.dev/writeups/gemini-chat-titles"
@@ -5990,20 +5990,20 @@
    "category": "discussion",
    "key": "hn:50982646",
    "metrics": {
-    "comments": 9,
+    "comments": 10,
     "frontPage": 0,
-    "points": 157
+    "points": 162
    },
    "news": {
     "author": "frozenseven",
-    "comments": 9,
+    "comments": 10,
     "createdAt": "2026-12-20T22:37:03.000Z",
     "domain": "arxiv.org",
     "hnId": 50982646,
     "hnUrl": "https://news.ycombinator.com/item?id=50982646",
-    "points": 157
+    "points": 162
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T22:37:03.000Z",
    "refs": [
     "arxiv:2611.34923"
@@ -6031,7 +6031,7 @@
    "metrics": {
     "comments": 12,
     "frontPage": 0,
-    "points": 24
+    "points": 25
    },
    "news": {
     "author": "myth_drannon",
@@ -6040,9 +6040,9 @@
     "domain": "macintog.github.io",
     "hnId": 50982662,
     "hnUrl": "https://news.ycombinator.com/item?id=50982662",
-    "points": 24
+    "points": 25
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T22:38:49.000Z",
    "refs": [
     "gh:macintog/rattle-ml-audit"
@@ -6067,20 +6067,20 @@
    "category": "discussion",
    "key": "hn:50982847",
    "metrics": {
-    "comments": 497,
+    "comments": 550,
     "frontPage": 1,
-    "points": 481
+    "points": 521
    },
    "news": {
     "author": "hatgfx",
-    "comments": 497,
+    "comments": 550,
     "createdAt": "2026-12-20T23:00:07.000Z",
     "domain": "openai.com",
     "hnId": 50982847,
     "hnUrl": "https://news.ycombinator.com/item?id=50982847",
-    "points": 481
+    "points": 521
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T23:00:07.000Z",
    "refs": [
     "url:openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case"
@@ -6119,7 +6119,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50982849",
     "points": 12
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T23:00:22.000Z",
    "refs": [
     "url:huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
@@ -6158,7 +6158,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50983059",
     "points": 27
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T23:28:01.000Z",
    "refs": [
     "url:peoplemakethings.com/diarize"
@@ -6184,20 +6184,20 @@
    "category": "discussion",
    "key": "hn:50983207",
    "metrics": {
-    "comments": 833,
+    "comments": 869,
     "frontPage": 0,
-    "points": 1629
+    "points": 1652
    },
    "news": {
     "author": "v_e_r_n_e",
-    "comments": 833,
+    "comments": 869,
     "createdAt": "2026-12-20T23:50:36.000Z",
     "domain": "verne.sh",
     "hnId": 50983207,
     "hnUrl": "https://news.ycombinator.com/item?id=50983207",
-    "points": 1629
+    "points": 1652
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T23:50:36.000Z",
    "refs": [
     "url:verne.sh/goodbye-anthropic"
@@ -6222,20 +6222,20 @@
    "category": "discussion",
    "key": "hn:50983657",
    "metrics": {
-    "comments": 214,
+    "comments": 217,
     "frontPage": 0,
-    "points": 585
+    "points": 588
    },
    "news": {
     "author": "zanek",
-    "comments": 214,
+    "comments": 217,
     "createdAt": "2026-12-21T00:41:17.000Z",
     "domain": "danclark.org",
     "hnId": 50983657,
     "hnUrl": "https://news.ycombinator.com/item?id=50983657",
-    "points": 585
+    "points": 588
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T00:41:17.000Z",
    "refs": [
     "url:danclark.org/blog/anthropic-verified-ai-guardrails"
@@ -6261,20 +6261,20 @@
    "category": "discussion",
    "key": "hn:50983734",
    "metrics": {
-    "comments": 248,
+    "comments": 258,
     "frontPage": 0,
-    "points": 552
+    "points": 560
    },
    "news": {
     "author": "g42gregory",
-    "comments": 248,
+    "comments": 258,
     "createdAt": "2026-12-21T00:50:08.000Z",
     "domain": "twitter.com",
     "hnId": 50983734,
     "hnUrl": "https://news.ycombinator.com/item?id=50983734",
-    "points": 552
+    "points": 560
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T00:50:08.000Z",
    "refs": [
     "x:2134663585133412667"
@@ -6299,20 +6299,20 @@
    "category": "discussion",
    "key": "hn:50984048",
    "metrics": {
-    "comments": 125,
+    "comments": 127,
     "frontPage": 0,
     "points": 557
    },
    "news": {
     "author": "pcvarmint",
-    "comments": 125,
+    "comments": 127,
     "createdAt": "2026-12-21T01:30:52.000Z",
     "domain": "cnbc.com",
     "hnId": 50984048,
     "hnUrl": "https://news.ycombinator.com/item?id=50984048",
     "points": 557
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T01:30:52.000Z",
    "refs": [
     "url:cnbc.com/2026/12/20/anthropic-ai-claude.html"
@@ -6354,7 +6354,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50984054",
     "points": 11
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T01:31:50.000Z",
    "refs": [
     "url:polygon.com/epic-games-terms-of-service-update-ai-training"
@@ -6380,20 +6380,20 @@
    "category": "discussion",
    "key": "hn:50984133",
    "metrics": {
-    "comments": 123,
+    "comments": 132,
     "frontPage": 0,
-    "points": 187
+    "points": 188
    },
    "news": {
     "author": "myth_drannon",
-    "comments": 123,
+    "comments": 132,
     "createdAt": "2026-12-21T01:45:19.000Z",
     "domain": "reuters.com",
     "hnId": 50984133,
     "hnUrl": "https://news.ycombinator.com/item?id=50984133",
-    "points": 187
+    "points": 188
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T01:45:19.000Z",
    "refs": [
     "url:reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21"
@@ -6434,7 +6434,7 @@
     "hnUrl": "https://news.ycombinator.com/item?id=50984205",
     "points": 17
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T01:55:11.000Z",
    "refs": [
     "url:bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
@@ -6503,20 +6503,20 @@
    "category": "research",
    "key": "hn:50984921",
    "metrics": {
-    "comments": 95,
+    "comments": 96,
     "frontPage": 0,
-    "points": 295
+    "points": 297
    },
    "news": {
     "author": "emrah",
-    "comments": 95,
+    "comments": 96,
     "createdAt": "2026-12-21T03:09:08.000Z",
     "domain": "twitter.com",
     "hnId": 50984921,
     "hnUrl": "https://news.ycombinator.com/item?id=50984921",
-    "points": 295
+    "points": 297
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T03:09:08.000Z",
    "refs": [
     "x:2134722652149358923"
@@ -6541,20 +6541,20 @@
    "category": "discussion",
    "key": "hn:50986171",
    "metrics": {
-    "comments": 0,
+    "comments": 1,
     "frontPage": 0,
-    "points": 17
+    "points": 22
    },
    "news": {
     "author": "diginova",
-    "comments": 0,
+    "comments": 1,
     "createdAt": "2026-12-21T05:32:57.000Z",
     "domain": "github.com",
     "hnId": 50986171,
     "hnUrl": "https://news.ycombinator.com/item?id=50986171",
-    "points": 17
+    "points": 22
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T05:32:57.000Z",
    "refs": [
     "gh:nvidia/noca"
@@ -6586,7 +6586,7 @@
     "replies": 0,
     "reposts": 0
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T20:00:00.000Z",
    "refs": [
     "x:2134663585133412667"
@@ -6630,7 +6630,7 @@
     "replies": 0,
     "reposts": 0
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T20:00:00.000Z",
    "refs": [
     "hn:50979301"
@@ -6674,7 +6674,7 @@
     "replies": 0,
     "reposts": 0
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T20:00:00.000Z",
    "refs": [
     "x:2134654183387136052",
@@ -6720,7 +6720,7 @@
     "replies": 0,
     "reposts": 0
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-20T20:00:00.000Z",
    "refs": [
     "hn:50984921"
@@ -6772,7 +6772,7 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T06:00:00.000Z",
    "refs": [
     "hn:50990663"
@@ -6812,9 +6812,11 @@
     "release": 0,
     "surface": 0.2
    },
-   "observedAt": "2026-12-21T15:44:05.512Z",
+   "observedAt": "2026-12-21T18:43:29.539Z",
    "publishedAt": "2026-12-21T05:44:00.000Z",
-   "refs": [],
+   "refs": [
+    "hn:50990964"
+   ],
    "relevance": {
     "reasons": [
      "lab:openai",
@@ -6834,7 +6836,7 @@
   }
  ],
  "date": "2026-12-20",
- "fetchedAt": "2026-12-21T15:44:05.512Z",
+ "fetchedAt": "2026-12-21T18:43:29.539Z",
  "runs": [
   "2026-12-20T08:42:40.210Z",
   "2026-12-20T09:43:38.629Z",
@@ -6849,79 +6851,88 @@
   "2026-12-21T08:42:46.248Z",
   "2026-12-21T09:43:45.213Z",
   "2026-12-21T12:43:26.591Z",
-  "2026-12-21T15:44:05.512Z"
+  "2026-12-21T15:44:05.512Z",
+  "2026-12-21T18:43:29.539Z"
  ],
  "schema": 2,
  "sources": [
   {
    "board": "papers",
    "count": 200,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "arxiv",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "repos",
-   "count": 299,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 300,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "github-search",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "repos",
-   "count": 94,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 93,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "github-trending",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "news",
-   "count": 164,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 158,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "hacker-news",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "papers",
-   "count": 87,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 91,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "hf-papers",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "papers",
    "count": 34,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "journals",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "labs",
-   "count": 22,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 24,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-anthropic",
    "message": "anthropic-research: payload: no entries | anthropic-engineering: payload: no entries | claude-blog: html: no entries",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-deepseek",
    "message": "deepseek-news: sitemap: no entries",
    "state": "degraded"
   },
   {
    "board": "labs",
-   "count": 37,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 36,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-google",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-kimi",
    "message": "kimi-platform: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -6929,14 +6940,15 @@
   {
    "board": "labs",
    "count": 2,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-meta",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
    "state": "degraded"
@@ -6944,39 +6956,44 @@
   {
    "board": "labs",
    "count": 3,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "degraded"
   },
   {
    "board": "labs",
-   "count": 36,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "count": 30,
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-openai",
-   "state": "ok"
+   "message": "openai-api: mdChangelog: no entries",
+   "settledAt": "2026-12-21T18:43:29.539Z",
+   "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-qwen",
    "message": "nothing in the last 7 days",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "labs",
    "count": 1,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-xai",
    "message": "read through r.jina.ai (site blocks bots)",
    "mode": "jina",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "labs-zhipu",
    "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -6984,7 +7001,7 @@
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
@@ -6993,19 +7010,21 @@
    "board": "social",
    "costUsd": 0,
    "count": 1,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "x",
-   "message": "~$0.00 of $20 this month; 10 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
+   "message": "~$0.00 of $20 this month; 9 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
    "mode": "syndication",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   },
   {
    "board": "social",
    "count": 14,
-   "fetchedAt": "2026-12-21T15:44:05.512Z",
+   "fetchedAt": "2026-12-21T18:43:29.539Z",
    "id": "x-linked",
    "message": "14 of 14 via oEmbed (no counts)",
    "mode": "oembed",
+   "settledAt": "2026-12-21T18:43:29.539Z",
    "state": "ok"
   }
  ],

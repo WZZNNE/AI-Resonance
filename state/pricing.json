@@ -8211,6 +8211,26 @@
   },
   {
    "cr": 0.4,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "in": 4,
+   "k": "kimi-pro-latest",
+   "maxOut": 943718,
+   "name": "Kimi Pro Latest (TEE)",
+   "out": 20,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-30"
+  },
+  {
+   "cr": 0.4,
    "ctx": 1050000,
    "cw": 10,
    "efforts": [
@@ -9268,11 +9288,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.888188,
+   "in": 0.83669,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5082,
+   "out": 1.544,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10548,7 +10568,7 @@
    "id": "minimax/minimax-m4",
    "in": 0.8,
    "k": "minimax-m4",
-   "maxOut": 524288,
+   "maxOut": 262144,
    "name": "MiniMax-M4",
    "out": 3.1,
    "p": "openrouter",
@@ -10868,6 +10888,26 @@
    "maxOut": 1048576,
    "name": "Kimi K3.1 Pro",
    "out": 8.991,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-10-23"
+  },
+  {
+   "cr": 0.4,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "in": 4,
+   "k": "kimi-k3-1-pro",
+   "maxOut": 1048576,
+   "name": "Kimi K3.1 Pro (TEE)",
+   "out": 20,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12570,14 +12610,14 @@
    "upd": "2026-02-15"
   },
   {
-   "cr": 0.067,
+   "cr": 0.0765,
    "ctx": 262144,
    "id": "qwen/qwen3.5-9b",
-   "in": 0.075,
+   "in": 0.085,
    "k": "qwen3-5-9b",
    "maxOut": 40960,
    "name": "Qwen3.5 9B",
-   "out": 0.11,
+   "out": 0.125,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12658,14 +12698,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.108,
+   "cr": 0.105,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.12,
+   "in": 0.117,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.9,
+   "out": 0.878,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -18378,7 +18418,7 @@
   },
   {
    "cr": 0.11,
-   "ctx": 64000,
+   "ctx": 65536,
    "cw": 0,
    "id": "glm-4.5v",
    "in": 0.6,
@@ -18673,22 +18713,6 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.11,
-   "ctx": 131072,
-   "cw": 0,
-   "id": "glm-4.5",
-   "in": 0.6,
-   "k": "glm-4-5",
-   "maxOut": 98304,
-   "name": "GLM-4.5",
-   "out": 2.2,
-   "p": "zhipuai",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-07-28"
-  },
-  {
    "cr": 0.0239,
    "ctx": 131072,
    "cw": 0,
@@ -18705,24 +18729,8 @@
    "upd": "2025-07-28"
   },
   {
-   "cr": 0,
-   "ctx": 131072,
-   "cw": 0,
-   "id": "glm-4.5-flash",
-   "in": 0,
-   "k": "glm-4-5-flash",
-   "maxOut": 98304,
-   "name": "GLM-4.5-Flash",
-   "out": 0,
-   "p": "zhipuai",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-07-28"
-  },
-  {
    "cr": 0.05976,
-   "ctx": 64000,
+   "ctx": 65536,
    "cw": 0,
    "id": "glm-4.5v",
    "in": 0.29879,
@@ -19304,5 +19312,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-21T15:44:05.512Z"
+ "updatedAt": "2026-12-21T18:43:29.539Z"
 }
