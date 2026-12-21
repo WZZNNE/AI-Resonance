@@ -1964,6 +1964,28 @@
    "upd": "2026-09-22"
   },
   {
+   "cr": 0.2,
+   "ctx": 1000000,
+   "cw": 5,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "claude-opus-5-6",
+   "in": 4,
+   "k": "claude-opus-5-6",
+   "maxOut": 128000,
+   "name": "Claude Opus 5.6",
+   "out": 20,
+   "p": "anthropic",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-21"
+  },
+  {
    "budget": {
     "min": 1024
    },
@@ -2032,6 +2054,28 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-09-28"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 1000000,
+   "cw": 2.5,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "claude-sonnet-5-6",
+   "in": 2,
+   "k": "claude-sonnet-5-6",
+   "maxOut": 128000,
+   "name": "Claude Sonnet 5.6",
+   "out": 10,
+   "p": "anthropic",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-21"
   },
   {
    "cr": 0.35,
@@ -8851,6 +8895,28 @@
    "upd": "2026-09-22"
   },
   {
+   "cr": 0.2,
+   "ctx": 1000000,
+   "cw": 5,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "anthropic/claude-opus-5.6",
+   "in": 4,
+   "k": "claude-opus-5-6",
+   "maxOut": 128000,
+   "name": "Claude Opus 5.6",
+   "out": 20,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-21"
+  },
+  {
    "cr": 0.3,
    "ctx": 1000000,
    "cw": 3.75,
@@ -8932,6 +8998,28 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-09-28"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 1000000,
+   "cw": 2.5,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "anthropic/claude-sonnet-5.6",
+   "in": 2,
+   "k": "claude-sonnet-5-6",
+   "maxOut": 128000,
+   "name": "Claude Sonnet 5.6",
+   "out": 10,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-21"
   },
   {
    "cr": 0.028,
@@ -9288,11 +9376,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.83669,
+   "in": 0.79613,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.544,
+   "out": 1.5652,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9889,14 +9977,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.031875,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.075,
+   "in": 0.06375,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.225,
+   "out": 0.19125,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12610,14 +12698,14 @@
    "upd": "2026-02-15"
   },
   {
-   "cr": 0.0765,
+   "cr": 0.066,
    "ctx": 262144,
    "id": "qwen/qwen3.5-9b",
-   "in": 0.085,
+   "in": 0.073,
    "k": "qwen3-5-9b",
    "maxOut": 40960,
    "name": "Qwen3.5 9B",
-   "out": 0.125,
+   "out": 0.108,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12698,14 +12786,14 @@
    "upd": "2026-04-22"
   },
   {
-   "cr": 0.105,
+   "cr": 0.108,
    "ctx": 262144,
    "id": "qwen/qwen3.6-35b-a3b",
-   "in": 0.117,
+   "in": 0.12,
    "k": "qwen3-6-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen3.6 35B-A3B",
-   "out": 0.878,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13288,6 +13376,28 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-01"
+  },
+  {
+   "cr": 0.005,
+   "ctx": 4194304,
+   "efforts": [
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "subquadratic/subq-savant-1.5",
+   "in": 0.05,
+   "k": "subq-savant-1-5",
+   "maxOut": 32768,
+   "name": "SubQ Savant 1.5",
+   "out": 0.25,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-21"
   },
   {
    "ctx": 8192,
@@ -19312,5 +19422,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-21T18:43:29.539Z"
+ "updatedAt": "2026-12-21T21:43:27.565Z"
 }
