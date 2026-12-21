@@ -9824,28 +9824,26 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.04,
    "ctx": 131072,
    "id": "google/gemma-3-27b-it",
    "in": 0.08,
    "k": "gemma-3-27b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 27B IT",
-   "out": 0.45,
+   "out": 0.16,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.04,
+   "in": 0.05,
    "k": "gemma-3-4b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 4B IT",
-   "out": 0.05,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -10769,21 +10767,6 @@
   {
    "cr": 0.15,
    "ctx": 262144,
-   "id": "moonshotai/kimi-k2.5",
-   "in": 0.5,
-   "k": "kimi-k2-5",
-   "maxOut": 262144,
-   "name": "Kimi K2.5",
-   "out": 2.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-01-27"
-  },
-  {
-   "cr": 0.15,
-   "ctx": 262144,
    "id": "moonshotai/kimi-k2.6",
    "in": 0.65,
    "k": "kimi-k2-6",
@@ -11031,14 +11014,14 @@
    "upd": "2026-06-04"
   },
   {
-   "cr": 0.01,
+   "cr": 0.005,
    "ctx": 262144,
    "id": "nvidia/nemotron-3.5-lightning",
-   "in": 0.02,
+   "in": 0.025,
    "k": "nemotron-3-5-lightning",
-   "maxOut": 65536,
+   "maxOut": 262144,
    "name": "Nemotron 3.5 Lightning 30B A3B",
-   "out": 0.096,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12329,13 +12312,14 @@
    "upd": "2025-04-28"
   },
   {
+   "cr": 0.05,
    "ctx": 262144,
    "id": "qwen/qwen3-235b-a22b-2507",
-   "in": 0.09,
+   "in": 0.14,
    "k": "qwen3-235b-a22b-2507",
    "maxOut": 16384,
    "name": "Qwen3 235B A22B Instruct 2507",
-   "out": 0.55,
+   "out": 0.8,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -19261,5 +19245,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-20T21:43:20.989Z"
+ "updatedAt": "2026-12-21T00:58:43.749Z"
 }
