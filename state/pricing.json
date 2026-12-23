@@ -9368,7 +9368,7 @@
    "upd": "2026-09-01"
   },
   {
-   "cr": 0.2,
+   "cr": 0.21,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9376,11 +9376,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.802754,
+   "in": 0.638846,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5581,
+   "out": 1.5816,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9951,14 +9951,13 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.04,
    "ctx": 131072,
    "id": "google/gemma-3-27b-it",
    "in": 0.08,
    "k": "gemma-3-27b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 27B IT",
-   "out": 0.45,
+   "out": 0.16,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -9979,14 +9978,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.031875,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.075,
+   "in": 0.06375,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.225,
+   "out": 0.19125,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10378,6 +10377,7 @@
   {
    "cr": 0.004,
    "ctx": 1048576,
+   "cw": 0.125,
    "efforts": [
     "minimal",
     "low",
@@ -12549,12 +12549,11 @@
    "upd": "2026-02-03"
   },
   {
-   "cr": 0.07,
    "ctx": 262144,
    "id": "qwen/qwen3-next-80b-a3b-instruct",
-   "in": 0.1,
+   "in": 0.09,
    "k": "qwen3-next-80b-a3b-instruct",
-   "maxOut": 32768,
+   "maxOut": 16384,
    "name": "Qwen3-Next 80B-A3B Instruct",
    "out": 1.1,
    "p": "openrouter",
@@ -12646,14 +12645,14 @@
    "upd": "2026-02-23"
   },
   {
-   "cr": 0.0325,
+   "cr": 0.05,
    "ctx": 262144,
    "id": "qwen/qwen3.5-35b-a3b",
-   "in": 0.065,
+   "in": 0.15,
    "k": "qwen3-5-35b-a3b",
-   "maxOut": 131072,
+   "maxOut": 65536,
    "name": "Qwen3.5 35B-A3B",
-   "out": 0.75,
+   "out": 1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12908,7 +12907,7 @@
    "id": "qwen/qwen3.8-27b:tee",
    "in": 0.04,
    "k": "qwen3-8-27b",
-   "maxOut": 65536,
+   "maxOut": 131072,
    "name": "Qwen3.8 27B (TEE)",
    "out": 1.25,
    "p": "openrouter",
@@ -13288,19 +13287,6 @@
    "reasoning": false,
    "src": "models.dev",
    "upd": "2026-10-13"
-  },
-  {
-   "ctx": 100000,
-   "id": "scaledown/toolcall-fast:free",
-   "in": 0,
-   "k": "toolcall-fast",
-   "maxOut": 90000,
-   "name": "Toolcall Fast (free)",
-   "out": 0,
-   "p": "openrouter",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2026-12-15"
   },
   {
    "ctx": 1000000,
@@ -13960,14 +13946,14 @@
    "upd": "2026-02-12"
   },
   {
-   "cr": 0.2,
+   "cr": 0.1794,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 1.25,
+   "in": 0.966,
    "k": "glm-5-1",
-   "maxOut": 65535,
+   "maxOut": 128000,
    "name": "GLM-5.1",
-   "out": 4,
+   "out": 3.036,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13990,7 +13976,7 @@
    "upd": "2026-04-07"
   },
   {
-   "cr": 0.14,
+   "cr": 0.113854,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -13998,11 +13984,11 @@
     "xhigh"
    ],
    "id": "z-ai/glm-5.2",
-   "in": 0.62,
+   "in": 0.61306,
    "k": "glm-5-2",
-   "maxOut": 131072,
+   "maxOut": 128000,
    "name": "GLM-5.2",
-   "out": 2.42,
+   "out": 1.92676,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -14121,24 +14107,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-09-23"
-  },
-  {
-   "ctx": 1048576,
-   "efforts": [
-    "low",
-    "high",
-    "max"
-   ],
-   "id": "z-ai/glm-5.3:free",
-   "in": 0,
-   "k": "glm-5-3",
-   "maxOut": 131072,
-   "name": "GLM 5.3 (free)",
-   "out": 0,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-08-14"
   },
   {
    "cr": 0.45,
@@ -19400,5 +19368,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-23T00:50:40.541Z"
+ "updatedAt": "2026-12-23T03:43:47.848Z"
 }
