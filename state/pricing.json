@@ -755,14 +755,14 @@
    "id": "deepseek-v4.1-flash",
    "in": 0.29754,
    "k": "deepseek-v4-1-flash",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash",
    "out": 1.19015,
    "p": "alibaba-cn",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
-   "upd": "2026-09-10"
+   "upd": "2026-12-14"
   },
   {
    "cr": 0.005969,
@@ -3457,6 +3457,24 @@
    "upd": "2026-11-16"
   },
   {
+   "cr": 0.0024,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "high"
+   ],
+   "id": "tencent/Hy4.1-flash",
+   "in": 0.056,
+   "k": "hy4-1-flash",
+   "maxOut": 65536,
+   "name": "Hy4.1 flash",
+   "out": 0.2248,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-24"
+  },
+  {
    "cr": 0.015,
    "ctx": 1048576,
    "efforts": [
@@ -3499,28 +3517,6 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-12"
-  },
-  {
-   "cr": 0.1,
-   "ctx": 524288,
-   "efforts": [
-    "none",
-    "minimal",
-    "low",
-    "medium",
-    "high",
-    "max"
-   ],
-   "id": "thinkingmachines/Inkling-Small",
-   "in": 0.45,
-   "k": "inkling-small",
-   "maxOut": 262144,
-   "name": "Inkling Small",
-   "out": 1.2,
-   "p": "deepinfra",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-07-30"
   },
   {
    "cr": 0.0028,
@@ -4081,7 +4077,7 @@
   },
   {
    "cr": 0.075,
-   "ctx": 262144,
+   "ctx": 1048573,
    "efforts": [
     "none",
     "low",
@@ -5130,7 +5126,7 @@
   },
   {
    "cr": 0.0375,
-   "ctx": 262144,
+   "ctx": 1048573,
    "efforts": [
     "none",
     "low",
@@ -5411,7 +5407,7 @@
    "id": "gemini-4-carbon",
    "in": 4,
    "k": "gemini-4-carbon",
-   "maxOut": 32768,
+   "maxOut": 65536,
    "name": "Gemini 4 Carbon",
    "out": 20,
    "p": "google",
@@ -8055,7 +8051,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.018,
+   "cr": 0.01,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8064,11 +8060,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.02,
+   "in": 0.012,
    "k": "deepseek-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 262144,
    "name": "DeepSeek Flash Latest",
-   "out": 0.1,
+   "out": 0.12,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8255,7 +8251,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.140045,
+   "cr": 0.17411,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8264,11 +8260,11 @@
     "max"
    ],
    "id": "~moonshotai/kimi-latest:tee",
-   "in": 1.85,
+   "in": 2.3,
    "k": "kimi-latest",
    "maxOut": 65535,
    "name": "Kimi Latest (TEE)",
-   "out": 9.5,
+   "out": 12,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9417,11 +9413,11 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.89,
+   "in": 0.87894,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
-   "out": 1.5016,
+   "out": 1.5146,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9508,7 +9504,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.018,
+   "cr": 0.01,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9517,11 +9513,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "in": 0.02,
+   "in": 0.012,
    "k": "deepseek-v4-1-flash-1214",
-   "maxOut": 384000,
+   "maxOut": 262144,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.1,
+   "out": 0.12,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10661,7 +10657,7 @@
    "id": "minimax/minimax-m4",
    "in": 0.8,
    "k": "minimax-m4",
-   "maxOut": 262144,
+   "maxOut": 524288,
    "name": "MiniMax-M4",
    "out": 3.1,
    "p": "openrouter",
@@ -10947,7 +10943,7 @@
    "upd": "2026-07-16"
   },
   {
-   "cr": 0.140045,
+   "cr": 0.17411,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -10956,11 +10952,11 @@
     "max"
    ],
    "id": "moonshotai/kimi-k3:tee",
-   "in": 1.85,
+   "in": 2.3,
    "k": "kimi-k3",
    "maxOut": 65535,
    "name": "Kimi K3 (TEE)",
-   "out": 9.5,
+   "out": 12,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -17158,12 +17154,12 @@
    "in": 0.07,
    "k": "hy4-flash",
    "maxOut": 65536,
-   "name": "Hy4 flash",
+   "name": "Hy4.1 flash",
    "out": 0.281,
    "p": "tencent-tokenhub",
    "reasoning": true,
    "src": "models.dev",
-   "upd": "2026-11-16"
+   "upd": "2026-12-24"
   },
   {
    "cr": 0.145,
@@ -19436,5 +19432,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-24T15:43:38.272Z"
+ "updatedAt": "2026-12-24T18:43:34.721Z"
 }
