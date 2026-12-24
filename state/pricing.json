@@ -3439,18 +3439,18 @@
    "upd": "2026-11-04"
   },
   {
-   "cr": 0.003,
+   "cr": 0.0021,
    "ctx": 1048576,
    "efforts": [
     "none",
     "high"
    ],
    "id": "tencent/Hy4-flash",
-   "in": 0.07,
+   "in": 0.049,
    "k": "hy4-flash",
    "maxOut": 65536,
    "name": "Hy4 flash",
-   "out": 0.281,
+   "out": 0.1967,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -7366,6 +7366,24 @@
    "upd": "2026-06-04"
   },
   {
+   "cr": 0.025,
+   "ctx": 262144,
+   "efforts": [
+    "medium"
+   ],
+   "id": "nemotron-3.5-super",
+   "in": 0.19,
+   "k": "nemotron-3-5-super",
+   "maxOut": 8192,
+   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "out": 0.63,
+   "p": "ollama-cloud",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-10-15"
+  },
+  {
    "cr": 0.175,
    "ctx": 400000,
    "efforts": [
@@ -8018,7 +8036,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.01,
+   "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8027,11 +8045,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.012,
+   "in": 0.02,
    "k": "deepseek-flash-latest",
-   "maxOut": 262144,
+   "maxOut": 943718,
    "name": "DeepSeek Flash Latest",
-   "out": 0.12,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9471,7 +9489,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.01,
+   "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9480,11 +9498,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "in": 0.012,
+   "in": 0.02,
    "k": "deepseek-v4-1-flash-1214",
-   "maxOut": 262144,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.12,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9961,14 +9979,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.031875,
+   "cr": 0.0375,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.06375,
+   "in": 0.075,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.19125,
+   "out": 0.225,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -11062,7 +11080,7 @@
   },
   {
    "budget": {},
-   "cr": 0.1,
+   "cr": 0.06,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -11070,11 +11088,11 @@
     "high"
    ],
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
-   "in": 0.25,
+   "in": 0.3,
    "k": "nemotron-3-ultra-550b-a55b",
    "maxOut": 128000,
    "name": "Nemotron 3 Ultra 550B A55B",
-   "out": 2,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13398,19 +13416,37 @@
    "upd": "2026-11-04"
   },
   {
-   "cr": 0.003,
+   "cr": 0.0015,
    "ctx": 1048576,
    "id": "tencent/hy4-flash",
-   "in": 0.07,
+   "in": 0.035,
    "k": "hy4-flash",
    "maxOut": 65536,
    "name": "Hy4 flash",
-   "out": 0.281,
+   "out": 0.1405,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-11-16"
+  },
+  {
+   "cr": 0.0015,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "high"
+   ],
+   "id": "tencent/hy4.1-flash",
+   "in": 0.035,
+   "k": "hy4-1-flash",
+   "maxOut": 65536,
+   "name": "Hy4.1 flash",
+   "out": 0.1405,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-24"
   },
   {
    "cr": 0.15,
@@ -19382,5 +19418,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-24T03:43:37.662Z"
+ "updatedAt": "2026-12-24T06:46:07.710Z"
 }
