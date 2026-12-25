@@ -3815,6 +3815,25 @@
    "upd": "2026-08-26"
   },
   {
+   "cr": 0.26,
+   "ctx": 1048573,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/models/glm-5p4",
+   "in": 1.4,
+   "k": "glm-5p4",
+   "maxOut": 131072,
+   "name": "GLM-5.4",
+   "out": 4.4,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-23"
+  },
+  {
    "budget": {},
    "cr": 0.003,
    "ctx": 524288,
@@ -8051,7 +8070,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.09,
+   "cr": 0.006,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8060,11 +8079,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.01,
+   "in": 0.013,
    "k": "deepseek-flash-latest",
    "maxOut": 262144,
    "name": "DeepSeek Flash Latest",
-   "out": 0.12,
+   "out": 0.21,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -8091,7 +8110,7 @@
    "upd": "2026-09-14"
   },
   {
-   "cr": 0.022,
+   "cr": 0.044,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8100,11 +8119,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-pro-latest",
-   "in": 0.66,
+   "in": 1.32,
    "k": "deepseek-pro-latest",
    "maxOut": 393216,
    "name": "DeepSeek Pro Latest",
-   "out": 1.98,
+   "out": 3.96,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9424,7 +9443,7 @@
    "upd": "2026-04-24"
   },
   {
-   "cr": 0.022,
+   "cr": 0.044,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9433,11 +9452,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4-pro-0813",
-   "in": 0.66,
+   "in": 1.32,
    "k": "deepseek-v4-pro-0813",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro 0813",
-   "out": 1.98,
+   "out": 3.96,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9504,7 +9523,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.09,
+   "cr": 0.006,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9513,11 +9532,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "in": 0.01,
+   "in": 0.013,
    "k": "deepseek-v4-1-flash-1214",
    "maxOut": 262144,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.12,
+   "out": 0.21,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9994,14 +10013,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.031875,
+   "cr": 0.0375,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.06375,
+   "in": 0.075,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.19125,
+   "out": 0.225,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10038,13 +10057,14 @@
    "upd": "2026-04-02"
   },
   {
+   "cr": 0.034,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.2,
+   "in": 0.069,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.4,
+   "out": 0.115,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19431,5 +19451,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-25T03:43:42.326Z"
+ "updatedAt": "2026-12-25T06:46:15.631Z"
 }
