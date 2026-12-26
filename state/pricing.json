@@ -266,7 +266,7 @@
   {
    "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.2,
+   "cw": 4,
    "efforts": [
     "low",
     "medium",
@@ -310,7 +310,7 @@
   {
    "cr": 0.2,
    "ctx": 1048576,
-   "cw": 0.2,
+   "cw": 4,
    "efforts": [
     "low",
     "medium",
@@ -2775,6 +2775,21 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-11-05"
+  },
+  {
+   "cr": 0.06,
+   "ctx": 262144,
+   "id": "inclusionAI/Ling-3.3-flash",
+   "in": 0.3,
+   "k": "ling-3-3-flash",
+   "maxOut": 262144,
+   "name": "Ling 3.3 Flash",
+   "out": 0.9,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-26"
   },
   {
    "cr": 0.024,
@@ -8373,7 +8388,7 @@
    "upd": "2026-11-30"
   },
   {
-   "cr": 0.4,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8382,11 +8397,11 @@
     "max"
    ],
    "id": "~moonshotai/kimi-pro-latest:tee",
-   "in": 4,
+   "in": 2,
    "k": "kimi-pro-latest",
-   "maxOut": 943718,
+   "maxOut": 65535,
    "name": "Kimi Pro Latest (TEE)",
-   "out": 20,
+   "out": 10,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10892,6 +10907,20 @@
    "upd": "2024-07-18"
   },
   {
+   "cr": 0.015,
+   "ctx": 131072,
+   "id": "mistralai/mistral-nemo:tee",
+   "in": 0.03,
+   "k": "mistral-nemo",
+   "maxOut": 65536,
+   "name": "Mistral Nemo (TEE)",
+   "out": 0.03,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2024-07-18"
+  },
+  {
    "ctx": 32768,
    "id": "mistralai/mistral-small-24b-instruct-2501",
    "in": 0.05,
@@ -11066,7 +11095,7 @@
    "upd": "2026-10-23"
   },
   {
-   "cr": 0.4,
+   "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -11075,11 +11104,11 @@
     "max"
    ],
    "id": "moonshotai/kimi-k3.1-pro:tee",
-   "in": 4,
+   "in": 2,
    "k": "kimi-k3-1-pro",
-   "maxOut": 1048576,
+   "maxOut": 65535,
    "name": "Kimi K3.1 Pro (TEE)",
-   "out": 20,
+   "out": 10,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12596,6 +12625,20 @@
    "upd": "2025-07-28"
   },
   {
+   "cr": 0.05,
+   "ctx": 262144,
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "in": 0.1,
+   "k": "qwen3-30b-a3b-instruct-2507",
+   "maxOut": 65536,
+   "name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+   "out": 0.32,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2025-07-28"
+  },
+  {
    "ctx": 131072,
    "id": "qwen/qwen3-32b",
    "in": 0.08,
@@ -12666,6 +12709,20 @@
    "upd": "2026-02-03"
   },
   {
+   "cr": 0.0495,
+   "ctx": 262144,
+   "id": "qwen/qwen3-coder-next:tee",
+   "in": 0.11,
+   "k": "qwen3-coder-next",
+   "maxOut": 65536,
+   "name": "Qwen3 Coder Next (TEE)",
+   "out": 0.8,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2026-02-03"
+  },
+  {
    "ctx": 262144,
    "id": "qwen/qwen3-next-80b-a3b-instruct",
    "in": 0.09,
@@ -12699,6 +12756,20 @@
    "maxOut": 16384,
    "name": "Qwen3 VL 30B A3B Instruct",
    "out": 0.6,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2025-10-04"
+  },
+  {
+   "cr": 0.085,
+   "ctx": 262144,
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "in": 0.17,
+   "k": "qwen3-vl-30b-a3b-instruct",
+   "maxOut": 65536,
+   "name": "Qwen3 VL 30B A3B Instruct (TEE)",
+   "out": 0.65,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -19556,5 +19627,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-26T15:43:36.840Z"
+ "updatedAt": "2026-12-26T18:43:51.328Z"
 }
