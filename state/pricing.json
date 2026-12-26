@@ -9526,7 +9526,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.018,
+   "cr": 0.002,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9535,18 +9535,18 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.05,
+   "in": 0.13,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.24,
+   "out": 0.59,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-09-10"
   },
   {
-   "cr": 0.0111,
+   "cr": 0.0025,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9555,11 +9555,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1017",
-   "in": 0.04,
+   "in": 0.045,
    "k": "deepseek-v4-1-flash-1017",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017",
-   "out": 0.3,
+   "out": 0.25,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10120,14 +10120,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.044,
+   "cr": 0.034,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.089,
+   "in": 0.069,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.148,
+   "out": 0.116,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13563,6 +13563,24 @@
    "maxOut": 65536,
    "name": "Hy4.1 flash",
    "out": 0.1405,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-24"
+  },
+  {
+   "cr": 0.015,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "high"
+   ],
+   "id": "tencent/hy4.1-flash:tee",
+   "in": 0.15,
+   "k": "hy4-1-flash",
+   "maxOut": 65536,
+   "name": "Hy4.1 flash (TEE)",
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19538,5 +19556,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-26T03:43:55.290Z"
+ "updatedAt": "2026-12-26T06:44:35.500Z"
 }
