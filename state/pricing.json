@@ -8251,26 +8251,6 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.17411,
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "low",
-    "high",
-    "max"
-   ],
-   "id": "~moonshotai/kimi-latest:tee",
-   "in": 2.3,
-   "k": "kimi-latest",
-   "maxOut": 65535,
-   "name": "Kimi Latest (TEE)",
-   "out": 12,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-04-27"
-  },
-  {
    "cr": 0.15,
    "ctx": 1048576,
    "efforts": [
@@ -9346,6 +9326,21 @@
    "upd": "2025-09-29"
   },
   {
+   "cr": 0.13,
+   "ctx": 163840,
+   "id": "deepseek/deepseek-v3.2:tee",
+   "in": 0.26,
+   "k": "deepseek-v3-2",
+   "maxOut": 65536,
+   "name": "DeepSeek V3.2 (TEE)",
+   "out": 0.42,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2025-12-01"
+  },
+  {
    "cr": 0.018,
    "ctx": 1048576,
    "efforts": [
@@ -9484,7 +9479,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.0021,
+   "cr": 0.006,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9493,11 +9488,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-   "in": 0.21,
+   "in": 0.3,
    "k": "deepseek-v4-1-flash-1017",
-   "maxOut": 65536,
+   "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1017 (TEE)",
-   "out": 1.1,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9968,13 +9963,14 @@
    "upd": "2025-03-12"
   },
   {
+   "cr": 0.04,
    "ctx": 131072,
    "id": "google/gemma-3-27b-it",
    "in": 0.08,
    "k": "gemma-3-27b-it",
-   "maxOut": 16384,
+   "maxOut": 131072,
    "name": "Gemma 3 27B IT",
-   "out": 0.16,
+   "out": 0.45,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -10747,7 +10743,6 @@
    "upd": "2026-12-17"
   },
   {
-   "cr": 0.05,
    "ctx": 262144,
    "id": "mistralai/mistral-large-2512",
    "in": 0.5,
@@ -10952,26 +10947,6 @@
    "maxOut": 1048576,
    "name": "Kimi K3",
    "out": 15.9,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-07-16"
-  },
-  {
-   "cr": 0.17411,
-   "ctx": 1048576,
-   "efforts": [
-    "none",
-    "low",
-    "high",
-    "max"
-   ],
-   "id": "moonshotai/kimi-k3:tee",
-   "in": 2.3,
-   "k": "kimi-k3",
-   "maxOut": 65535,
-   "name": "Kimi K3 (TEE)",
-   "out": 12,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12148,6 +12123,25 @@
    "upd": "2025-08-05"
   },
   {
+   "cr": 0.0315,
+   "ctx": 131072,
+   "efforts": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "id": "openai/gpt-oss-120b:tee",
+   "in": 0.09,
+   "k": "gpt-oss-120b",
+   "maxOut": 65536,
+   "name": "gpt-oss-120b (TEE)",
+   "out": 0.36,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2025-08-05"
+  },
+  {
    "cr": 0.03,
    "ctx": 131072,
    "efforts": [
@@ -12670,7 +12664,7 @@
    "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
    "in": 0.17,
    "k": "qwen3-vl-30b-a3b-instruct",
-   "maxOut": 65536,
+   "maxOut": 16384,
    "name": "Qwen3 VL 30B A3B Instruct (TEE)",
    "out": 0.65,
    "p": "openrouter",
@@ -12951,7 +12945,7 @@
    "upd": "2026-06-02"
   },
   {
-   "cr": 0.059,
+   "cr": 0.0175,
    "ctx": 1024000,
    "efforts": [
     "none",
@@ -12960,11 +12954,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen3.8-27b",
-   "in": 0.06,
+   "in": 0.035,
    "k": "qwen3-8-27b",
    "maxOut": 131072,
    "name": "Qwen3.8 27B",
-   "out": 1.96,
+   "out": 1.5,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19530,5 +19524,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-27T00:51:54.343Z"
+ "updatedAt": "2026-12-27T03:43:50.769Z"
 }
