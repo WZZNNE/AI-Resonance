@@ -2227,7 +2227,6 @@
    "p": "cohere",
    "reasoning": true,
    "src": "models.dev",
-   "toggle": true,
    "upd": "2026-06-09"
   },
   {
@@ -8051,7 +8050,7 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.018,
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -8060,11 +8059,11 @@
     "max"
    ],
    "id": "~deepseek/deepseek-flash-latest",
-   "in": 0.02,
+   "in": 0.15,
    "k": "deepseek-flash-latest",
-   "maxOut": 943718,
+   "maxOut": 393216,
    "name": "DeepSeek Flash Latest",
-   "out": 0.1,
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -9173,6 +9172,7 @@
    "upd": "2025-03-13"
   },
   {
+   "alwaysOn": true,
    "cr": 0.15,
    "ctx": 192000,
    "id": "cohere/command-a-plus",
@@ -9184,7 +9184,6 @@
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
-   "toggle": true,
    "upd": "2026-06-09"
   },
   {
@@ -9499,7 +9498,7 @@
    "upd": "2026-10-17"
   },
   {
-   "cr": 0.018,
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9508,11 +9507,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash-1214",
-   "in": 0.02,
+   "in": 0.15,
    "k": "deepseek-v4-1-flash-1214",
-   "maxOut": 384000,
+   "maxOut": 393216,
    "name": "DeepSeek V4.1 Flash 1214",
-   "out": 0.1,
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -14354,6 +14353,7 @@
   },
   {
    "cr": 0.1,
+   "cw": 1.25,
    "id": "anthropic/claude-haiku-4-5",
    "in": 1,
    "k": "claude-haiku-4-5",
@@ -14377,6 +14377,7 @@
   },
   {
    "cr": 0.5,
+   "cw": 6.25,
    "id": "anthropic/claude-opus-4-5",
    "in": 5,
    "k": "claude-opus-4-5",
@@ -14388,6 +14389,7 @@
   },
   {
    "cr": 0.5,
+   "cw": 6.25,
    "id": "anthropic/claude-opus-4-6",
    "in": 5,
    "k": "claude-opus-4-6",
@@ -14399,6 +14401,7 @@
   },
   {
    "cr": 0.5,
+   "cw": 6.25,
    "id": "anthropic/claude-opus-4-7",
    "in": 5,
    "k": "claude-opus-4-7",
@@ -14410,6 +14413,7 @@
   },
   {
    "cr": 0.5,
+   "cw": 6.25,
    "id": "anthropic/claude-opus-4-8",
    "in": 5,
    "k": "claude-opus-4-8",
@@ -14421,6 +14425,7 @@
   },
   {
    "cr": 0.5,
+   "cw": 6.25,
    "id": "anthropic/claude-opus-5",
    "in": 5,
    "k": "claude-opus-5",
@@ -14443,7 +14448,20 @@
    "src": "litellm"
   },
   {
+   "cr": 0.2,
+   "cw": 5,
+   "id": "anthropic/claude-opus-5-6",
+   "in": 4,
+   "k": "claude-opus-5-6",
+   "name": "anthropic/claude-opus-5-6",
+   "out": 20,
+   "p": "perplexity",
+   "reasoning": false,
+   "src": "litellm"
+  },
+  {
    "cr": 0.3,
+   "cw": 3.75,
    "id": "anthropic/claude-sonnet-4-5",
    "in": 3,
    "k": "claude-sonnet-4-5",
@@ -14455,6 +14473,7 @@
   },
   {
    "cr": 0.3,
+   "cw": 3.75,
    "id": "anthropic/claude-sonnet-4-6",
    "in": 3,
    "k": "claude-sonnet-4-6",
@@ -14466,6 +14485,7 @@
   },
   {
    "cr": 0.2,
+   "cw": 2.5,
    "id": "anthropic/claude-sonnet-5",
    "in": 2,
    "k": "claude-sonnet-5",
@@ -14639,6 +14659,17 @@
    "k": "gemini-4-neon",
    "name": "google/gemini-4-neon",
    "out": 15,
+   "p": "perplexity",
+   "reasoning": false,
+   "src": "litellm"
+  },
+  {
+   "cr": 0.075,
+   "id": "google/gemini-helium",
+   "in": 1.5,
+   "k": "gemini-helium",
+   "name": "google/gemini-helium",
+   "out": 7.5,
    "p": "perplexity",
    "reasoning": false,
    "src": "litellm"
@@ -14934,6 +14965,18 @@
    "src": "litellm"
   },
   {
+   "cr": 0.4,
+   "cw": 10,
+   "id": "openai/gpt-6.3-astra",
+   "in": 8,
+   "k": "gpt-6-3-astra",
+   "name": "openai/gpt-6.3-astra",
+   "out": 40,
+   "p": "perplexity",
+   "reasoning": false,
+   "src": "litellm"
+  },
+  {
    "cr": 0.028,
    "id": "perplexity/deepseek-v4-flash-0731",
    "in": 0.13,
@@ -14983,6 +15026,19 @@
    "in": 0.15,
    "k": "glm-5-3-flash",
    "name": "perplexity/glm-5.3-flash",
+   "out": 0.5,
+   "p": "perplexity",
+   "reasoning": false,
+   "src": "litellm"
+  },
+  {
+   "cr": 0.03,
+   "ctx": 1048576,
+   "id": "perplexity/hydra-1-flash",
+   "in": 0.15,
+   "k": "hydra-1-flash",
+   "maxOut": 128000,
+   "name": "perplexity/hydra-1-flash",
    "out": 0.5,
    "p": "perplexity",
    "reasoning": false,
@@ -19544,5 +19600,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-27T15:43:23.941Z"
+ "updatedAt": "2026-12-27T18:43:34.851Z"
 }
