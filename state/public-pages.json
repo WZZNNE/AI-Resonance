@@ -1,9 +1,4 @@
 {
- "https://api-docs.deepseek.com/zh-cn/updates/": {
-  "at": "2026-12-14T12:51:11.866Z",
-  "summary": "DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。 说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。 DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。 以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。",
-  "url": "https://api-docs.deepseek.com/zh-cn/updates/"
- },
  "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc": {
   "at": "2026-12-20T15:44:13.765Z"
  },
@@ -136,11 +131,6 @@
   "at": "2026-12-26T03:43:55.290Z",
   "summary": "26.90B parameters · 262K context · Ternary weights · Thinking and tool calls · First checkpoint Loyal 6GB is a 27B ternary model built for local AI: a personal assistant that runs on your own computer. Almost every weight is stored as -1, 0 or +1, so the whole model, tokenizer and chat template included, is one 6.16 GB GGUF, 8.7 times smaller than the same model at 16 bits (53.8 GB). That is small enough to run on a laptop next to your other apps, so what you ask it stays on your machine. We built it for the work an assistant does: following your instructions, calling the right tools and seein",
   "url": "https://huggingface.co/LoyalAI/loyal-6gb"
- },
- "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-  "at": "2026-12-14T12:51:11.866Z",
-  "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models. Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness. THU-ResearchMath is a private benchmark from Tsinghua University comprising 65 research-level mathematics problems. Compared with DeepSeek-V4.1-",
-  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
  },
  "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": {
   "at": "2026-12-18T21:43:43.499Z",
