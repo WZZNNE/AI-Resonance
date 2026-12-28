@@ -9148,11 +9148,11 @@
   {
    "ctx": 128000,
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-   "in": 0.1,
+   "in": 0.2,
    "k": "dolphin-mistral-24b-venice-edition",
    "maxOut": 8192,
    "name": "Uncensored",
-   "out": 0.45,
+   "out": 0.9,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -9989,14 +9989,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.028125,
+   "cr": 0.0375,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.05625,
+   "in": 0.075,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.16875,
+   "out": 0.225,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10033,14 +10033,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.025,
+   "cr": 0.034,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.049,
+   "in": 0.069,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.082,
+   "out": 0.116,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10148,14 +10148,14 @@
    "upd": "2026-08-25"
   },
   {
-   "cr": 0.015,
+   "cr": 0.08,
    "ctx": 1048576,
    "id": "inclusionai/ling-3.1-flash",
-   "in": 0.075,
+   "in": 0.4,
    "k": "ling-3-1-flash",
    "maxOut": 262144,
    "name": "Ling 3.1 Flash",
-   "out": 0.225,
+   "out": 1.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13080,6 +13080,7 @@
    "upd": "2026-09-17"
   },
   {
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -13088,11 +13089,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b",
-   "in": 0.02,
+   "in": 0.06,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B-A3B",
-   "out": 0.15,
+   "out": 0.36,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19600,5 +19601,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-28T03:44:17.218Z"
+ "updatedAt": "2026-12-28T06:55:52.776Z"
 }
