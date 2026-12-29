@@ -3419,7 +3419,7 @@
    "upd": "2026-08-03"
   },
   {
-   "cr": 0.003,
+   "cr": 0.0024,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -3428,11 +3428,11 @@
     "xhigh"
    ],
    "id": "Qwen/Qwen4-35B-A3B",
-   "in": 0.06,
+   "in": 0.048,
    "k": "qwen4-35b-a3b",
    "maxOut": 262144,
    "name": "Qwen4 35B-A3B",
-   "out": 0.36,
+   "out": 0.288,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -9470,7 +9470,7 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.89,
+   "in": 0.87894,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
@@ -17424,7 +17424,6 @@
    "cr": 0.25,
    "ctx": 1048576,
    "efforts": [
-    "none",
     "low",
     "high",
     "max"
@@ -17499,6 +17498,28 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-10-23"
+  },
+  {
+   "cr": 0.005978,
+   "ctx": 1048576,
+   "cw": 0.298882,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "kimi-k3.2-flash",
+   "in": 0.298882,
+   "k": "kimi-k3-2-flash",
+   "maxOut": 1048576,
+   "name": "Kimi K3.2 Flash",
+   "out": 1.195528,
+   "p": "tencent-tokenhub",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-22"
   },
   {
    "cr": 0.0028,
@@ -19668,5 +19689,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-29T15:43:24.109Z"
+ "updatedAt": "2026-12-29T18:43:29.588Z"
 }
