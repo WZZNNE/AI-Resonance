@@ -9211,11 +9211,11 @@
   {
    "ctx": 128000,
    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-   "in": 0.2,
+   "in": 0.1,
    "k": "dolphin-mistral-24b-venice-edition",
    "maxOut": 8192,
    "name": "Uncensored",
-   "out": 0.9,
+   "out": 0.45,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -10052,14 +10052,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.031875,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.075,
+   "in": 0.06375,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.225,
+   "out": 0.19125,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10096,13 +10096,14 @@
    "upd": "2026-04-02"
   },
   {
+   "cr": 0.04,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.2,
+   "in": 0.08,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.4,
+   "out": 0.133,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12547,14 +12548,13 @@
    "upd": "2025-04-28"
   },
   {
-   "cr": 0.05,
    "ctx": 262144,
    "id": "qwen/qwen3-235b-a22b-2507",
-   "in": 0.14,
+   "in": 0.09,
    "k": "qwen3-235b-a22b-2507",
    "maxOut": 16384,
    "name": "Qwen3 235B A22B Instruct 2507",
-   "out": 0.8,
+   "out": 0.55,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -13481,7 +13481,7 @@
    "id": "stepfun/step-5",
    "in": 1,
    "k": "step-5",
-   "maxOut": 64000,
+   "maxOut": 65536,
    "name": "Step 5",
    "out": 2.7,
    "p": "openrouter",
@@ -19647,5 +19647,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-28T21:43:39.406Z"
+ "updatedAt": "2026-12-29T01:01:46.829Z"
 }
