@@ -8999,22 +8999,6 @@
    "cr": 0.3,
    "ctx": 1000000,
    "cw": 3.75,
-   "id": "anthropic/claude-sonnet-4.5",
-   "in": 3,
-   "k": "claude-sonnet-4-5",
-   "maxOut": 64000,
-   "name": "Claude Sonnet 4.5 (latest)",
-   "out": 15,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2025-09-29"
-  },
-  {
-   "cr": 0.3,
-   "ctx": 1000000,
-   "cw": 3.75,
    "efforts": [
     "none",
     "low",
@@ -9470,7 +9454,7 @@
     "xhigh"
    ],
    "id": "deepseek/deepseek-v4-pro",
-   "in": 0.87894,
+   "in": 0.89,
    "k": "deepseek-v4-pro",
    "maxOut": 393216,
    "name": "DeepSeek V4 Pro",
@@ -10052,14 +10036,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.0375,
+   "cr": 0.031875,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.075,
+   "in": 0.06375,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.225,
+   "out": 0.19125,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13127,6 +13111,7 @@
    "upd": "2026-09-17"
   },
   {
+   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -13135,11 +13120,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b",
-   "in": 0.02,
+   "in": 0.06,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B-A3B",
-   "out": 0.15,
+   "out": 0.36,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13570,14 +13555,14 @@
    "upd": "2026-11-04"
   },
   {
-   "cr": 0.0015,
+   "cr": 0.003,
    "ctx": 1048576,
    "id": "tencent/hy4-flash",
-   "in": 0.035,
+   "in": 0.05,
    "k": "hy4-flash",
    "maxOut": 65536,
    "name": "Hy4 flash",
-   "out": 0.1405,
+   "out": 0.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -14159,7 +14144,7 @@
    "upd": "2026-04-07"
   },
   {
-   "cr": 0.14,
+   "cr": 0.055,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -14167,18 +14152,18 @@
     "xhigh"
    ],
    "id": "z-ai/glm-5.2",
-   "in": 0.62,
+   "in": 0.065,
    "k": "glm-5-2",
    "maxOut": 131072,
    "name": "GLM-5.2",
-   "out": 2.42,
+   "out": 5.2,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-06-16"
   },
   {
-   "cr": 0,
+   "cr": 0.0765,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -14186,11 +14171,11 @@
     "max"
    ],
    "id": "z-ai/glm-5.3",
-   "in": 0.45,
+   "in": 0.0774,
    "k": "glm-5-3",
    "maxOut": 131072,
    "name": "GLM-5.3",
-   "out": 2,
+   "out": 1.554,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19689,5 +19674,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-29T21:44:06.219Z"
+ "updatedAt": "2026-12-30T00:50:54.409Z"
 }

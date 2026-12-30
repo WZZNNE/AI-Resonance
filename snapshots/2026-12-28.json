@@ -6507,7 +6507,7 @@
   }
  ],
  "date": "2026-12-28",
- "fetchedAt": "2026-12-29T21:44:06.219Z",
+ "fetchedAt": "2026-12-30T00:50:54.409Z",
  "runs": [
   "2026-12-28T08:42:51.518Z",
   "2026-12-28T09:43:38.209Z",
@@ -6524,7 +6524,8 @@
   "2026-12-29T12:43:57.190Z",
   "2026-12-29T15:43:24.109Z",
   "2026-12-29T18:43:29.588Z",
-  "2026-12-29T21:44:06.219Z"
+  "2026-12-29T21:44:06.219Z",
+  "2026-12-30T00:50:54.409Z"
  ],
  "schema": 2,
  "sources": [
@@ -6605,7 +6606,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "labs-kimi",
    "message": "kimi-platform: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -6622,7 +6623,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
    "state": "degraded"
@@ -6630,7 +6631,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
    "state": "degraded"
@@ -6656,23 +6657,24 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "labs-xai",
-   "message": "xai-news: sitemap: HTTP 403 for GET https://x.ai/sitemap.xml; html: HTTP 403 for GET https://x.ai/news; jina: HTTP 401 for GET https://r.jina.ai/https://x.ai/news",
+   "message": "read through r.jina.ai (site blocks bots)",
+   "mode": "jina",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "labs-zhipu",
-   "message": "zhipu-news: json: GET https://www.zhipuai.cn/api/articles?limit=10&sort=-createAt&depth=0 failed: fetch failed | zai-releases: mintlifyUpdates: no entries",
+   "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
   },
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
@@ -6680,12 +6682,13 @@
   {
    "board": "social",
    "costUsd": 0,
-   "count": 0,
-   "fetchedAt": "2026-12-29T21:44:06.219Z",
+   "count": 2,
+   "fetchedAt": "2026-12-30T00:50:54.409Z",
    "id": "x",
-   "message": "~$0.00 of $20 this month; 5 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
+   "message": "~$0.00 of $20 this month; 12 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
    "mode": "syndication",
-   "state": "degraded"
+   "settledAt": "2026-12-30T00:50:54.409Z",
+   "state": "ok"
   },
   {
    "board": "social",
