@@ -3479,6 +3479,20 @@
    "upd": "2026-11-18"
   },
   {
+   "ctx": 32768,
+   "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+   "in": 0.2,
+   "k": "sov-omni-1-mini",
+   "maxOut": 32768,
+   "name": "SOV-Omni-1-Mini",
+   "out": 0.4,
+   "p": "deepinfra",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-03"
+  },
+  {
    "cr": 0.042,
    "ctx": 1048576,
    "efforts": [
@@ -4137,6 +4151,24 @@
    "upd": "2026-06-04"
   },
   {
+   "budget": {
+    "min": 1024
+   },
+   "cr": 0.04,
+   "ctx": 1048573,
+   "id": "accounts/fireworks/models/nemotron-3p5-super-vl",
+   "in": 0.2,
+   "k": "nemotron-3p5-super-vl",
+   "maxOut": 8192,
+   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "out": 0.5,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-10-15"
+  },
+  {
    "cr": 0.01,
    "ctx": 262144,
    "id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
@@ -4248,6 +4280,29 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-11-12"
+  },
+  {
+   "cr": 0.03,
+   "ctx": 1048576,
+   "efforts": [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "accounts/fireworks/models/ultramarine-1p5-flash",
+   "in": 0.3,
+   "k": "ultramarine-1p5-flash",
+   "maxOut": 1048576,
+   "name": "Ultramarine 1.5 Flash",
+   "out": 1,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-17"
   },
   {
    "cr": 0.006,
@@ -10120,14 +10175,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.031,
+   "cr": 0.044,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.061,
+   "in": 0.087,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.103,
+   "out": 0.146,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -12599,13 +12654,14 @@
    "upd": "2025-04-28"
   },
   {
+   "cr": 0.05,
    "ctx": 262144,
    "id": "qwen/qwen3-30b-a3b-instruct-2507",
-   "in": 0.09,
+   "in": 0.1,
    "k": "qwen3-30b-a3b-instruct-2507",
-   "maxOut": 16384,
+   "maxOut": 65536,
    "name": "Qwen3 30B-A3B Instruct 2507",
-   "out": 0.3,
+   "out": 0.32,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -13753,6 +13809,7 @@
    "upd": "2026-11-20"
   },
   {
+   "cr": 0.03,
    "ctx": 1048576,
    "efforts": [
     "minimal",
@@ -13762,11 +13819,11 @@
     "max"
    ],
    "id": "thinkingmachines/inkling-2-small",
-   "in": 0.19,
+   "in": 0.3,
    "k": "inkling-2-small",
-   "maxOut": 40960,
+   "maxOut": 262144,
    "name": "Inkling 2 Small",
-   "out": 1.5,
+   "out": 1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19714,5 +19771,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-30T15:43:43.122Z"
+ "updatedAt": "2026-12-30T18:43:42.123Z"
 }
