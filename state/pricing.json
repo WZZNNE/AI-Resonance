@@ -5180,6 +5180,26 @@
    "upd": "2026-10-23"
   },
   {
+   "cr": 0.0075,
+   "ctx": 1048573,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/kimi-k3p2-flash-us",
+   "in": 0.375,
+   "k": "kimi-k3p2-flash-us",
+   "maxOut": 1048573,
+   "name": "Kimi K3.2 Flash (US)",
+   "out": 1.5,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-22"
+  },
+  {
    "cr": 0.2,
    "ctx": 1048576,
    "efforts": [
@@ -7353,6 +7373,27 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-10-23"
+  },
+  {
+   "cr": 0.006,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "max"
+   ],
+   "id": "kimi-k3.2-flash",
+   "in": 0.3,
+   "k": "kimi-k3-2-flash",
+   "maxOut": 1048576,
+   "name": "Kimi K3.2 Flash",
+   "out": 1.2,
+   "p": "ollama-cloud",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-12-22"
   },
   {
    "cr": 0.0028,
@@ -10176,14 +10217,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.038,
+   "cr": 0.029,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.076,
+   "in": 0.059,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.127,
+   "out": 0.098,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13208,7 +13249,6 @@
    "upd": "2026-09-17"
   },
   {
-   "cr": 0.003,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -13217,11 +13257,11 @@
     "xhigh"
    ],
    "id": "qwen/qwen4-35b-a3b",
-   "in": 0.06,
+   "in": 0.02,
    "k": "qwen4-35b-a3b",
    "maxOut": 65536,
    "name": "Qwen4 35B-A3B",
-   "out": 0.36,
+   "out": 0.15,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13303,7 +13343,7 @@
    "upd": "2026-12-02"
   },
   {
-   "cr": 0.015,
+   "cr": 0.04,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -13313,11 +13353,11 @@
     "max"
    ],
    "id": "reflection/beam-1.0-501b-a23b",
-   "in": 0.125,
+   "in": 0.26,
    "k": "beam-1-0-501b-a23b",
    "maxOut": 131072,
    "name": "Beam 1.0 501B A23B",
-   "out": 0.4,
+   "out": 1,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19772,5 +19812,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-31T12:43:25.082Z"
+ "updatedAt": "2026-12-31T15:43:14.392Z"
 }
