@@ -1072,36 +1072,6 @@
    "upd": "2026-10-23"
   },
   {
-   "alwaysOn": true,
-   "cr": 0.031461,
-   "ctx": 204800,
-   "id": "MiniMax/MiniMax-M2.1",
-   "in": 0.314607,
-   "k": "minimax-m2-1",
-   "maxOut": 131072,
-   "name": "MiniMax-M2.1",
-   "out": 1.258428,
-   "p": "alibaba-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-12-23"
-  },
-  {
-   "alwaysOn": true,
-   "cr": 0.063026,
-   "ctx": 204800,
-   "id": "MiniMax/MiniMax-M2.7",
-   "in": 0.31513,
-   "k": "minimax-m2-7",
-   "maxOut": 131072,
-   "name": "MiniMax-M2.7",
-   "out": 1.260521,
-   "p": "alibaba-cn",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-03-18"
-  },
-  {
    "cr": 0.125148,
    "ctx": 1048576,
    "id": "MiniMax/MiniMax-M3",
@@ -5104,6 +5074,27 @@
     "high",
     "max"
    ],
+   "id": "accounts/fireworks/routers/kimi-k3p1-pro-flex",
+   "in": 1,
+   "k": "kimi-k3p1-pro-flex",
+   "maxOut": 1048576,
+   "name": "Kimi K3.1 Pro Flex",
+   "out": 5,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "toggle": true,
+   "upd": "2026-10-23"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 1048576,
+   "efforts": [
+    "low",
+    "medium",
+    "high",
+    "max"
+   ],
    "id": "accounts/fireworks/routers/kimi-k3p1-pro-spot",
    "in": 1,
    "k": "kimi-k3p1-pro-spot",
@@ -5178,6 +5169,46 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-10-23"
+  },
+  {
+   "cr": 0,
+   "ctx": 1048573,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+   "in": 0.15,
+   "k": "kimi-k3p2-flash-flex",
+   "maxOut": 1048573,
+   "name": "Kimi K3.2 Flash Flex",
+   "out": 0.6,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-22"
+  },
+  {
+   "cr": 0.003,
+   "ctx": 1048573,
+   "efforts": [
+    "none",
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "accounts/fireworks/routers/kimi-k3p2-flash-spot",
+   "in": 0.15,
+   "k": "kimi-k3p2-flash-spot",
+   "maxOut": 1048573,
+   "name": "Kimi K3.2 Flash Spot",
+   "out": 0.6,
+   "p": "fireworks-ai",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-12-22"
   },
   {
    "cr": 0.0075,
@@ -8677,19 +8708,19 @@
    "upd": "2026-08-19"
   },
   {
-   "cr": 0.45,
-   "ctx": 1048576,
+   "cr": 0.25998,
+   "ctx": 262144,
    "efforts": [
     "low",
     "high",
     "max"
    ],
    "id": "~z-ai/glm-latest:tee",
-   "in": 1.8,
+   "in": 1.4,
    "k": "glm-latest",
-   "maxOut": 943718,
+   "maxOut": 131072,
    "name": "GLM Latest (TEE)",
-   "out": 5.75,
+   "out": 4.4,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10159,14 +10190,13 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.04,
+   "in": 0.05,
    "k": "gemma-3-4b-it",
-   "maxOut": 131072,
+   "maxOut": 16384,
    "name": "Gemma 3 4B IT",
-   "out": 0.05,
+   "out": 0.1,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -14471,6 +14501,25 @@
    "upd": "2026-11-23"
   },
   {
+   "cr": 0.25998,
+   "ctx": 262144,
+   "efforts": [
+    "low",
+    "high",
+    "max"
+   ],
+   "id": "z-ai/glm-5.4:tee",
+   "in": 1.4,
+   "k": "glm-5-4",
+   "maxOut": 131072,
+   "name": "GLM 5.4 (TEE)",
+   "out": 4.4,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-11-23"
+  },
+  {
    "cr": 0.24,
    "ctx": 202752,
    "id": "z-ai/glm-5v-turbo",
@@ -17444,25 +17493,6 @@
    "upd": "2026-11-24"
   },
   {
-   "cr": 0.033,
-   "ctx": 256000,
-   "efforts": [
-    "none",
-    "low",
-    "high"
-   ],
-   "id": "hy3",
-   "in": 0.132,
-   "k": "hy3",
-   "maxOut": 128000,
-   "name": "Hy3",
-   "out": 0.528,
-   "p": "tencent-tokenhub",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-07-06"
-  },
-  {
    "cr": 0.042,
    "ctx": 1048576,
    "efforts": [
@@ -19812,5 +19842,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2026-12-31T15:43:14.392Z"
+ "updatedAt": "2026-12-31T18:43:51.930Z"
 }
