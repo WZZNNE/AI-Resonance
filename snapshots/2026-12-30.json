@@ -7517,7 +7517,7 @@
   }
  ],
  "date": "2026-12-30",
- "fetchedAt": "2026-12-31T18:43:51.930Z",
+ "fetchedAt": "2026-12-31T21:43:38.391Z",
  "runs": [
   "2026-12-30T08:42:28.066Z",
   "2026-12-30T09:43:31.853Z",
@@ -7533,7 +7533,8 @@
   "2026-12-31T09:43:29.750Z",
   "2026-12-31T12:43:25.082Z",
   "2026-12-31T15:43:14.392Z",
-  "2026-12-31T18:43:51.930Z"
+  "2026-12-31T18:43:51.930Z",
+  "2026-12-31T21:43:38.391Z"
  ],
  "schema": 2,
  "sources": [
@@ -7588,7 +7589,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "labs-anthropic",
    "message": "anthropic-research: payload: no entries | anthropic-engineering: payload: no entries | claude-blog: html: no entries",
    "state": "degraded"
@@ -7631,7 +7632,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
    "state": "degraded"
@@ -7639,7 +7640,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
    "state": "degraded"
@@ -7663,16 +7664,18 @@
   },
   {
    "board": "labs",
-   "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "count": 1,
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "labs-xai",
-   "message": "xai-news: sitemap: HTTP 403 for GET https://x.ai/sitemap.xml; html: HTTP 403 for GET https://x.ai/news; jina: HTTP 401 for GET https://r.jina.ai/https://x.ai/news",
+   "message": "read through r.jina.ai (site blocks bots)",
+   "mode": "jina",
+   "settledAt": "2026-12-31T21:43:38.391Z",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "labs-zhipu",
    "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -7680,7 +7683,7 @@
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
@@ -7689,7 +7692,7 @@
    "board": "social",
    "costUsd": 0,
    "count": 0,
-   "fetchedAt": "2026-12-31T18:43:51.930Z",
+   "fetchedAt": "2026-12-31T21:43:38.391Z",
    "id": "x",
    "message": "~$0.00 of $20 this month; 5 warnings, e.g. 15 personal accounts skipped (syndication is fresh only for organisations)",
    "mode": "syndication",
