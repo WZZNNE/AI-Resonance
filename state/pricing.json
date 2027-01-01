@@ -2868,19 +2868,6 @@
    "upd": "2026-08-10"
   },
   {
-   "ctx": 16384,
-   "id": "microsoft/phi-4",
-   "in": 0.07,
-   "k": "phi-4",
-   "maxOut": 16384,
-   "name": "Phi-4",
-   "out": 0.14,
-   "p": "deepinfra",
-   "reasoning": false,
-   "src": "models.dev",
-   "upd": "2024-12-12"
-  },
-  {
    "alwaysOn": true,
    "cr": 0.056,
    "ctx": 524288,
@@ -10190,13 +10177,14 @@
    "upd": "2025-03-12"
   },
   {
+   "cr": 0.02,
    "ctx": 131072,
    "id": "google/gemma-3-4b-it",
-   "in": 0.05,
+   "in": 0.04,
    "k": "gemma-3-4b-it",
-   "maxOut": 16384,
+   "maxOut": 131072,
    "name": "Gemma 3 4B IT",
-   "out": 0.1,
+   "out": 0.05,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -10247,14 +10235,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.029,
+   "cr": 0.039,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.059,
+   "in": 0.079,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.098,
+   "out": 0.132,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10505,13 +10493,14 @@
    "upd": "2024-07-23"
   },
   {
+   "cr": 0.025,
    "ctx": 131072,
    "id": "meta-llama/llama-3.1-8b-instruct",
-   "in": 0.02,
+   "in": 0.05,
    "k": "llama-3-1-8b-instruct",
-   "maxOut": 16384,
+   "maxOut": 4096,
    "name": "Llama-3.1-8B-Instruct",
-   "out": 0.04,
+   "out": 0.08,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -11537,26 +11526,6 @@
    "upd": "2025-08-07"
   },
   {
-   "cr": 0.125,
-   "ctx": 400000,
-   "efforts": [
-    "none",
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "openai/gpt-5.1",
-   "in": 1.25,
-   "k": "gpt-5-1",
-   "maxOut": 128000,
-   "name": "GPT-5.1",
-   "out": 10,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-11-13"
-  },
-  {
    "cr": 0.13,
    "ctx": 400000,
    "efforts": [
@@ -11674,27 +11643,6 @@
    "upd": "2025-12-11"
   },
   {
-   "cr": 0.175,
-   "ctx": 400000,
-   "efforts": [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh"
-   ],
-   "id": "openai/gpt-5.3-codex",
-   "in": 1.75,
-   "k": "gpt-5-3-codex",
-   "maxOut": 128000,
-   "name": "GPT-5.3 Codex",
-   "out": 14,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-02-05"
-  },
-  {
    "cr": 0.25,
    "ctx": 1050000,
    "efforts": [
@@ -11752,27 +11700,6 @@
    "maxOut": 128000,
    "name": "GPT-5.4 mini",
    "out": 4.5,
-   "p": "openrouter",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2026-03-17"
-  },
-  {
-   "cr": 0.02,
-   "ctx": 400000,
-   "efforts": [
-    "none",
-    "low",
-    "medium",
-    "high",
-    "xhigh"
-   ],
-   "id": "openai/gpt-5.4-nano",
-   "in": 0.2,
-   "k": "gpt-5-4-nano",
-   "maxOut": 128000,
-   "name": "GPT-5.4 nano",
-   "out": 1.25,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13037,12 +12964,11 @@
    "upd": "2026-04-27"
   },
   {
-   "cr": 0.1,
    "ctx": 262144,
    "id": "qwen/qwen3.6-27b",
-   "in": 0.45,
+   "in": 0.32,
    "k": "qwen3-6-27b",
-   "maxOut": 32768,
+   "maxOut": 81920,
    "name": "Qwen3.6 27B",
    "out": 3.2,
    "p": "openrouter",
@@ -17952,11 +17878,11 @@
     "max"
    ],
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-   "in": 0.075,
+   "in": 0.09,
    "k": "deepseek-v4-1-flash-1214-spot",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash 1214 Spot",
-   "out": 0.3,
+   "out": 0.36,
    "p": "togetherai",
    "reasoning": true,
    "src": "models.dev",
@@ -19842,5 +19768,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2027-01-01T00:54:10.442Z"
+ "updatedAt": "2027-01-01T03:43:15.407Z"
 }
