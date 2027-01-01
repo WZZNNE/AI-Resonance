@@ -2717,20 +2717,6 @@
    "upd": "2026-04-02"
   },
   {
-   "ctx": 131072,
-   "id": "google/gemma-4-31B-it-Ultra",
-   "in": 0.27,
-   "k": "gemma-4-31b-it-ultra",
-   "maxOut": 8192,
-   "name": "Gemma 4 31B IT",
-   "out": 0.76,
-   "p": "deepinfra",
-   "reasoning": true,
-   "src": "models.dev",
-   "toggle": true,
-   "upd": "2026-04-02"
-  },
-  {
    "cr": 0.06,
    "ctx": 262144,
    "id": "inclusionAI/Ling-3.2-flash",
@@ -3063,24 +3049,6 @@
    "maxOut": 131072,
    "name": "GPT OSS 120B",
    "out": 0.17,
-   "p": "deepinfra",
-   "reasoning": true,
-   "src": "models.dev",
-   "upd": "2025-08-05"
-  },
-  {
-   "ctx": 131072,
-   "efforts": [
-    "low",
-    "medium",
-    "high"
-   ],
-   "id": "openai/gpt-oss-120b-Ultra",
-   "in": 0.2,
-   "k": "gpt-oss-120b-ultra",
-   "maxOut": 131072,
-   "name": "GPT OSS 120B",
-   "out": 0.95,
    "p": "deepinfra",
    "reasoning": true,
    "src": "models.dev",
@@ -5158,7 +5126,7 @@
    "upd": "2026-10-23"
   },
   {
-   "cr": 0,
+   "cr": 0.003,
    "ctx": 1048573,
    "efforts": [
     "none",
@@ -10191,14 +10159,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.009225,
+   "cr": 0.02275,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.032878,
+   "in": 0.0455,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.120553,
+   "out": 0.221,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10235,14 +10203,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.029,
+   "cr": 0.039,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.059,
+   "in": 0.079,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.098,
+   "out": 0.132,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10911,7 +10879,7 @@
    "upd": "2025-12-02"
   },
   {
-   "cr": 0.01,
+   "cr": 0.02,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -10919,18 +10887,18 @@
     "max"
    ],
    "id": "mistralai/mistral-5-flash",
-   "in": 0.084,
+   "in": 0.168,
    "k": "mistral-5-flash",
    "maxOut": 262144,
    "name": "Mistral 5 Flash",
-   "out": 0.24,
+   "out": 0.48,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-17"
   },
   {
-   "cr": 0.005,
+   "cr": 0.01,
    "ctx": 1048576,
    "efforts": [
     "low",
@@ -10938,11 +10906,11 @@
     "max"
    ],
    "id": "mistralai/mistral-5-nano",
-   "in": 0.042,
+   "in": 0.084,
    "k": "mistral-5-nano",
    "maxOut": 262144,
    "name": "Mistral 5 Nano",
-   "out": 0.12,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13384,6 +13352,20 @@
    "src": "models.dev",
    "toggle": true,
    "upd": "2026-11-04"
+  },
+  {
+   "cr": 0.1,
+   "ctx": 1048576,
+   "id": "river/river-1-base",
+   "in": 1,
+   "k": "river-1-base",
+   "maxOut": 131072,
+   "name": "River-1 Base",
+   "out": 5,
+   "p": "openrouter",
+   "reasoning": false,
+   "src": "models.dev",
+   "upd": "2027-01-01"
   },
   {
    "cr": 0.25,
@@ -19766,5 +19748,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2027-01-01T15:43:29.972Z"
+ "updatedAt": "2027-01-01T18:43:35.096Z"
 }
