@@ -7895,9 +7895,8 @@
   }
  ],
  "date": "2026-12-29",
- "fetchedAt": "2027-01-02T08:42:59.082Z",
+ "fetchedAt": "2027-01-02T09:43:39.530Z",
  "runs": [
-  "2026-12-31T09:43:29.750Z",
   "2026-12-31T12:43:25.082Z",
   "2026-12-31T15:43:14.392Z",
   "2026-12-31T18:43:51.930Z",
@@ -7916,7 +7915,8 @@
   "2027-01-02T03:43:24.845Z",
   "2027-01-02T06:44:44.464Z",
   "2027-01-02T07:42:34.355Z",
-  "2027-01-02T08:42:59.082Z"
+  "2027-01-02T08:42:59.082Z",
+  "2027-01-02T09:43:39.530Z"
  ],
  "schema": 2,
  "sources": [
@@ -8015,7 +8015,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2027-01-02T08:42:59.082Z",
+   "fetchedAt": "2027-01-02T09:43:39.530Z",
    "id": "labs-minimax",
    "message": "minimax-models: mdChangelog: no entries",
    "state": "degraded"
@@ -8023,7 +8023,7 @@
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2027-01-02T08:42:59.082Z",
+   "fetchedAt": "2027-01-02T09:43:39.530Z",
    "id": "labs-mistral",
    "message": "mistral-docs: html: no entries",
    "state": "degraded"
@@ -8047,16 +8047,17 @@
   },
   {
    "board": "labs",
-   "count": 23,
-   "fetchedAt": "2027-01-02T08:42:59.082Z",
+   "count": 24,
+   "fetchedAt": "2027-01-02T09:43:39.530Z",
    "id": "labs-xai",
-   "message": "xai-news: sitemap: HTTP 403 for GET https://x.ai/sitemap.xml; html: HTTP 403 for GET https://x.ai/news; jina: HTTP 401 for GET https://r.jina.ai/https://x.ai/news",
+   "message": "read through r.jina.ai (site blocks bots)",
+   "mode": "jina",
    "state": "degraded"
   },
   {
    "board": "labs",
    "count": 0,
-   "fetchedAt": "2027-01-02T08:42:59.082Z",
+   "fetchedAt": "2027-01-02T09:43:39.530Z",
    "id": "labs-zhipu",
    "message": "zai-releases: mintlifyUpdates: no entries",
    "state": "degraded"
@@ -8064,7 +8065,7 @@
   {
    "board": "social",
    "count": 0,
-   "fetchedAt": "2027-01-02T08:42:59.082Z",
+   "fetchedAt": "2027-01-02T09:43:39.530Z",
    "id": "reddit",
    "message": "rss: all 3 community feeds failed",
    "state": "failed"
