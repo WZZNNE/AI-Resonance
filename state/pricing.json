@@ -9607,7 +9607,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.002,
+   "cr": 0.024,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9616,11 +9616,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.13,
+   "in": 0.05,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.59,
+   "out": 0.24,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10159,14 +10159,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.02275,
+   "cr": 0.012,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.0455,
+   "in": 0.024,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.221,
+   "out": 0.086,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10461,13 +10461,14 @@
    "upd": "2024-07-23"
   },
   {
+   "cr": 0.025,
    "ctx": 131072,
    "id": "meta-llama/llama-3.1-8b-instruct",
-   "in": 0.02,
+   "in": 0.05,
    "k": "llama-3-1-8b-instruct",
-   "maxOut": 16384,
+   "maxOut": 4096,
    "name": "Llama-3.1-8B-Instruct",
-   "out": 0.04,
+   "out": 0.08,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -10917,6 +10918,7 @@
    "upd": "2026-12-17"
   },
   {
+   "cr": 0.05,
    "ctx": 262144,
    "id": "mistralai/mistral-large-2512",
    "in": 0.5,
@@ -10949,6 +10951,7 @@
    "upd": "2026-10-05"
   },
   {
+   "cr": 0.15,
    "ctx": 262144,
    "efforts": [
     "none",
@@ -12677,11 +12680,11 @@
   {
    "ctx": 262144,
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
-   "in": 0.07,
+   "in": 0.15,
    "k": "qwen3-coder-30b-a3b-instruct",
    "maxOut": 65536,
    "name": "Qwen3-Coder 30B-A3B Instruct",
-   "out": 0.28,
+   "out": 0.6,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -13354,14 +13357,14 @@
    "upd": "2026-11-04"
   },
   {
-   "cr": 0.1,
+   "cr": 0.05,
    "ctx": 1048576,
    "id": "river/river-1-base",
-   "in": 1,
+   "in": 0.5,
    "k": "river-1-base",
    "maxOut": 131072,
    "name": "River-1 Base",
-   "out": 5,
+   "out": 2.5,
    "p": "openrouter",
    "reasoning": false,
    "src": "models.dev",
@@ -14188,14 +14191,14 @@
    "upd": "2026-02-12"
   },
   {
-   "cr": 0.312,
+   "cr": 0.6,
    "ctx": 204800,
    "id": "z-ai/glm-5.1",
-   "in": 1.95,
+   "in": 1.19,
    "k": "glm-5-1",
-   "maxOut": 65535,
+   "maxOut": 131072,
    "name": "GLM-5.1",
-   "out": 6.2,
+   "out": 3.74,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -19748,5 +19751,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2027-01-02T00:48:50.400Z"
+ "updatedAt": "2027-01-02T03:43:24.845Z"
 }
