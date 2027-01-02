@@ -9607,7 +9607,7 @@
    "upd": "2026-08-22"
   },
   {
-   "cr": 0.024,
+   "cr": 0.002,
    "ctx": 1048576,
    "efforts": [
     "none",
@@ -9616,11 +9616,11 @@
     "max"
    ],
    "id": "deepseek/deepseek-v4.1-flash",
-   "in": 0.05,
+   "in": 0.13,
    "k": "deepseek-v4-1-flash",
    "maxOut": 384000,
    "name": "DeepSeek V4.1 Flash",
-   "out": 0.24,
+   "out": 0.59,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10159,14 +10159,14 @@
    "upd": "2025-03-12"
   },
   {
-   "cr": 0.012,
+   "cr": 0.009225,
    "ctx": 262144,
    "id": "google/gemma-4-26b-a4b-it",
-   "in": 0.024,
+   "in": 0.032878,
    "k": "gemma-4-26b-a4b-it",
    "maxOut": 32768,
    "name": "Gemma 4 26B A4B IT",
-   "out": 0.086,
+   "out": 0.120553,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -10203,14 +10203,14 @@
    "upd": "2026-04-02"
   },
   {
-   "cr": 0.039,
+   "cr": 0.029,
    "ctx": 262144,
    "id": "google/gemma-4-31b-it",
-   "in": 0.079,
+   "in": 0.059,
    "k": "gemma-4-31b-it",
    "maxOut": 16384,
    "name": "Gemma 4 31B IT",
-   "out": 0.132,
+   "out": 0.098,
    "p": "openrouter",
    "reasoning": true,
    "src": "models.dev",
@@ -13867,6 +13867,29 @@
    "reasoning": true,
    "src": "models.dev",
    "upd": "2026-12-03"
+  },
+  {
+   "cr": 0.005,
+   "ctx": 524288,
+   "efforts": [
+    "none",
+    "minimal",
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "id": "upstage/solar-mini4",
+   "in": 0.05,
+   "k": "solar-mini4",
+   "maxOut": 131072,
+   "name": "Solar Mini 4",
+   "out": 0.2,
+   "p": "openrouter",
+   "reasoning": true,
+   "src": "models.dev",
+   "upd": "2026-09-23"
   },
   {
    "cr": 0.018,
@@ -19751,5 +19774,5 @@
   }
  ],
  "unit": "per_1M_tokens",
- "updatedAt": "2027-01-02T03:43:24.845Z"
+ "updatedAt": "2027-01-02T06:44:44.464Z"
 }
